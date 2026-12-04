@@ -1,659 +1,659 @@
 code,name,bucket,sector,group,surge_ratio,zscore,recent_turnover_usd,baseline_median_usd,share_recent_pct,share_base_pct,share_delta_pp,last_close,pct_window
-NVDA,Nvidia,leader,Semiconductors,半導体,27.700,6.43,127118238154,4589153874,66.167,28.188,+37.979,139.2,-11.58
-AES,AES Corporation,core,Independent Power Producers & Energy Traders,公益事業,20.063,7.74,78372306,3906370,0.041,0.012,+0.029,15.1,+0.13
-SPCX,Space Exploration Technologies,hot,,不明,14.052,4.29,9624785909,684923911,5.010,2.411,+2.599,132.3,+0.63
-BIPC,Brookfield Infrastructure Corpo,hot,,不明,12.274,3.35,187906106,15309700,0.098,0.046,+0.051,43.1,+9.14
-SEI,"Solaris Energy Infrastructure,",hot,,不明,9.918,4.81,75439717,7606595,0.039,0.023,+0.016,73.4,+25.93
-ANT,"Anthropic, PBC",hot,,不明,9.851,2.14,12362557764,1254895177,6.435,5.071,+1.364,117.6,+43.21
-KO,Coca-Cola Company (The),core,Soft Drinks & Non-alcoholic Beverages,生活必需品,9.504,4.64,843910184,88799358,0.439,0.254,+0.185,95.2,-0.94
-AVGO,Broadcom,leader,Semiconductors,半導体,9.438,2.71,3486609702,369425156,1.815,1.356,+0.459,318.2,+6.05
-INTC,Intel,leader,Semiconductors,半導体,8.636,13.74,3161316938,366075625,1.646,0.787,+0.859,59.5,+5.07
-MSFT,Microsoft,leader,Systems Software,情報技術,8.561,4.81,5009924365,585220218,2.608,1.693,+0.914,453.3,-7.55
-FFIV,"F5, Inc.",core,Communications Equipment,情報技術,8.440,1.58,72349972,8571903,0.038,0.040,-0.003,381.0,+19.84
-TSLA,"Tesla, Inc.",leader,Automobile Manufacturers,一般消費財,7.384,0.94,6115983526,828323417,3.183,4.677,-1.493,415.0,+8.64
-AAPL,Apple Inc.,leader,"Technology Hardware, Storage & Peripherals",情報技術,6.120,1.55,4342655515,709607535,2.260,2.769,-0.508,347.8,+0.21
-SMMT,Summit Therapeutics Inc.,hot,,不明,6.032,0.64,133182722,22078844,0.069,0.090,-0.021,28.0,+172.81
-IBM,IBM,core,IT Consulting & Other Services,情報技術,5.307,1.94,252498350,47575939,0.131,0.153,-0.021,279.3,+20.44
-AMP,Ameriprise Financial,core,Asset Management & Custody Banks,金融,5.091,2.14,48573069,9541268,0.025,0.026,-0.001,502.9,+2.73
-TECH,Bio-Techne,core,Life Sciences Tools & Services,ヘルスケア,4.831,2.21,69261879,14338089,0.036,0.036,+0.000,73.0,+0.37
-IFF,International Flavors & Fragrances,core,Specialty Chemicals,素材,4.626,2.30,30017233,6488755,0.016,0.017,-0.001,86.2,+4.88
-PFE,Pfizer,core,Pharmaceuticals,ヘルスケア,4.624,4.61,146211149,31622491,0.076,0.074,+0.002,28.9,+4.98
-SKE,Skeena Resources Limited,hot,,不明,4.419,0.94,3437080,777721,0.002,0.003,-0.001,32.1,+26.21
-DPZ,Domino's,core,Restaurants,一般消費財,3.838,2.68,37834709,9857378,0.020,0.023,-0.003,358.0,+1.67
-IONQ,"IonQ, Inc.",hot,,不明,3.435,0.70,113679358,33095283,0.059,0.116,-0.057,36.0,+58.68
-EGO,Eldorado Gold Corporation,hot,,不明,3.317,0.68,16485286,4969940,0.009,0.016,-0.008,31.6,+20.35
-BA,Boeing,core,Aerospace & Defense,資本財,3.036,2.24,168837053,55607279,0.088,0.123,-0.035,172.0,+6.30
-BEN,Franklin Resources,core,Asset Management & Custody Banks,金融,3.022,1.23,10676031,3532366,0.006,0.009,-0.004,34.6,+4.72
-RGTI,"Rigetti Computing, Inc.",hot,,不明,2.812,0.67,27634104,9825490,0.014,0.030,-0.015,12.3,+60.18
-FTNT,Fortinet,leader,Systems Software,情報技術,2.809,0.86,85145924,30308067,0.044,0.088,-0.043,174.2,+31.94
-QBTS,D-Wave Quantum Inc. Common Stock,hot,,不明,2.705,0.73,24520963,9063917,0.013,0.026,-0.014,11.0,+60.68
-ASML,ASML Holding NV,leader,,不明,2.705,1.41,338409284,125125550,0.176,0.296,-0.119,1338.2,-0.76
-PCG,PG&E Corporation,core,Multi-Utilities,公益事業,2.701,1.01,38970930,14428289,0.020,0.040,-0.019,14.8,+6.20
-DXCM,Dexcom,leader,Health Care Equipment,ヘルスケア,2.617,0.08,30238722,11555145,0.016,0.048,-0.032,72.2,-11.26
-STLA,Stellantis N.V.,hot,,不明,2.495,2.65,30802792,12344125,0.016,0.025,-0.009,3.4,+0.73
-INFQ,"Infleqtion, Inc.",hot,,不明,2.425,0.10,9737298,4015084,0.005,0.014,-0.009,10.4,+64.40
-CSCO,Cisco,leader,Communications Equipment,情報技術,2.416,0.79,167638387,69381334,0.087,0.183,-0.096,109.1,+14.63
-LVS,Las Vegas Sands,core,Casinos & Gaming,一般消費財,2.398,1.34,34398026,14344483,0.018,0.032,-0.014,36.4,-7.37
-LDOS,Leidos,core,Diversified Support Services,資本財,2.264,0.60,10108271,4465706,0.005,0.012,-0.006,141.1,+12.69
-TDY,Teledyne Technologies,core,Electronic Equipment & Instruments,情報技術,2.177,0.97,17799048,8174780,0.009,0.018,-0.009,680.4,+8.78
-BF-B,Brown–Forman,core,Distillers & Vintners,生活必需品,2.172,0.49,8168742,3761487,0.004,0.010,-0.006,30.2,+4.05
-INTU,Intuit,leader,Application Software,情報技術,2.130,0.72,94577981,44395380,0.049,0.113,-0.063,288.7,+6.12
-DUOL,"Duolingo, Inc.",hot,,不明,1.963,0.52,11896512,6059590,0.006,0.015,-0.009,167.1,+13.47
-FCX,Freeport-McMoRan,core,Copper,素材,1.948,0.22,75514910,38760388,0.039,0.104,-0.065,54.5,+15.12
-ALNY,"Alnylam Pharmaceuticals, Inc.",leader,,不明,1.917,0.48,40092649,20910584,0.021,0.052,-0.031,180.1,+14.08
-NVR,"NVR, Inc.",core,Homebuilding,一般消費財,1.899,1.27,26674851,14046323,0.014,0.029,-0.015,5738.9,+2.85
-LFST,"LifeStance Health Group, Inc.",hot,,不明,1.898,-0.06,13313757,7014119,0.007,0.026,-0.019,14.2,-1.01
-NRG,NRG Energy,core,Independent Power Producers & Energy Traders,公益事業,1.884,0.25,24559930,13037922,0.013,0.035,-0.023,99.1,+5.68
-MAAS,Maase Inc.,hot,,不明,1.845,0.14,123232,66785,0.000,0.000,-0.000,14.7,+47.49
-VEEV,Veeva Systems,core,Health Care Technology,ヘルスケア,1.827,0.33,31102561,17020986,0.016,0.044,-0.028,268.6,+0.00
-CIFR,Cipher Digital Inc.,hot,,不明,1.803,0.90,33929893,18820093,0.018,0.041,-0.023,7.1,+21.76
-PLBL,Polibeli Group Ltd,hot,,不明,1.773,0.16,72907,41116,0.000,0.000,-0.000,7.9,-0.38
-ORCL,Oracle Corporation,core,Application Software,情報技術,1.754,0.65,279498849,159308148,0.145,0.349,-0.203,98.4,-10.92
-CECO,CECO Environmental Corp.,hot,,不明,1.727,-0.07,4071184,2356848,0.002,0.008,-0.006,56.2,+12.92
-BRK-B,Berkshire Hathaway,core,Multi-Sector Holdings,金融,1.698,0.19,174623270,102859126,0.091,0.263,-0.172,580.5,+1.32
-VST,Vistra Corp.,core,Electric Utilities,公益事業,1.696,0.44,42136150,24840665,0.022,0.057,-0.035,129.3,+7.36
-CPT,Camden Property Trust,core,Multi-Family Residential REITs,不動産,1.677,0.19,7033609,4194474,0.004,0.011,-0.007,99.3,+4.36
-GM,General Motors,core,Automobile Manufacturers,一般消費財,1.674,0.05,34064359,20346810,0.018,0.056,-0.038,84.3,+4.01
-AYA,Aya Gold & Silver Inc.,hot,,不明,1.664,0.30,1943453,1168176,0.001,0.003,-0.002,24.0,+31.85
-EW,Edwards Lifesciences,core,Health Care Equipment,ヘルスケア,1.650,0.17,23722020,14378554,0.012,0.037,-0.025,108.3,+3.81
-TRGP,Targa Resources,core,Oil & Gas Storage & Transportation,エネルギー,1.635,0.16,29216527,17870972,0.015,0.047,-0.032,307.3,+11.69
-CDE,"Coeur Mining, Inc.",hot,,不明,1.629,0.34,50897582,31239515,0.026,0.067,-0.041,13.6,+21.58
-SMR,NuScale Power Corporation,hot,,不明,1.629,0.36,11128616,6833333,0.006,0.015,-0.009,3.8,+13.51
-SYY,Sysco,core,Food Distributors,生活必需品,1.607,0.12,13165168,8190424,0.007,0.021,-0.014,83.6,+4.85
-F,Ford Motor Company,core,Automobile Manufacturers,一般消費財,1.600,1.08,70595867,44108902,0.037,0.089,-0.052,11.8,+2.28
-SJM,J.M. Smucker Company (The),core,Packaged Foods & Meats,生活必需品,1.590,0.17,17527884,11022294,0.009,0.027,-0.018,136.1,+8.07
-ULTA,Ulta Beauty,core,Other Specialty Retail,一般消費財,1.589,0.17,29813364,18758945,0.016,0.046,-0.031,675.8,+7.63
-RIOT,"Riot Platforms, Inc.",hot,,不明,1.566,0.08,34563785,22072536,0.018,0.055,-0.037,19.3,+16.41
-LLY,Lilly (Eli),core,Pharmaceuticals,ヘルスケア,1.550,0.37,309823914,199949962,0.161,0.444,-0.283,1431.9,+4.17
-VRSK,Verisk Analytics,core,Research & Consulting Services,資本財,1.543,0.08,13183204,8546310,0.007,0.022,-0.015,201.8,+0.64
-KHC,Kraft Heinz,core,Packaged Foods & Meats,生活必需品,1.536,0.35,33831394,22029444,0.018,0.048,-0.030,25.6,+2.22
-PRU,Prudential Financial,core,Life & Health Insurance,金融,1.535,0.04,10491926,6837309,0.005,0.018,-0.013,119.6,+1.49
-CALM,"Cal-Maine Foods, Inc.",hot,,不明,1.526,0.03,3385519,2218085,0.002,0.006,-0.004,67.6,-3.39
-HON,Honeywell Technologies,leader,Industrial Conglomerates,資本財,1.520,0.09,32645608,21471423,0.017,0.054,-0.037,237.3,+7.52
-AFL,Aflac,core,Life & Health Insurance,金融,1.498,0.04,11613886,7751016,0.006,0.020,-0.014,123.2,-1.32
-BIIB,Biogen,core,Biotechnology,ヘルスケア,1.476,-0.25,21499076,14567725,0.011,0.060,-0.049,300.4,+14.72
-AOS,A. O. Smith,core,Building Products,資本財,1.468,-0.11,4578049,3119168,0.002,0.009,-0.007,67.8,+4.41
-JNJ,Johnson & Johnson,core,Pharmaceuticals,ヘルスケア,1.466,0.21,109045470,74364576,0.057,0.169,-0.112,267.9,-0.25
-CMCSA,Comcast,leader,Cable & Satellite,コミュニケーション・サービス,1.465,0.21,43865016,29949340,0.023,0.068,-0.045,24.8,-0.06
-MCHP,Microchip Technology,leader,Semiconductors,半導体,1.449,0.07,56037412,38675245,0.029,0.094,-0.065,63.9,+9.91
-GUNN,Gunnison Copper Corp.,hot,,不明,1.421,-0.17,22721,15989,0.000,0.000,-0.000,6.4,+13.81
-BE,Bloom Energy Corporation,hot,,資本財,1.415,-0.09,243998205,172480221,0.127,0.491,-0.364,219.1,+39.96
-REGN,Regeneron Pharmaceuticals,leader,Biotechnology,ヘルスケア,1.413,0.04,45290673,32058348,0.024,0.079,-0.055,1020.0,+7.10
-XEL,Xcel Energy,leader,Multi-Utilities,公益事業,1.403,0.13,36697051,26161750,0.019,0.060,-0.041,81.8,+2.33
-BMY,Bristol Myers Squibb,core,Pharmaceuticals,ヘルスケア,1.397,-0.03,31853632,22798827,0.017,0.058,-0.042,64.3,+6.68
-TSN,Tyson Foods,core,Packaged Foods & Meats,生活必需品,1.395,-0.10,9187482,6587998,0.005,0.019,-0.014,63.6,+0.69
-VZ,Verizon,core,Integrated Telecommunication Services,コミュニケーション・サービス,1.389,0.13,52982664,38130797,0.028,0.088,-0.060,48.4,+3.87
-NWS,News Corp (Class B),core,Publishing,コミュニケーション・サービス,1.373,-0.02,2012257,1465674,0.001,0.004,-0.003,29.6,+4.97
-SOFI,"SoFi Technologies, Inc.",hot,,不明,1.373,0.28,55603316,40508583,0.029,0.083,-0.054,13.1,+1.04
-UBER,Uber,core,Passenger Ground Transportation,資本財,1.366,0.02,77346176,56639189,0.040,0.135,-0.095,65.4,+2.16
-ARM,Arm Holdings plc American Depositary Shares,leader,,不明,1.361,0.12,76732240,56362352,0.040,0.126,-0.086,162.6,-2.40
-HII,Huntington Ingalls Industries,core,Aerospace & Defense,資本財,1.357,-0.11,5826508,4293821,0.003,0.012,-0.009,314.4,+9.31
-AME,Ametek,core,Electrical Components & Equipment,資本財,1.356,0.01,15898550,11726011,0.008,0.028,-0.020,241.4,+5.60
-PAYX,Paychex,leader,Human Resource & Employment Services,資本財,1.355,-0.10,10561818,7794625,0.005,0.021,-0.015,117.3,+4.02
-PNR,Pentair,core,Industrial Machinery & Supplies & Components,資本財,1.353,-0.03,8777625,6486596,0.005,0.016,-0.012,72.4,+4.32
-SNPS,Synopsys,leader,Application Software,情報技術,1.352,0.15,45341455,33542936,0.024,0.073,-0.049,413.9,-1.12
-NXPI,NXP Semiconductors,leader,Semiconductors,半導体,1.349,-0.10,65772325,48764675,0.034,0.137,-0.103,276.3,+13.26
-FSLR,First Solar,core,Semiconductors,半導体,1.346,0.07,25415116,18886020,0.013,0.043,-0.030,150.3,+5.34
-NI,NiSource,core,Multi-Utilities,公益事業,1.304,-0.16,12246704,9394268,0.006,0.031,-0.025,44.5,-0.38
-NEM,Newmont,core,Gold,素材,1.297,0.03,42393950,32682747,0.022,0.074,-0.052,114.7,+14.88
-BXP,"BXP, Inc.",core,Office REITs,不動産,1.295,-0.07,3474666,2682844,0.002,0.007,-0.005,62.5,+2.23
-COO,Cooper Companies (The),core,Health Care Supplies,ヘルスケア,1.291,-0.15,13150711,10186511,0.007,0.027,-0.021,59.8,+0.89
-CDNS,Cadence Design Systems,leader,Application Software,情報技術,1.279,-0.16,31369717,24533432,0.016,0.064,-0.048,297.6,-0.06
-COST,Costco,leader,Consumer Staples Merchandise Retail,生活必需品,1.276,-0.18,126687415,99301870,0.066,0.263,-0.197,1110.6,+3.53
-FER,Ferrovial N.V. Ordinary Shares,leader,,不明,1.275,-0.08,13508535,10596522,0.007,0.026,-0.019,61.5,+3.91
-CRM,Salesforce,core,Application Software,情報技術,1.264,-0.21,99587540,78772627,0.052,0.229,-0.177,185.1,-0.14
-ELPC,Companhia Paranaense de Energia,hot,,不明,1.254,-0.27,253069,201881,0.000,0.001,-0.001,10.9,+4.59
-BAC,Bank of America,core,Diversified Banks,金融,1.249,-0.07,91035211,72882821,0.047,0.170,-0.123,46.6,-2.72
-GPC,Genuine Parts Company,core,Distributors,一般消費財,1.249,-0.10,5949497,4764451,0.003,0.012,-0.008,127.2,+6.15
-GRMN,Garmin,core,Consumer Electronics,一般消費財,1.241,-0.18,8856993,7135380,0.005,0.020,-0.016,296.1,+6.72
-FERG,Ferguson Enterprises Inc.,core,,資本財,1.240,-0.10,14334924,11560389,0.007,0.028,-0.020,259.6,+3.09
-HBAN,Huntington Bancshares,core,Regional Banks,金融,1.236,-0.07,15471565,12521732,0.008,0.029,-0.021,14.4,-1.65
-ALLE,Allegion,core,Building Products,資本財,1.228,0.00,8138598,6627988,0.004,0.015,-0.010,192.7,+1.82
-UDR,"UDR, Inc.",core,Multi-Family Residential REITs,不動産,1.217,-0.29,5884769,4834287,0.003,0.015,-0.012,37.3,+5.42
-VRSN,Verisign,core,Internet Services & Infrastructure,情報技術,1.215,-0.20,17844612,14689799,0.009,0.038,-0.028,342.5,+8.97
-NTRS,Northern Trust,core,Asset Management & Custody Banks,金融,1.207,-0.22,5691491,4716272,0.003,0.013,-0.010,168.1,+1.87
-RDDT,"Reddit, Inc.",hot,,コミュニケーション・サービス,1.206,-0.05,21121099,17510588,0.011,0.039,-0.028,98.5,+10.99
-KLAR,Klarna Group plc,hot,,不明,1.195,-0.00,6267624,5246165,0.003,0.011,-0.008,14.5,+11.37
-INCY,Incyte,core,Biotechnology,ヘルスケア,1.194,-0.10,8779250,7349838,0.005,0.017,-0.013,119.4,+0.93
-IONS,"Ionis Pharmaceuticals, Inc.",hot,,不明,1.194,-0.22,5101593,4271099,0.003,0.012,-0.009,30.9,+8.89
-NFLX,Netflix,leader,Movies & Entertainment,コミュニケーション・サービス,1.185,-0.17,126437341,106705849,0.066,0.258,-0.192,59.4,+2.76
-APA,APA Corporation,core,Oil & Gas Exploration & Production,エネルギー,1.179,0.06,14250850,12089536,0.007,0.025,-0.017,44.9,+0.94
-META,Meta Platforms,leader,Interactive Media & Services,コミュニケーション・サービス,1.178,-0.27,542258102,460243836,0.282,1.486,-1.203,634.9,+7.68
-DG,Dollar General,core,Consumer Staples Merchandise Retail,生活必需品,1.173,-0.23,25550124,21783160,0.013,0.058,-0.045,137.0,-0.37
-ZTS,Zoetis,core,Pharmaceuticals,ヘルスケア,1.172,-0.15,18076634,15424120,0.009,0.037,-0.028,81.8,+1.96
-BKNG,Booking Holdings,leader,"Hotels, Resorts & Cruise Lines",一般消費財,1.166,-0.20,42749847,36666599,0.022,0.092,-0.070,152.0,+5.56
-EVRG,Evergy,core,Electric Utilities,公益事業,1.161,-0.24,6759697,5822696,0.004,0.015,-0.011,88.2,+1.91
-KEY,KeyCorp,core,Regional Banks,金融,1.159,0.01,19001498,16392927,0.010,0.034,-0.024,19.3,-1.88
-XE,"X-Energy, Inc.",hot,,不明,1.159,-0.07,4304242,3715295,0.002,0.008,-0.006,8.8,-6.02
-MSTR,Strategy Inc Common Stock Class A,leader,,不明,1.158,-0.21,139580966,120489700,0.073,0.302,-0.229,66.3,-19.15
-GEHC,GE HealthCare,leader,Health Care Equipment,ヘルスケア,1.156,-0.18,11138777,9631508,0.006,0.023,-0.018,84.3,+4.41
-KOD,Kodiak Sciences Inc,hot,,不明,1.156,-0.17,4959815,4289609,0.003,0.010,-0.008,120.7,+12.68
-DDOG,Datadog,leader,Application Software,情報技術,1.147,-0.20,51519311,44897307,0.027,0.108,-0.081,187.6,+12.77
-L,Loews Corporation,core,Multi-line Insurance,金融,1.145,-0.23,4275547,3733692,0.002,0.010,-0.008,108.4,-1.34
-CASY,Casey's,core,Food Retail,生活必需品,1.139,-0.10,15377172,13504927,0.008,0.030,-0.022,723.0,+5.97
-PEP,PepsiCo,leader,Soft Drinks & Non-alcoholic Beverages,生活必需品,1.137,-0.10,46117737,40574556,0.024,0.089,-0.065,138.5,-1.40
-COHR,Coherent Corp.,core,Electronic Components,情報技術,1.135,-0.12,132783302,116943743,0.069,0.282,-0.213,251.7,+23.19
-XERS,"Xeris Biopharma Holdings, Inc.",hot,,不明,1.135,-0.14,2505558,2207301,0.001,0.005,-0.004,18.9,+5.99
-CB,Chubb Limited,core,Property & Casualty Insurance,金融,1.133,-0.16,26429999,23321371,0.014,0.053,-0.039,375.7,+1.85
-PANW,Palo Alto Networks,leader,Systems Software,情報技術,1.131,-0.28,186102099,164492197,0.097,0.465,-0.368,466.6,+31.53
-NET,"Cloudflare, Inc.",hot,,不明,1.128,-0.33,69425867,61553088,0.036,0.185,-0.149,368.3,+28.54
-BROS,Dutch Bros Inc.,hot,,不明,1.124,-0.24,4382824,3897733,0.002,0.011,-0.009,36.0,+3.96
-UI,Ubiquiti Inc.,hot,,不明,1.123,0.06,3792782,3378233,0.002,0.007,-0.005,754.4,+20.77
-KR,Kroger,core,Food Retail,生活必需品,1.121,-0.13,26726282,23845204,0.014,0.054,-0.040,70.6,+4.60
-FRPT,"Freshpet, Inc.",hot,,不明,1.120,-0.25,2670548,2384328,0.001,0.007,-0.005,67.5,+7.13
-SWK,Stanley Black & Decker,core,Industrial Machinery & Supplies & Components,資本財,1.119,-0.23,7942301,7095671,0.004,0.020,-0.016,110.5,+0.18
-CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,leader,,不明,1.113,-0.22,7671618,6890515,0.004,0.017,-0.013,120.4,+3.68
-ABT,Abbott Laboratories,core,Health Care Equipment,ヘルスケア,1.113,-0.27,36854843,33117651,0.019,0.084,-0.065,103.6,+1.38
-IREN,IREN LIMITED,hot,,不明,1.108,-0.27,69720443,62907930,0.036,0.150,-0.113,14.8,+9.06
-PPC,Pilgrim's Pride Corporation,hot,,不明,1.108,-0.23,1103883,996414,0.001,0.003,-0.002,30.0,+5.78
-DRI,Darden Restaurants,core,Restaurants,一般消費財,1.104,-0.21,10487216,9497675,0.005,0.023,-0.017,243.1,+3.88
-MCK,McKesson Corporation,core,Health Care Distributors,ヘルスケア,1.089,-0.17,34520803,31696076,0.018,0.070,-0.052,1067.8,+1.99
-KMB,Kimberly-Clark,core,Household Products,生活必需品,1.089,-0.25,23544760,21630172,0.012,0.053,-0.041,110.2,+2.12
-FDXF,FedEx Freight,core,Cargo Ground Transportation,資本財,1.088,-0.26,7143813,6568283,0.004,0.018,-0.014,131.3,+14.05
-MU,Micron Technology,leader,Semiconductors,半導体,1.078,-0.22,1683616703,1561409968,0.876,4.019,-3.143,729.5,+10.50
-TSCO,Tractor Supply,core,Other Specialty Retail,一般消費財,1.071,-0.23,20680170,19313314,0.011,0.046,-0.036,37.3,-0.94
-ROP,Roper Technologies,leader,Electronic Equipment & Instruments,情報技術,1.068,-0.22,16532138,15478570,0.009,0.036,-0.027,497.5,+8.63
-AAL,"American Airlines Group, Inc.",hot,,不明,1.063,-0.03,59448717,55920738,0.031,0.107,-0.076,12.4,-1.45
-SNDK,Sandisk,leader,"Technology Hardware, Storage & Peripherals",情報技術,1.061,-0.25,661787702,623842554,0.344,1.597,-1.253,102.8,+25.93
-DIS,Walt Disney Company (The),core,Movies & Entertainment,コミュニケーション・サービス,1.059,-0.25,85139849,80364221,0.044,0.186,-0.142,130.6,+8.90
-HD,Home Depot (The),core,Home Improvement Retail,一般消費財,1.059,-0.27,65093156,61454020,0.034,0.147,-0.113,358.6,+4.17
-CNP,CenterPoint Energy,core,Multi-Utilities,公益事業,1.058,-0.28,9073015,8579578,0.005,0.021,-0.017,41.7,+5.71
-ECL,Ecolab,core,Specialty Chemicals,素材,1.056,-0.27,17010395,16115436,0.009,0.040,-0.031,314.7,+3.63
-AMAT,Applied Materials,leader,Semiconductor Materials & Equipment,半導体,1.052,-0.24,123702494,117625147,0.064,0.270,-0.206,325.3,-1.08
-WFC,Wells Fargo,core,Diversified Banks,金融,1.050,-0.26,40966263,39000667,0.021,0.103,-0.082,80.9,+1.95
-SAP,SAP  SE,hot,,不明,1.049,-0.20,22745749,21675434,0.012,0.052,-0.040,206.7,+1.23
-XYL,Xylem Inc.,core,Industrial Machinery & Supplies & Components,資本財,1.049,-0.20,11207158,10681287,0.006,0.023,-0.017,101.4,+6.48
-VERA,"Vera Therapeutics, Inc.",hot,,不明,1.048,-0.32,2227848,2126815,0.001,0.006,-0.005,36.1,+32.03
-FICO,Fair Isaac,core,Application Software,情報技術,1.046,-0.31,17213370,16452218,0.009,0.052,-0.043,660.5,-8.26
-PLUG,"Plug Power, Inc.",hot,,不明,1.044,-0.14,5868159,5621241,0.003,0.011,-0.008,1.2,+30.17
-RVTY,Revvity,core,Health Care Equipment,ヘルスケア,1.037,-0.29,5792471,5587005,0.003,0.014,-0.011,157.1,+2.81
-ACN,Accenture,core,IT Consulting & Other Services,情報技術,1.035,-0.35,52472875,50682013,0.027,0.122,-0.095,261.2,+16.10
-ILMN,"Illumina, Inc.",core,Life Sciences Tools & Services,ヘルスケア,1.034,-0.18,17596214,17011624,0.009,0.036,-0.027,208.2,+2.01
-BGSI,Boyd Group Services Inc.,hot,,不明,1.034,-0.34,327458,316619,0.000,0.001,-0.001,76.6,+5.11
-EXC,Exelon,leader,Electric Utilities,公益事業,1.034,-0.31,13826905,13371360,0.007,0.034,-0.027,46.1,+0.45
-SNOW,Snowflake Inc.,hot,,不明,1.033,-0.16,140189849,135701461,0.073,0.292,-0.219,299.5,+10.56
-AXP,American Express,core,Consumer Finance,金融,1.031,-0.25,31282600,30350204,0.016,0.065,-0.049,310.9,+1.74
-LEN,Lennar,core,Homebuilding,一般消費財,1.018,-0.25,16518919,16231671,0.009,0.035,-0.027,80.7,-1.54
-FITB,Fifth Third Bancorp,core,Regional Banks,金融,1.014,-0.28,15599866,15385895,0.008,0.034,-0.026,50.1,-0.82
-HAL,Halliburton,core,Oil & Gas Equipment & Services,エネルギー,1.011,-0.26,12945802,12801227,0.007,0.030,-0.023,31.6,+4.05
-TYL,Tyler Technologies,core,Application Software,情報技術,1.011,-0.25,10223332,10115584,0.005,0.026,-0.021,433.2,+5.64
-CNC,Centene Corporation,core,Managed Health Care,ヘルスケア,1.010,-0.36,11396697,11280512,0.006,0.032,-0.026,65.8,+4.91
-CF,CF Industries,core,Fertilizers & Agricultural Chemicals,素材,1.010,-0.26,8136828,8058781,0.004,0.020,-0.016,120.4,+3.50
-AKAM,Akamai Technologies,core,Internet Services & Infrastructure,情報技術,1.006,-0.26,27242797,27091877,0.014,0.063,-0.049,106.1,+20.30
-LUV,Southwest Airlines,core,Passenger Airlines,資本財,1.003,-0.29,7489872,7465974,0.004,0.020,-0.016,47.2,+4.49
-PSA,Public Storage,core,Self-Storage REITs,不動産,1.002,-0.37,8316157,8296994,0.004,0.022,-0.017,339.8,+3.43
-AMT,American Tower,core,Telecom Tower REITs,不動産,1.002,-0.29,13733363,13701738,0.007,0.041,-0.034,186.1,+4.17
-OMC,Omnicom Group,core,Advertising,コミュニケーション・サービス,1.002,-0.30,7529759,7515143,0.004,0.024,-0.020,94.4,+8.57
-PPG,PPG Industries,core,Specialty Chemicals,素材,1.000,-0.32,6183481,6183940,0.003,0.016,-0.012,126.0,+5.25
-GWW,W. W. Grainger,core,Industrial Machinery & Supplies & Components,資本財,0.999,-0.28,15120115,15140804,0.008,0.034,-0.026,1481.3,+6.92
-DOV,Dover Corporation,core,Industrial Machinery & Supplies & Components,資本財,0.997,-0.33,9450017,9481417,0.005,0.023,-0.018,212.5,+5.51
-JBHT,J.B. Hunt,core,Cargo Ground Transportation,資本財,0.997,-0.33,8235358,8263061,0.004,0.019,-0.015,237.3,+8.51
-FAST,Fastenal,leader,Trading Companies & Distributors,資本財,0.993,-0.31,15128599,15227660,0.008,0.034,-0.026,54.4,+4.96
-ONDS,Ondas Inc,hot,,不明,0.993,-0.30,9309982,9375950,0.005,0.019,-0.014,4.5,+14.32
-LULU,Lululemon Athletica,core,"Apparel, Accessories & Luxury Goods",一般消費財,0.993,-0.33,14556741,14663695,0.008,0.034,-0.027,103.5,-1.52
-KIM,Kimco Realty,core,Retail REITs,不動産,0.992,-0.27,6834091,6888031,0.004,0.018,-0.014,25.3,+0.12
-LITE,Lumentum,leader,Communications Equipment,情報技術,0.989,-0.35,136922040,138410306,0.071,0.304,-0.233,587.9,+14.26
-DGX,Quest Diagnostics,core,Health Care Services,ヘルスケア,0.988,-0.37,11892819,12035222,0.006,0.031,-0.025,268.9,+2.37
-NSC,Norfolk Southern,core,Rail Transportation,資本財,0.986,-0.33,15979629,16209834,0.008,0.038,-0.030,339.3,+8.09
-FRVO,Fervo Energy Company,hot,,不明,0.984,-0.31,4432074,4502588,0.002,0.010,-0.008,12.3,+21.03
-APTV,Aptiv,core,Automotive Parts & Equipment,一般消費財,0.982,-0.29,7436143,7572330,0.004,0.017,-0.013,38.6,+2.14
-PNC,PNC Financial Services,core,Diversified Banks,金融,0.981,-0.32,12903749,13147081,0.007,0.037,-0.030,213.7,-1.19
-BTG,B2Gold Corp,hot,,不明,0.978,-0.31,8529062,8720849,0.004,0.019,-0.015,5.1,+16.48
-MCD,McDonald's,core,Restaurants,一般消費財,0.977,-0.29,47621287,48729866,0.025,0.139,-0.114,284.2,+2.53
-COF,Capital One,core,Consumer Finance,金融,0.977,-0.35,27990390,28663105,0.015,0.065,-0.051,178.0,-0.57
-DOC,Healthpeak Properties,core,Health Care REITs,不動産,0.976,-0.26,6048618,6197398,0.003,0.015,-0.011,20.8,+4.87
-ETR,Entergy,core,Electric Utilities,公益事業,0.974,-0.38,16965755,17420733,0.009,0.043,-0.034,109.8,+3.46
-AXTI,AXT Inc,hot,,不明,0.974,-0.35,17047449,17508418,0.009,0.039,-0.030,38.0,+7.80
-IDXX,Idexx Laboratories,leader,Health Care Equipment,ヘルスケア,0.972,-0.32,14994236,15431860,0.008,0.039,-0.031,722.7,+6.04
-STX,Seagate Technology,leader,"Technology Hardware, Storage & Peripherals",情報技術,0.971,-0.23,126636119,130400432,0.066,0.281,-0.216,543.4,+9.56
-IP,International Paper,core,Paper & Plastic Packaging Products & Materials,素材,0.970,-0.43,11884791,12251493,0.006,0.032,-0.026,33.6,+17.93
-NOK,Nokia Corporation Sponsored,hot,,不明,0.970,-0.28,28676536,29565372,0.015,0.058,-0.043,8.0,+8.94
-NOW,ServiceNow,core,Systems Software,情報技術,0.970,-0.30,71730458,73956575,0.037,0.180,-0.142,87.2,-3.28
-SITM,SiTime Corporation,hot,,不明,0.969,-0.21,16699855,17225256,0.009,0.035,-0.026,447.1,+9.59
-HRL,Hormel Foods,core,Packaged Foods & Meats,生活必需品,0.969,-0.43,7459976,7699868,0.004,0.023,-0.019,20.1,-13.16
-SO,Southern Company,core,Electric Utilities,公益事業,0.967,-0.34,23377553,24177148,0.012,0.059,-0.047,96.0,+3.65
-PEG,Public Service Enterprise Group,core,Electric Utilities,公益事業,0.966,-0.35,6067867,6283311,0.003,0.017,-0.013,76.3,+3.29
-TRV,Travelers Companies (The),core,Property & Casualty Insurance,金融,0.965,-0.26,20394258,21127189,0.011,0.051,-0.040,408.1,+3.70
-CL,Colgate-Palmolive,core,Household Products,生活必需品,0.963,-0.28,18181783,18885178,0.009,0.043,-0.034,98.9,+0.62
-HWM,Howmet Aerospace,core,Aerospace & Defense,資本財,0.959,-0.38,19783653,20628067,0.010,0.047,-0.037,228.7,+6.30
-NDAQ,"Nasdaq, Inc.",core,Financial Exchanges & Data,金融,0.958,-0.32,12644999,13198355,0.007,0.030,-0.024,112.1,+6.57
-PWR,Quanta Services,core,Construction & Engineering,資本財,0.955,-0.36,47694589,49943655,0.025,0.131,-0.106,656.2,+11.73
-WULF,TeraWulf Inc.,hot,,不明,0.954,-0.46,30863774,32352318,0.016,0.070,-0.054,11.4,+9.83
-BSX,Boston Scientific,core,Health Care Equipment,ヘルスケア,0.952,-0.33,32064927,33665501,0.017,0.074,-0.058,45.2,+8.10
-SNA,Snap-on,core,Industrial Machinery & Supplies & Components,資本財,0.952,-0.31,5156197,5418775,0.003,0.013,-0.010,364.0,+1.58
-GE,GE Aerospace,core,Aerospace & Defense,資本財,0.950,-0.34,45092598,47457381,0.023,0.132,-0.108,336.1,+5.15
-DHI,D. R. Horton,core,Homebuilding,一般消費財,0.947,-0.38,12175405,12854041,0.006,0.031,-0.025,150.5,+2.39
-SKYD,Skydance,core,Movies & Entertainment,コミュニケーション・サービス,0.945,-0.28,4201218,4447516,0.002,0.010,-0.007,6.4,+0.22
-CEG,Constellation Energy,leader,Electric Utilities,公益事業,0.944,-0.39,37608107,39852386,0.020,0.088,-0.068,252.5,+3.91
-ON,ON Semiconductor,core,Semiconductors,半導体,0.943,-0.32,27341941,28984197,0.014,0.068,-0.054,68.7,+8.21
-JPM,JPMorgan Chase,core,Diversified Banks,金融,0.943,-0.38,77315403,81982747,0.040,0.186,-0.146,318.8,+1.24
-WYNN,Wynn Resorts,core,Casinos & Gaming,一般消費財,0.942,-0.38,6118798,6495446,0.003,0.017,-0.014,82.1,-0.89
-PLD,Prologis,core,Industrial REITs,不動産,0.942,-0.41,13793028,14643714,0.007,0.037,-0.030,128.3,+3.62
-PG,Procter & Gamble,core,Personal Care Products,生活必需品,0.941,-0.35,57585646,61181111,0.030,0.167,-0.137,176.3,+3.47
-SPG,Simon Property Group,core,Retail REITs,不動産,0.940,-0.40,10186062,10831527,0.005,0.029,-0.023,232.2,+2.95
-OTIS,Otis Worldwide,core,Industrial Machinery & Supplies & Components,資本財,0.939,-0.32,9102634,9697471,0.005,0.027,-0.022,79.4,+2.73
-PFG,Principal Financial Group,core,Life & Health Insurance,金融,0.938,-0.39,3330466,3551944,0.002,0.010,-0.008,110.5,+3.29
-NWSA,News Corp (Class A),core,Publishing,コミュニケーション・サービス,0.937,-0.35,3130713,3340928,0.002,0.008,-0.006,26.4,+3.77
-GL,Globe Life,core,Life & Health Insurance,金融,0.937,-0.31,3124053,3335175,0.002,0.010,-0.008,154.0,-0.22
-AMD,Advanced Micro Devices,leader,Semiconductors,半導体,0.936,-0.27,804528363,859295011,0.419,2.226,-1.807,452.3,+8.26
-RF,Regions Financial Corporation,core,Regional Banks,金融,0.936,-0.35,16922128,18075013,0.009,0.036,-0.027,26.4,-2.34
-HLT,Hilton Worldwide,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.936,-0.39,17919713,19152444,0.009,0.048,-0.038,368.4,+1.33
-RTX,RTX Corporation,core,Aerospace & Defense,資本財,0.935,-0.41,25216945,26970110,0.013,0.066,-0.053,206.7,+5.51
-RCI,"Rogers Communication, Inc.",hot,,不明,0.934,-0.29,1759277,1883424,0.001,0.005,-0.004,36.1,+0.91
-NBIS,Nebius Group N.V. Class A Ordinary Shares,leader,,不明,0.933,-0.27,158472157,169854105,0.082,0.424,-0.342,102.7,+10.79
-WAB,Wabtec,core,Construction Machinery & Heavy Transportation Equipment,資本財,0.933,-0.23,10966677,11754917,0.006,0.034,-0.028,299.6,+5.75
-LII,Lennox International,core,Building Products,資本財,0.931,-0.38,13686960,14704552,0.007,0.035,-0.028,365.2,+7.95
-COR,Cencora,core,Health Care Distributors,ヘルスケア,0.930,-0.34,16744953,18001234,0.009,0.049,-0.040,357.6,+6.11
-LASR,"nLIGHT, Inc.",hot,,不明,0.930,-0.35,1072247,1153281,0.001,0.003,-0.002,41.0,+17.86
-GEV,GE Vernova,core,Heavy Electrical Equipment,資本財,0.930,-0.41,140981447,151658763,0.073,0.320,-0.246,788.5,+7.67
-MRNA,Moderna,leader,Biotechnology,ヘルスケア,0.926,-0.38,97438869,105237690,0.051,0.273,-0.222,256.0,+18.84
-RIG,Transocean Ltd (Switzerland),hot,,不明,0.922,-0.31,17065155,18512907,0.009,0.050,-0.041,4.8,+2.18
-ROK,Rockwell Automation,core,Electrical Components & Equipment,資本財,0.922,-0.30,14337326,15553669,0.007,0.042,-0.035,403.7,+5.98
-KLAC,KLA Corporation,leader,Semiconductor Materials & Equipment,半導体,0.922,-0.35,67307041,73032965,0.035,0.173,-0.138,147.2,+7.98
-ITW,Illinois Tool Works,core,Industrial Machinery & Supplies & Components,資本財,0.919,-0.44,11694279,12727252,0.006,0.033,-0.027,290.3,+3.67
-RL,Ralph Lauren Corporation,core,"Apparel, Accessories & Luxury Goods",一般消費財,0.918,-0.37,9004225,9804618,0.005,0.024,-0.019,403.0,+4.09
-P,"Everpure, Inc.",core,,情報技術,0.918,-0.31,15100985,16445554,0.008,0.040,-0.032,115.3,+18.61
-GOOG,Alphabet Inc. (Class C),leader,Interactive Media & Services,コミュニケーション・サービス,0.917,-0.33,284937585,310641335,0.148,0.833,-0.685,283.9,+2.66
-INVH,Invitation Homes,core,Single-Family Residential REITs,不動産,0.917,-0.38,7163137,7809875,0.004,0.019,-0.016,27.8,+5.01
-SRE,Sempra,core,Multi-Utilities,公益事業,0.917,-0.38,11407474,12440045,0.006,0.035,-0.029,81.9,+5.79
-ARE,Alexandria Real Estate Equities,core,Office REITs,不動産,0.915,-0.42,4661693,5095395,0.002,0.014,-0.012,39.3,-5.10
-AAOI,"Applied Optoelectronics, Inc.",hot,,不明,0.915,-0.33,21969181,24020634,0.011,0.062,-0.051,39.8,-1.22
-ADBE,Adobe Inc.,leader,Application Software,情報技術,0.914,-0.49,32580610,35655411,0.017,0.083,-0.066,222.9,-0.56
-TDG,TransDigm Group,core,Aerospace & Defense,資本財,0.913,-0.42,11291368,12372870,0.006,0.030,-0.024,1223.9,+7.88
-IR,Ingersoll Rand,core,Industrial Machinery & Supplies & Components,資本財,0.910,-0.32,14991039,16480611,0.008,0.047,-0.039,88.8,+8.00
-HST,Host Hotels & Resorts,core,Hotel & Resort REITs,不動産,0.908,-0.34,6265007,6897150,0.003,0.017,-0.014,25.8,+5.14
-SBAC,SBA Communications,core,Telecom Tower REITs,不動産,0.908,-0.39,5475561,6031921,0.003,0.014,-0.011,177.8,+4.37
-NU,Nu Holdings Ltd.,hot,,不明,0.907,-0.35,39796927,43878008,0.021,0.095,-0.074,12.1,+1.55
-LYB,LyondellBasell,core,Specialty Chemicals,素材,0.905,-0.37,9328154,10308231,0.005,0.024,-0.019,55.3,+1.14
-BR,Broadridge Financial Solutions,core,Data Processing & Outsourced Services,資本財,0.904,-0.39,6340920,7016108,0.003,0.019,-0.015,182.8,+0.22
-IT,Gartner,core,IT Consulting & Other Services,情報技術,0.904,-0.41,5777401,6394226,0.003,0.016,-0.013,194.3,+9.68
-MKC,McCormick & Company,core,Packaged Foods & Meats,生活必需品,0.903,-0.34,9218952,10212404,0.005,0.028,-0.023,50.0,+5.32
-AIG,American International Group,core,Multi-line Insurance,金融,0.902,-0.39,7640076,8468422,0.004,0.022,-0.018,80.0,-0.34
-SNAP,Snap Inc.,hot,,不明,0.901,-0.28,9475496,10519893,0.005,0.028,-0.023,5.5,+11.43
-BNY,BNY Mellon,core,Asset Management & Custody Banks,金融,0.900,-0.42,13512443,15016398,0.007,0.036,-0.029,146.1,+1.24
-APD,Air Products,core,Industrial Gases,素材,0.899,-0.35,9272854,10311651,0.005,0.029,-0.024,320.8,+5.93
-LFTO,"Liftoff Mobile, Inc.",hot,,不明,0.897,-0.38,3188403,3553299,0.002,0.011,-0.009,25.6,+11.90
-LHX,L3Harris,core,Aerospace & Defense,資本財,0.897,-0.42,9619416,10724713,0.005,0.025,-0.020,269.8,+5.18
-GNRC,Generac,core,Heavy Electrical Equipment,資本財,0.894,-0.44,9392344,10500425,0.005,0.027,-0.022,226.3,+13.62
-EXR,Extra Space Storage,core,Self-Storage REITs,不動産,0.891,-0.42,5107494,5729569,0.003,0.018,-0.015,162.1,+3.60
-PKG,Packaging Corporation of America,core,Paper & Plastic Packaging Products & Materials,素材,0.890,-0.33,7034294,7903069,0.004,0.022,-0.018,249.9,+5.16
-UNP,Union Pacific Corporation,core,Rail Transportation,資本財,0.890,-0.38,35987290,40434530,0.019,0.086,-0.067,303.4,+5.83
-CTSH,Cognizant,core,IT Consulting & Other Services,情報技術,0.889,-0.42,9020002,10143168,0.005,0.025,-0.021,67.1,+13.63
-CBRS,Cerebras Systems Inc.,hot,,不明,0.889,-0.38,55265884,62172207,0.029,0.175,-0.147,108.8,+14.17
-UPS,United Parcel Service,core,Air Freight & Logistics,資本財,0.887,-0.42,25896673,29183838,0.013,0.072,-0.059,120.2,+11.02
-XOM,ExxonMobil,core,Integrated Oil & Gas,エネルギー,0.887,-0.38,73206301,82528587,0.038,0.194,-0.156,162.5,+3.11
-HCA,HCA Healthcare,core,Health Care Facilities,ヘルスケア,0.886,-0.38,28927203,32631160,0.015,0.069,-0.054,470.8,-1.53
-FOXA,Fox Corporation (Class A),core,Broadcasting,コミュニケーション・サービス,0.877,-0.40,11360741,12959367,0.006,0.030,-0.024,69.2,+8.26
-EIX,Edison International,core,Electric Utilities,公益事業,0.875,-0.40,5907088,6750458,0.003,0.017,-0.014,64.8,+4.63
-LEU,Centrus Energy Corp.,hot,,不明,0.875,-0.44,2666994,3048944,0.001,0.008,-0.006,86.5,+2.94
-WMB,Williams Companies,core,Oil & Gas Storage & Transportation,エネルギー,0.875,-0.44,20846548,23837924,0.011,0.061,-0.050,72.6,+12.29
-ADSK,Autodesk,leader,Application Software,情報技術,0.874,-0.44,21326217,24397365,0.011,0.061,-0.050,244.9,-4.09
-MCO,Moody's Corporation,core,Financial Exchanges & Data,金融,0.874,-0.46,12838464,14696666,0.007,0.035,-0.028,492.2,+2.19
-EG,Everest Group,core,Reinsurance,金融,0.873,-0.42,6908629,7909816,0.004,0.020,-0.017,416.9,-0.90
-ODFL,Old Dominion,leader,Cargo Ground Transportation,資本財,0.873,-0.47,11804385,13517807,0.006,0.033,-0.027,183.5,+8.76
-FROG,JFrog Ltd.,hot,,不明,0.873,-0.40,11045784,12658338,0.006,0.027,-0.021,120.1,+13.60
-EXPE,Expedia Group,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.871,-0.40,10970921,12602776,0.006,0.030,-0.024,258.8,+8.02
-MOD,Modine Manufacturing Company,hot,,不明,0.867,-0.24,9832101,11345445,0.005,0.032,-0.026,140.2,+5.31
-CMI,Cummins,core,Construction Machinery & Heavy Transportation Equipment,資本財,0.867,-0.45,26132651,30158766,0.014,0.066,-0.053,445.9,+7.18
-VLTO,Veralto,core,Environmental & Facilities Services,資本財,0.866,-0.45,6913890,7983829,0.004,0.023,-0.020,120.7,+2.58
-ERIE,Erie Indemnity,core,Insurance Brokers,金融,0.864,-0.40,1392117,1610973,0.001,0.004,-0.003,277.3,+1.52
-AIZ,Assurant,core,Multi-line Insurance,金融,0.860,-0.40,5483552,6375060,0.003,0.015,-0.013,315.4,-0.97
-ALM,Almonty Industries Inc.,hot,,不明,0.858,-0.39,1838098,2141729,0.001,0.005,-0.004,7.7,+10.85
-AEP,American Electric Power,leader,Electric Utilities,公益事業,0.858,-0.43,9913103,11557963,0.005,0.031,-0.026,129.9,+2.89
-D,Dominion Energy,core,Multi-Utilities,公益事業,0.857,-0.44,10167771,11865992,0.005,0.028,-0.023,69.3,+4.32
-PODD,Insulet Corporation,core,Health Care Equipment,ヘルスケア,0.850,-0.49,8180334,9629411,0.004,0.021,-0.017,134.0,+2.44
-CI,Cigna,core,Health Care Services,ヘルスケア,0.849,-0.38,19362746,22809250,0.010,0.052,-0.042,274.9,+1.99
-WEC,WEC Energy Group,core,Electric Utilities,公益事業,0.848,-0.39,8651242,10196665,0.005,0.026,-0.022,119.3,+2.34
-REG,Regency Centers,core,Retail REITs,不動産,0.847,-0.24,5973302,7054989,0.003,0.021,-0.017,75.6,+3.17
-PH,Parker Hannifin,core,Industrial Machinery & Supplies & Components,資本財,0.845,-0.44,19993006,23664554,0.010,0.054,-0.044,950.5,+3.89
-RCL,Royal Caribbean Group,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.843,-0.43,16417620,19476812,0.009,0.051,-0.042,332.9,+8.77
-GIS,General Mills,core,Packaged Foods & Meats,生活必需品,0.840,-0.54,12718523,15146029,0.007,0.034,-0.027,33.7,-3.50
-MNST,Monster Beverage,leader,Soft Drinks & Non-alcoholic Beverages,生活必需品,0.837,-0.46,15322431,18300096,0.008,0.043,-0.035,45.0,+6.64
-ED,Consolidated Edison,core,Multi-Utilities,公益事業,0.837,-0.45,9105041,10883102,0.005,0.027,-0.022,121.4,+2.80
-HOOD,Robinhood Markets,core,Investment Banking & Brokerage,金融,0.836,-0.55,64566746,77243989,0.034,0.168,-0.134,70.8,+8.16
-DVN,Devon Energy,core,Oil & Gas Exploration & Production,エネルギー,0.836,-0.46,22035925,26367431,0.011,0.070,-0.058,43.5,+6.41
-MDLZ,Mondelez International,leader,Packaged Foods & Meats,生活必需品,0.835,-0.45,17222180,20614955,0.009,0.050,-0.041,66.7,+0.91
-VRT,Vertiv,core,Electrical Components & Equipment,資本財,0.835,-0.49,48085574,57564702,0.025,0.128,-0.103,192.8,+9.40
-EMR,Emerson Electric,core,Electrical Components & Equipment,資本財,0.834,-0.46,16829597,20184167,0.009,0.047,-0.038,168.7,+7.72
-URI,United Rentals,core,Trading Companies & Distributors,資本財,0.832,-0.41,26410988,31751259,0.014,0.085,-0.071,1136.1,+11.43
-ETN,Eaton Corporation,core,Electrical Components & Equipment,資本財,0.832,-0.56,37889689,45555682,0.020,0.101,-0.081,345.4,+6.53
-CMG,Chipotle Mexican Grill,core,Restaurants,一般消費財,0.827,-0.41,19115732,23105477,0.010,0.056,-0.047,38.8,+6.62
-ALAB,"Astera Labs, Inc. Common Stock",leader,,不明,0.825,-0.52,45835434,55548734,0.024,0.134,-0.110,203.2,-1.67
-CRWV,"CoreWeave, Inc. Class A Common Stock",leader,,不明,0.824,-0.54,132965887,161437656,0.069,0.344,-0.275,48.6,+6.84
-CGON,"CG Oncology, Inc.",hot,,不明,0.823,-0.47,6063632,7367837,0.003,0.021,-0.017,86.4,+1.49
-ARDT,"Ardent Health, Inc.",hot,,不明,0.822,-0.39,532043,646911,0.000,0.002,-0.001,16.5,+7.09
-NTSK,"Netskope, Inc.",hot,,不明,0.822,-0.43,12434270,15129370,0.006,0.047,-0.041,36.0,+38.92
-BDX,Becton Dickinson,core,Health Care Equipment,ヘルスケア,0.820,-0.47,10490103,12799602,0.005,0.029,-0.023,218.5,+2.16
-SBSW,D/B/A Sibanye-Stillwater Limite,hot,,不明,0.819,-0.43,2223326,2716056,0.001,0.007,-0.005,8.8,+16.23
-NUE,Nucor,core,Steel,素材,0.817,-0.49,10813377,13231747,0.006,0.030,-0.025,270.8,+11.47
-AMCR,Amcor,core,Paper & Plastic Packaging Products & Materials,素材,0.815,-0.44,5481550,6722177,0.003,0.015,-0.012,45.7,+5.51
-TER,Teradyne,leader,Semiconductor Materials & Equipment,半導体,0.813,-0.49,25733083,31632754,0.013,0.078,-0.064,239.6,+9.66
-DUK,Duke Energy,core,Electric Utilities,公益事業,0.811,-0.47,17335820,21371739,0.009,0.049,-0.040,131.9,+2.13
-T,AT&T,core,Integrated Telecommunication Services,コミュニケーション・サービス,0.810,-0.59,40528863,50030736,0.021,0.101,-0.080,22.9,+2.20
-NOC,Northrop Grumman,core,Aerospace & Defense,資本財,0.809,-0.53,11909854,14713803,0.006,0.037,-0.030,585.3,+6.96
-FRT,Federal Realty Investment Trust,core,Retail REITs,不動産,0.809,-0.45,3097502,3829766,0.002,0.010,-0.008,113.0,+2.86
-CCI,Crown Castle,core,Telecom Tower REITs,不動産,0.807,-0.54,6400527,7931746,0.003,0.021,-0.018,84.6,+4.85
-TKO,TKO Group Holdings,core,Movies & Entertainment,コミュニケーション・サービス,0.804,-0.42,8180468,10169655,0.004,0.022,-0.017,206.0,+12.08
-HSY,Hershey Company (The),core,Packaged Foods & Meats,生活必需品,0.804,-0.54,11838959,14724919,0.006,0.042,-0.036,179.9,+4.32
-RBLX,Roblox Corporation,hot,,不明,0.802,-0.59,18234447,22723396,0.009,0.054,-0.044,58.7,+13.22
-BULL,Webull Corporation,hot,,不明,0.800,-0.66,2227129,2782892,0.001,0.006,-0.005,4.0,-8.06
-ECHO,EchoStar,core,Wireless Telecommunication Services,コミュニケーション・サービス,0.800,-0.54,11656835,14568180,0.006,0.034,-0.028,90.7,+4.01
-IVZ,Invesco,core,Asset Management & Custody Banks,金融,0.800,-0.27,4538878,5673059,0.002,0.017,-0.014,29.4,+5.60
-ALL,Allstate,core,Property & Casualty Insurance,金融,0.799,-0.45,13417438,16803160,0.007,0.048,-0.041,266.0,+0.19
-MLM,Martin Marietta Materials,core,Construction Materials,素材,0.798,-0.49,17398444,21796998,0.009,0.050,-0.041,564.4,+8.86
-VLO,Valero Energy,core,Oil & Gas Refining & Marketing,エネルギー,0.797,-0.52,27967640,35090032,0.015,0.082,-0.068,352.1,+8.37
-GDDY,GoDaddy,core,Internet Services & Infrastructure,情報技術,0.795,-0.49,6058223,7619072,0.003,0.018,-0.015,102.1,+0.67
-EL,Estée Lauder Companies (The),core,Personal Care Products,生活必需品,0.795,-0.38,15314620,19261043,0.008,0.055,-0.047,116.5,+12.31
-FIX,Comfort Systems USA,core,Construction & Engineering,資本財,0.795,-0.56,22487284,28283933,0.012,0.062,-0.050,1180.6,+5.94
-RJF,Raymond James Financial,core,Investment Banking & Brokerage,金融,0.794,-0.56,6397714,8056133,0.003,0.018,-0.015,163.1,+3.18
-KRMN,Karman Holdings Inc.,hot,,不明,0.793,-0.54,3293287,4152338,0.002,0.010,-0.008,32.5,+8.24
-CARR,Carrier Global,core,Building Products,資本財,0.793,-0.57,14854718,18733662,0.008,0.043,-0.035,56.3,+9.02
-FE,FirstEnergy,core,Electric Utilities,公益事業,0.792,-0.45,6949887,8771573,0.004,0.022,-0.019,47.4,+0.33
-BBY,Best Buy,core,Computer & Electronics Retail,一般消費財,0.791,-0.51,10351532,13083301,0.005,0.038,-0.032,105.6,+7.28
-MRVL,Marvell Technology,leader,Semiconductors,半導体,0.784,-0.58,212839677,271393248,0.111,0.596,-0.485,154.0,+11.76
-PCAR,Paccar,leader,Construction Machinery & Heavy Transportation Equipment,資本財,0.783,-0.53,12111386,15463183,0.006,0.038,-0.031,114.7,+9.22
-AG,First Majestic Silver Corp.,hot,,不明,0.781,-0.41,7010962,8981818,0.004,0.023,-0.020,12.8,+16.22
-LYV,Live Nation Entertainment,core,Movies & Entertainment,コミュニケーション・サービス,0.779,-0.49,13898759,17831871,0.007,0.048,-0.041,191.6,+6.20
-SHW,Sherwin-Williams,core,Specialty Chemicals,素材,0.777,-0.47,17902366,23051124,0.009,0.053,-0.043,365.0,+5.05
-INFY,Infosys Limited,hot,,不明,0.776,-0.57,8594915,11073317,0.004,0.026,-0.022,13.2,+7.47
-CPAY,Corpay,core,Transaction & Payment Processing Services,金融,0.773,-0.29,8574691,11091024,0.004,0.031,-0.027,469.9,+7.99
-CDNA,"CareDx, Inc.",hot,,不明,0.773,-0.56,3138758,4060253,0.002,0.010,-0.008,83.0,+10.72
-MO,Altria,core,Tobacco,生活必需品,0.773,-0.51,17342119,22441922,0.009,0.054,-0.045,78.5,+6.28
-DTE,DTE Energy,core,Multi-Utilities,公益事業,0.771,-0.38,4525245,5872076,0.002,0.016,-0.014,138.0,+1.13
-ASTS,"AST SpaceMobile, Inc.",hot,,不明,0.770,-0.57,21362276,27734993,0.011,0.057,-0.045,29.2,+19.37
-WELL,Welltower,core,Health Care REITs,不動産,0.770,-0.51,20371756,26462583,0.011,0.066,-0.055,253.2,+6.00
-CFG,Citizens Financial Group,core,Regional Banks,金融,0.768,-0.55,8914504,11606447,0.005,0.031,-0.026,59.5,-1.23
-VICI,Vici Properties,core,Hotel & Resort REITs,不動産,0.766,-0.54,6825652,8909073,0.004,0.021,-0.017,24.6,+2.82
-NVO,Novo Nordisk A/S,hot,,不明,0.764,-0.38,15975613,20922237,0.008,0.051,-0.043,41.7,+4.96
-COIN,Coinbase,core,Financial Exchanges & Data,金融,0.763,-0.58,39551089,51854648,0.021,0.125,-0.104,93.5,-11.93
-BX,Blackstone Inc.,core,Asset Management & Custody Banks,金融,0.762,-0.60,16938168,22237945,0.009,0.050,-0.041,123.0,+6.63
-GOOGL,Alphabet Inc. (Class A),leader,Interactive Media & Services,コミュニケーション・サービス,0.761,-0.45,432699322,568637340,0.225,2.184,-1.959,287.8,+3.18
-CSGP,CoStar Group,core,Real Estate Services,不動産,0.760,-0.58,7047499,9268213,0.004,0.022,-0.018,33.9,+11.97
-SOLV,Solventum,core,Health Care Technology,ヘルスケア,0.760,-0.43,2125929,2798803,0.001,0.008,-0.007,88.1,+4.59
-ARES,Ares Management,core,Asset Management & Custody Banks,金融,0.758,-0.58,6763407,8918464,0.004,0.022,-0.018,139.6,+8.03
-GD,General Dynamics,core,Aerospace & Defense,資本財,0.757,-0.42,12093456,15981353,0.006,0.043,-0.036,378.7,+8.66
-HDB,HDFC Bank Limited,hot,,不明,0.757,-0.57,12621958,16680517,0.007,0.039,-0.033,28.7,+5.48
-CRH,CRH plc,core,Construction Materials,素材,0.756,-0.48,16101162,21286451,0.008,0.064,-0.056,96.9,+6.03
-CAT,Caterpillar Inc.,core,Construction Machinery & Heavy Transportation Equipment,資本財,0.755,-0.40,73682559,97540905,0.038,0.218,-0.179,589.2,+8.99
-PYPL,PayPal,leader,Transaction & Payment Processing Services,金融,0.755,-0.54,17740005,23499359,0.009,0.060,-0.050,58.0,+4.75
-TRI,Thomson Reuters Corporation Common Shares,leader,,不明,0.755,-0.48,5105599,6764316,0.003,0.016,-0.013,111.3,+7.69
-USB,U.S. Bancorp,core,Diversified Banks,金融,0.754,-0.43,14228174,18864540,0.007,0.051,-0.044,56.8,-0.53
-CDW,CDW Corporation,core,Technology Distributors,情報技術,0.754,-0.54,8728013,11581411,0.005,0.025,-0.021,187.0,+10.09
-YUM,Yum! Brands,core,Restaurants,一般消費財,0.749,-0.45,7579170,10119628,0.004,0.030,-0.026,168.4,+2.07
-ADP,Automatic Data Processing,leader,Human Resource & Employment Services,資本財,0.749,-0.51,16582485,22146876,0.009,0.057,-0.048,321.9,+5.81
-ESS,Essex Property Trust,core,Multi-Family Residential REITs,不動産,0.748,-0.51,3769628,5041521,0.002,0.013,-0.011,276.1,+2.16
-PDD,PDD Holdings Inc. American Depositary Shares,leader,,不明,0.746,-0.60,21738345,29158291,0.011,0.074,-0.063,83.8,-1.80
-AEE,Ameren,core,Multi-Utilities,公益事業,0.744,-0.51,6387305,8582011,0.003,0.024,-0.021,113.8,+1.52
-MPC,Marathon Petroleum,core,Oil & Gas Refining & Marketing,エネルギー,0.744,-0.64,28261211,38002865,0.015,0.082,-0.067,371.5,+5.08
-PM,Philip Morris International,core,Tobacco,生活必需品,0.743,-0.46,35567606,47891731,0.019,0.129,-0.110,189.6,+4.30
-ROL,"Rollins, Inc.",core,Environmental & Facilities Services,資本財,0.741,-0.54,4802325,6480895,0.002,0.017,-0.014,37.4,-1.45
-PLMR,"Palomar Holdings, Inc.",hot,,不明,0.741,-0.54,1574003,2124200,0.001,0.005,-0.004,169.8,+3.29
-SMCI,Supermicro,core,"Technology Hardware, Storage & Peripherals",情報技術,0.740,-0.65,33058162,44671599,0.017,0.099,-0.082,24.7,+6.28
-VMRK,Vivmark Residential,core,Multi-Family Residential REITs,不動産,0.738,-0.54,8015072,10855014,0.004,0.027,-0.022,66.5,+6.18
-EXK,Endeavour Silver Corporation,hot,,不明,0.738,-0.36,2270729,3077759,0.001,0.009,-0.008,7.2,+20.53
-EQPT,EquipmentShare.com Inc,hot,,不明,0.735,-0.50,1650411,2244875,0.001,0.005,-0.004,17.9,+27.83
-TFC,Truist Financial,core,Diversified Banks,金融,0.733,-0.58,11084612,15115878,0.006,0.034,-0.029,46.1,-1.03
-CIEN,Ciena,core,Communications Equipment,情報技術,0.733,-0.49,30192835,41210698,0.016,0.091,-0.075,278.3,+12.21
-ICE,Intercontinental Exchange,core,Financial Exchanges & Data,金融,0.732,-0.58,17238254,23552700,0.009,0.051,-0.042,176.7,+2.75
-RKT,"Rocket Companies, Inc.",hot,,不明,0.732,-0.50,35418477,48392448,0.018,0.114,-0.096,15.1,+9.22
-CSX,CSX Corporation,leader,Rail Transportation,資本財,0.732,-0.56,14147988,19338515,0.007,0.047,-0.040,52.5,+6.69
-STLD,Steel Dynamics,core,Steel,素材,0.728,-0.56,6552280,9002437,0.003,0.021,-0.018,228.9,+7.54
-HPE,Hewlett Packard Enterprise,core,"Technology Hardware, Storage & Peripherals",情報技術,0.727,-0.56,35290373,48523429,0.018,0.121,-0.102,46.6,+12.42
-LOW,Lowe's,core,Home Improvement Retail,一般消費財,0.727,-0.59,19306931,26546598,0.010,0.061,-0.051,240.8,+6.92
-CRWD,CrowdStrike,leader,Systems Software,情報技術,0.726,-0.36,108902301,149950066,0.057,0.450,-0.394,266.5,+25.36
-TJX,TJX Companies,core,Apparel Retail,一般消費財,0.723,-0.71,34445826,47612759,0.018,0.100,-0.082,140.0,+0.18
-IBKR,Interactive Brokers,core,Investment Banking & Brokerage,金融,0.721,-0.62,11726164,16253233,0.006,0.041,-0.035,75.7,+0.80
-XYZ,"Block, Inc.",core,Transaction & Payment Processing Services,金融,0.720,-0.50,16476423,22884094,0.009,0.063,-0.055,77.3,+5.76
-SBUX,Starbucks,leader,Restaurants,一般消費財,0.717,-0.56,29802633,41561407,0.016,0.093,-0.077,110.9,+4.59
-PBR,Petroleo Brasileiro S.A. Petrob,hot,,不明,0.716,-0.54,12120540,16938774,0.006,0.047,-0.040,16.4,+0.79
-MRK,Merck & Co.,core,Pharmaceuticals,ヘルスケア,0.716,-0.52,48358368,67583703,0.025,0.154,-0.129,145.6,+7.30
-FANG,Diamondback Energy,leader,Oil & Gas Exploration & Production,エネルギー,0.714,-0.62,9503192,13307782,0.005,0.033,-0.028,181.6,+4.33
-VKTX,"Viking Therapeutics, Inc.",hot,,不明,0.714,-0.31,4625602,6482527,0.002,0.017,-0.014,35.1,+25.17
-HONA,Honeywell Aerospace,leader,Aerospace & Defense,資本財,0.713,-0.58,15577768,21837833,0.008,0.049,-0.041,168.8,+9.90
-JKHY,Jack Henry & Associates,core,Transaction & Payment Processing Services,金融,0.709,-0.57,3272783,4616052,0.002,0.012,-0.011,175.4,+1.75
-TPR,"Tapestry, Inc.",core,"Apparel, Accessories & Luxury Goods",一般消費財,0.707,-0.55,9907286,14022882,0.005,0.034,-0.029,130.3,+2.50
-HURN,Huron Consulting Group Inc.,hot,,不明,0.704,-0.60,1330812,1889736,0.001,0.004,-0.004,185.1,+6.94
-SPGI,S&P Global,core,Financial Exchanges & Data,金融,0.703,-0.68,21534955,30624612,0.011,0.067,-0.056,471.0,+4.42
-AZO,AutoZone,core,Automotive Retail,一般消費財,0.702,-0.60,18969090,27009611,0.010,0.062,-0.052,3147.9,-3.79
-TWLO,Twilio Inc.,core,,情報技術,0.701,-0.47,9779908,13957700,0.005,0.038,-0.033,190.7,+5.12
-SW,Smurfit Westrock,core,Paper & Plastic Packaging Products & Materials,素材,0.699,-0.50,4792161,6858481,0.002,0.018,-0.016,42.9,+8.95
-WDC,Western Digital,leader,"Technology Hardware, Storage & Peripherals",情報技術,0.697,-0.53,67553759,96853456,0.035,0.227,-0.192,317.7,+12.25
-FDS,FactSet,core,Financial Exchanges & Data,金融,0.694,-0.59,3153359,4543631,0.002,0.011,-0.010,333.0,+6.42
-HAS,Hasbro,core,Leisure Products,一般消費財,0.694,-0.56,8546782,12321906,0.004,0.029,-0.025,113.3,+0.96
-ORLY,O’Reilly Automotive,leader,Automotive Retail,一般消費財,0.694,-0.72,16706648,24089577,0.009,0.059,-0.050,91.6,-1.72
-DKNG,DraftKings Inc.,hot,,不明,0.693,-0.69,7089342,10230531,0.004,0.026,-0.022,18.0,+16.30
-CME,CME Group,core,Financial Exchanges & Data,金融,0.693,-0.47,14722729,21248608,0.008,0.052,-0.045,319.4,+4.79
-CVX,Chevron Corporation,core,Integrated Oil & Gas,エネルギー,0.692,-0.66,43253270,62500496,0.023,0.142,-0.120,211.9,+2.14
-COP,ConocoPhillips,core,Oil & Gas Exploration & Production,エネルギー,0.692,-0.73,23450217,33908246,0.012,0.075,-0.063,137.5,+3.15
-WY,Weyerhaeuser,core,Timber REITs,不動産,0.691,-0.52,5765715,8339948,0.003,0.022,-0.019,20.5,+4.49
-ABEV,Ambev S.A.,hot,,不明,0.690,-0.31,2340281,3392250,0.001,0.009,-0.008,2.8,+2.95
-MGM,MGM Resorts,core,Casinos & Gaming,一般消費財,0.690,-0.34,4158563,6029697,0.002,0.015,-0.013,33.1,-1.72
-MPWR,Monolithic Power Systems,leader,Semiconductors,半導体,0.682,-0.53,29020551,42580900,0.015,0.105,-0.090,1361.8,+7.01
-HTFL,"Heartflow, Inc.",hot,,不明,0.680,-0.53,1472835,2166051,0.001,0.006,-0.005,46.3,-2.92
-CLX,Clorox,core,Household Products,生活必需品,0.680,-0.51,6453190,9495655,0.003,0.025,-0.021,113.6,+9.44
-WM,Waste Management,core,Environmental & Facilities Services,資本財,0.679,-0.54,14463210,21303175,0.008,0.051,-0.043,244.5,+1.72
-SYF,Synchrony Financial,core,Consumer Finance,金融,0.678,-0.51,5650461,8332580,0.003,0.024,-0.021,65.8,-2.94
-COLD,"Americold Realty Trust, Inc.",hot,,不明,0.676,-0.54,2244584,3321030,0.001,0.008,-0.007,15.7,-0.48
-BAX,Baxter International,core,Health Care Equipment,ヘルスケア,0.674,-0.59,5204121,7726786,0.003,0.019,-0.016,26.7,+1.48
-CHD,Church & Dwight,core,Household Products,生活必需品,0.672,-0.56,4732025,7038045,0.002,0.019,-0.016,114.0,+2.86
-MOS,Mosaic Company (The),core,Fertilizers & Agricultural Chemicals,素材,0.671,-0.58,4291248,6390978,0.002,0.014,-0.012,21.8,+8.31
-WDAY,"Workday, Inc.",leader,Application Software,情報技術,0.671,-0.72,15183081,22613149,0.008,0.056,-0.048,176.9,+0.26
-CPRT,Copart,leader,Diversified Support Services,資本財,0.669,-0.72,13815996,20645891,0.007,0.050,-0.043,28.5,-10.30
-OKE,Oneok,core,Oil & Gas Storage & Transportation,エネルギー,0.669,-0.54,7421054,11092552,0.004,0.026,-0.022,90.9,+9.19
-MELI,"Mercado Libre, Inc",leader,,不明,0.668,-0.65,27015170,40455384,0.014,0.093,-0.079,1473.8,+4.02
-FIS,Fidelity National Information Services,core,Transaction & Payment Processing Services,金融,0.665,-0.56,6305949,9476532,0.003,0.023,-0.020,26.4,-1.00
-MARA,"MARA Holdings, Inc.",hot,,不明,0.665,-1.02,9467794,14234898,0.005,0.029,-0.024,5.4,+2.11
-AVY,Avery Dennison,core,Paper & Plastic Packaging Products & Materials,素材,0.665,-0.53,2413029,3628753,0.001,0.009,-0.008,187.7,+1.64
-WRB,W. R. Berkley Corporation,core,Property & Casualty Insurance,金融,0.665,-0.53,2518826,3788378,0.001,0.010,-0.008,77.2,-1.13
-PHM,PulteGroup,core,Homebuilding,一般消費財,0.664,-0.45,7191149,10821953,0.004,0.026,-0.022,129.5,+2.77
-TRMB,Trimble Inc.,core,Application Software,情報技術,0.664,-0.59,4092428,6167596,0.002,0.014,-0.012,54.9,+2.81
-CBOE,Cboe Global Markets,core,Financial Exchanges & Data,金融,0.662,-0.38,10254640,15483030,0.005,0.049,-0.044,371.4,+4.85
-ANET,Arista Networks,core,Communications Equipment,情報技術,0.662,-0.74,45657324,68947397,0.024,0.148,-0.124,194.8,+15.16
-TXT,Textron,core,Aerospace & Defense,資本財,0.662,-0.53,5164916,7799682,0.003,0.023,-0.021,83.6,+3.12
-V,Visa Inc.,core,Transaction & Payment Processing Services,金融,0.660,-0.83,81783365,124002900,0.043,0.272,-0.230,431.1,+5.43
-VYLR,Vylor Inc.,core,,生活必需品,0.660,-0.56,6029420,9142035,0.003,0.023,-0.020,71.4,+4.06
-FDX,FedEx,core,Air Freight & Logistics,資本財,0.659,-0.66,8025029,12169474,0.004,0.031,-0.027,324.8,+6.13
-ROST,Ross Stores,leader,Apparel Retail,一般消費財,0.659,-0.68,15232882,23108006,0.008,0.059,-0.051,206.3,-4.63
-VTRS,Viatris,core,Pharmaceuticals,ヘルスケア,0.658,-0.62,4850420,7367099,0.003,0.018,-0.015,20.6,+4.26
-MAA,Mid-America Apartment Communities,core,Multi-Family Residential REITs,不動産,0.658,-0.44,4219723,6412311,0.002,0.017,-0.015,118.0,+5.15
-TGT,Target Corporation,core,Consumer Staples Merchandise Retail,生活必需品,0.654,-0.53,21695308,33156127,0.011,0.097,-0.085,178.4,+2.94
-BMNR,"BitMine Immersion Technologies,",hot,,不明,0.648,-0.95,17287142,26669031,0.009,0.065,-0.056,12.4,-10.47
-EME,Emcor,core,Construction & Engineering,資本財,0.648,-0.51,6408519,9887862,0.003,0.028,-0.025,669.7,+5.97
-A,Agilent Technologies,core,Life Sciences Tools & Services,ヘルスケア,0.648,-0.52,8884678,13716673,0.005,0.040,-0.035,183.3,+0.44
-CHA,Chagee Holdings Limited,hot,,不明,0.646,-0.68,629026,973085,0.000,0.003,-0.002,13.6,+21.59
-MMED,"MiniMed Group, Inc.",hot,,不明,0.646,-0.69,3193075,4942649,0.002,0.013,-0.012,18.7,+9.39
-FTV,Fortive,core,Industrial Machinery & Supplies & Components,資本財,0.646,-0.66,3465727,5367188,0.002,0.015,-0.013,68.6,+5.01
-MET,MetLife,core,Life & Health Insurance,金融,0.645,-0.60,7146013,11072072,0.004,0.027,-0.023,99.9,+1.29
-NIO,NIO Inc.,hot,,不明,0.642,-0.74,6193452,9645194,0.003,0.019,-0.016,2.4,-2.40
-ADM,Archer Daniels Midland,core,Agricultural Products & Services,生活必需品,0.641,-0.51,5211037,8134038,0.003,0.025,-0.023,66.6,-0.71
-ABNB,Airbnb,leader,"Hotels, Resorts & Cruise Lines",一般消費財,0.639,-0.62,22916917,35869356,0.012,0.082,-0.070,182.1,+4.98
-MDT,Medtronic,core,Health Care Equipment,ヘルスケア,0.638,-0.71,29397302,46051047,0.015,0.111,-0.096,94.7,+0.01
-GEN,Gen Digital,core,Systems Software,情報技術,0.637,-0.52,7490610,11762359,0.004,0.028,-0.024,32.0,+5.99
-SCHW,Charles Schwab Corporation,core,Investment Banking & Brokerage,金融,0.637,-0.52,29385194,46161652,0.015,0.105,-0.089,90.6,-1.63
-XP,XP Inc.,hot,,不明,0.635,-0.49,4288217,6751345,0.002,0.021,-0.019,15.9,+14.47
-AMGN,Amgen,leader,Biotechnology,ヘルスケア,0.635,-0.61,30706688,48375241,0.016,0.116,-0.100,486.1,+7.34
-LH,Labcorp,core,Health Care Services,ヘルスケア,0.634,-0.62,5784608,9124995,0.003,0.026,-0.023,382.1,+3.08
-FISV,Fiserv,core,Transaction & Payment Processing Services,金融,0.631,-0.69,10043270,15914690,0.005,0.039,-0.034,54.2,-4.80
-CRCL,"Circle Internet Group, Inc.",hot,,不明,0.630,-0.62,18748951,29781940,0.010,0.069,-0.059,44.8,-10.29
-EFX,Equifax,core,Research & Consulting Services,資本財,0.629,-0.58,4273388,6792190,0.002,0.018,-0.016,181.0,+0.54
-VTR,Ventas,core,Health Care REITs,不動産,0.628,-0.52,7135700,11358067,0.004,0.032,-0.029,90.1,+4.52
-STE,Steris,core,Health Care Equipment,ヘルスケア,0.627,-0.63,3974229,6343281,0.002,0.018,-0.016,261.4,+2.48
-DD,DuPont,core,Specialty Chemicals,資本財,0.626,-0.65,4492118,7172826,0.002,0.017,-0.015,162.0,+8.03
-PSX,Phillips 66,core,Oil & Gas Refining & Marketing,エネルギー,0.625,-0.62,18785118,30078006,0.010,0.071,-0.061,248.2,+5.23
-ISRG,Intuitive Surgical,leader,Health Care Equipment,ヘルスケア,0.624,-0.62,24722938,39620183,0.013,0.098,-0.085,427.6,+4.04
-LMT,Lockheed Martin,core,Aerospace & Defense,資本財,0.624,-0.70,19986719,32054579,0.010,0.071,-0.060,620.7,+7.59
-CHTR,Charter Communications,core,Cable & Satellite,コミュニケーション・サービス,0.623,-0.57,11577691,18598480,0.006,0.049,-0.043,151.8,+18.22
-OUST,"Ouster, Inc.",hot,,不明,0.622,-0.58,2397955,3855808,0.001,0.009,-0.008,32.9,+23.60
-SKHY,SK hynix Inc. - American Depos,hot,,不明,0.621,-0.46,76059000,122474891,0.040,0.367,-0.327,133.1,+13.21
-AMZN,Amazon,leader,Broadline Retail,一般消費財,0.620,-0.47,375467651,605651218,0.195,2.286,-2.090,254.1,+1.09
-TOP,TOP Financial Group Limited,hot,,不明,0.618,-0.61,293637,475030,0.000,0.001,-0.001,17.2,+1.29
-VALE,VALE S.A.,hot,,不明,0.618,-0.66,11067557,17915639,0.006,0.046,-0.040,10.3,+5.91
-AJG,Arthur J. Gallagher & Co.,core,Insurance Brokers,金融,0.616,-0.46,12074351,19602959,0.006,0.058,-0.052,292.3,+5.44
-ALB,Albemarle Corporation,core,Specialty Chemicals,素材,0.615,-0.60,5202231,8460004,0.003,0.022,-0.019,85.7,+5.71
-BBD,Banco Bradesco Sa,hot,,不明,0.615,-0.64,5848817,9516693,0.003,0.022,-0.019,2.5,+6.07
-EXTR,"Extreme Networks, Inc.",hot,,不明,0.614,-0.64,751829,1224082,0.000,0.003,-0.003,28.5,+13.62
-CTAS,Cintas,leader,Diversified Support Services,資本財,0.614,-0.67,12708107,20701775,0.007,0.052,-0.045,224.1,-0.07
-DOW,Dow Inc.,core,Commodity Chemicals,素材,0.614,-0.72,6504127,10599570,0.003,0.024,-0.021,29.5,+3.49
-CVNA,Carvana,core,Automotive Retail,一般消費財,0.613,-0.74,14264336,23282907,0.007,0.053,-0.046,71.8,+6.27
-CCL,Carnival Corporation,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.611,-0.54,12687536,20768723,0.007,0.058,-0.051,29.2,+5.55
-MAS,Masco,core,Building Products,資本財,0.609,-0.72,3975266,6522678,0.002,0.016,-0.014,87.8,+3.27
-BALL,Ball Corporation,core,"Metal, Glass & Plastic Containers",素材,0.609,-0.58,2672942,4391686,0.001,0.011,-0.010,67.2,+4.69
-NTAP,NetApp,core,"Technology Hardware, Storage & Peripherals",情報技術,0.607,-0.61,13088645,21567034,0.007,0.051,-0.044,174.3,+4.91
-JBL,Jabil,core,Electronic Manufacturing Services,情報技術,0.607,-0.59,6372323,10502357,0.003,0.027,-0.024,248.6,+7.10
-FLEX,Flex Ltd.,core,Electronic Manufacturing Services,情報技術,0.605,-0.53,9833012,16255605,0.005,0.042,-0.037,74.6,+7.50
-ELV,Elevance Health,core,Managed Health Care,ヘルスケア,0.605,-0.77,14659382,24239435,0.008,0.055,-0.048,389.3,+2.92
-TMO,Thermo Fisher Scientific,core,Life Sciences Tools & Services,ヘルスケア,0.605,-0.66,30813816,50970385,0.016,0.124,-0.107,701.9,+1.26
-EWTX,"Edgewise Therapeutics, Inc.",hot,,不明,0.603,-0.68,2010274,3332841,0.001,0.008,-0.007,49.3,+14.05
-RKLB,Rocket Lab Corporation Common Stock,leader,,不明,0.603,-0.65,24590600,40774633,0.013,0.102,-0.090,58.3,+21.64
-SIMO,Silicon Motion Technology Corpo,hot,,不明,0.603,-0.68,4535910,7527517,0.002,0.020,-0.017,160.5,+12.22
-NCLH,Norwegian Cruise Line Holdings,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.601,-0.70,8380377,13934545,0.004,0.035,-0.030,18.8,+12.39
-MRSH,Marsh McLennan,core,Insurance Brokers,金融,0.601,-0.70,13478038,22439535,0.007,0.050,-0.043,216.8,+4.43
-PNW,Pinnacle West Capital,core,Multi-Utilities,公益事業,0.599,-0.62,3000195,5009189,0.002,0.014,-0.012,104.3,+2.67
-RYTM,"Rhythm Pharmaceuticals, Inc.",hot,,不明,0.598,-0.64,3341017,5584890,0.002,0.014,-0.012,120.8,+3.06
-NEE,NextEra Energy,core,Multi-Utilities,公益事業,0.598,-0.74,22286381,37254376,0.012,0.084,-0.072,87.6,+4.98
-STZ,Constellation Brands,core,Distillers & Vintners,生活必需品,0.598,-0.63,6201678,10375215,0.003,0.026,-0.022,145.9,+5.40
-PPL,PPL Corporation,core,Electric Utilities,公益事業,0.597,-0.78,5229543,8759858,0.003,0.021,-0.018,35.8,+2.23
-ZBRA,Zebra Technologies,core,Electronic Equipment & Instruments,情報技術,0.597,-0.62,3634388,6090612,0.002,0.015,-0.013,331.1,+4.81
-MAR,Marriott International,leader,"Hotels, Resorts & Cruise Lines",一般消費財,0.595,-0.61,9953233,16738543,0.005,0.046,-0.040,423.9,+2.39
-QCOM,Qualcomm,leader,Semiconductors,半導体,0.594,-0.55,47773399,80387850,0.025,0.201,-0.176,166.7,+3.71
-LRCX,Lam Research,leader,Semiconductor Materials & Equipment,半導体,0.594,-0.74,74478389,125480875,0.039,0.264,-0.225,198.9,+0.43
-WWW,"Wolverine World Wide, Inc.",hot,,不明,0.593,-0.53,612266,1032040,0.000,0.003,-0.003,25.5,-2.04
-AWK,American Water Works,core,Water Utilities,公益事業,0.592,-0.66,7826744,13225511,0.004,0.032,-0.028,156.9,+6.71
-OXY,Occidental Petroleum,core,Oil & Gas Exploration & Production,エネルギー,0.590,-0.57,12150895,20590616,0.006,0.050,-0.044,54.2,+2.45
-CMS,CMS Energy,core,Multi-Utilities,公益事業,0.590,-0.71,4668198,7914220,0.002,0.018,-0.016,71.1,+1.53
-VRTX,Vertex Pharmaceuticals,leader,Biotechnology,ヘルスケア,0.584,-0.63,21711331,37145946,0.011,0.094,-0.083,542.7,-0.09
-SYK,Stryker Corporation,core,Health Care Equipment,ヘルスケア,0.580,-1.01,21723624,37486159,0.011,0.079,-0.067,317.9,+2.11
-TPL,Texas Pacific Land Corporation,core,Oil & Gas Exploration & Production,エネルギー,0.579,-0.78,4828275,8345174,0.003,0.020,-0.018,279.7,+9.41
-CBRE,CBRE Group,core,Real Estate Services,不動産,0.578,-0.64,6884464,11906003,0.004,0.030,-0.026,136.3,+5.64
-CINF,Cincinnati Financial,core,Property & Casualty Insurance,金融,0.578,-0.60,1690833,2927809,0.001,0.008,-0.007,187.9,+0.16
-MSI,Motorola Solutions,core,Communications Equipment,情報技術,0.577,-0.66,14604424,25289903,0.008,0.066,-0.058,569.3,+8.18
-DECK,Deckers Brands,core,Footwear,一般消費財,0.575,-0.52,6977136,12136947,0.004,0.032,-0.029,81.7,-0.55
-BKE,"Buckle, Inc. (The)",hot,,不明,0.574,-0.76,435753,758548,0.000,0.002,-0.002,41.0,-9.57
-WMT,Walmart,leader,Consumer Staples Merchandise Retail,生活必需品,0.574,-0.44,66898091,116465502,0.035,0.448,-0.413,127.1,-2.64
-CCC,CCC Intelligent Solutions Holdi,hot,,不明,0.574,-0.67,3212863,5599935,0.002,0.016,-0.014,7.7,+0.06
-BG,Bunge Global,core,Agricultural Products & Services,生活必需品,0.571,-0.55,2700851,4729349,0.001,0.017,-0.015,92.0,+0.65
-FLY,Firefly Aerospace Inc.,hot,,不明,0.571,-0.61,1799015,3151771,0.001,0.008,-0.007,22.0,+16.90
-KVYO,"Klaviyo, Inc. Series A",hot,,不明,0.570,-0.51,3268735,5734370,0.002,0.016,-0.014,24.1,+5.81
-STT,State Street Corporation,core,Asset Management & Custody Banks,金融,0.568,-0.49,5323477,9369132,0.003,0.029,-0.026,163.0,+2.28
-MA,Mastercard,core,Transaction & Payment Processing Services,金融,0.567,-0.70,48224730,85045279,0.025,0.207,-0.182,669.3,+5.45
-EXE,Expand Energy,core,Oil & Gas Exploration & Production,エネルギー,0.565,-0.62,6894267,12204604,0.004,0.030,-0.026,85.3,+5.60
-KEYS,Keysight Technologies,core,Electronic Equipment & Instruments,情報技術,0.564,-0.65,10261096,18177732,0.005,0.043,-0.038,293.6,+5.40
-FOX,Fox Corporation (Class B),core,Broadcasting,コミュニケーション・サービス,0.564,-0.75,1329148,2354905,0.001,0.005,-0.005,61.7,+7.77
-O,Realty Income,core,Retail REITs,不動産,0.564,-0.78,9271233,16441984,0.005,0.040,-0.035,60.2,+3.05
-ZS,"Zscaler, Inc.",hot,,不明,0.564,-0.75,32543887,57723662,0.017,0.146,-0.129,296.0,+26.42
-BLK,BlackRock,core,Asset Management & Custody Banks,金融,0.563,-0.74,16712581,29700774,0.009,0.072,-0.063,1147.1,+1.01
-SLB,Schlumberger,core,Oil & Gas Equipment & Services,エネルギー,0.562,-0.53,12282166,21856038,0.006,0.054,-0.048,48.5,+6.01
-KDP,Keurig Dr Pepper,leader,Soft Drinks & Non-alcoholic Beverages,生活必需品,0.562,-0.65,13431836,23909514,0.007,0.057,-0.050,35.4,+0.06
-MTB,M&T Bank,core,Regional Banks,金融,0.562,-0.81,4760526,8475936,0.002,0.019,-0.017,207.2,-1.73
-DHR,Danaher Corporation,core,Life Sciences Tools & Services,ヘルスケア,0.561,-0.51,14575887,25994873,0.008,0.066,-0.058,230.9,+1.43
-WTW,Willis Towers Watson,core,Insurance Brokers,金融,0.559,-0.58,4898254,8757784,0.003,0.025,-0.023,357.1,+5.84
-MH,"McGraw Hill, Inc.",hot,,不明,0.558,-0.60,151239,271002,0.000,0.001,-0.001,13.3,+4.77
-SHOP,Shopify Inc. Class A subordinate voting shares,leader,,不明,0.558,-0.81,29429918,52748909,0.015,0.123,-0.108,142.0,+5.04
-HPQ,HP Inc.,core,"Technology Hardware, Storage & Peripherals",情報技術,0.556,-0.71,15111256,27167783,0.008,0.074,-0.067,32.6,+15.36
-ACGL,Arch Capital Group,core,Property & Casualty Insurance,金融,0.555,-0.59,3542587,6388365,0.002,0.016,-0.014,104.9,-3.10
-GS,Goldman Sachs,core,Investment Banking & Brokerage,金融,0.554,-1.02,54557503,98411243,0.028,0.199,-0.171,824.7,+1.56
-STUB,"StubHub Holdings, Inc.",hot,,不明,0.552,-0.66,635431,1151498,0.000,0.003,-0.003,4.8,+2.45
-KKR,KKR & Co.,core,Asset Management & Custody Banks,金融,0.552,-0.70,7962686,14430506,0.004,0.034,-0.030,95.8,+4.56
-ABBV,AbbVie,core,Biotechnology,ヘルスケア,0.551,-0.57,40285697,73136609,0.021,0.179,-0.158,288.6,-0.58
-LNT,Alliant Energy,core,Electric Utilities,公益事業,0.551,-0.64,3266954,5933344,0.002,0.014,-0.013,73.8,+2.31
-OKLO,Oklo Inc.,hot,,不明,0.548,-0.70,5237526,9563739,0.003,0.021,-0.018,21.6,+7.92
-EOG,EOG Resources,core,Oil & Gas Exploration & Production,エネルギー,0.546,-0.92,13378774,24508839,0.007,0.058,-0.051,149.9,+2.77
-DLR,Digital Realty,core,Data Center REITs,不動産,0.545,-0.37,8419975,15451614,0.004,0.046,-0.042,168.7,+2.56
-HSIC,Henry Schein,core,Health Care Distributors,ヘルスケア,0.545,-0.71,3206238,5886131,0.002,0.014,-0.012,85.2,+0.18
-U,Unity Software Inc.,hot,,不明,0.544,-0.57,14275839,26229580,0.007,0.064,-0.056,50.5,+5.73
-APO,Apollo Global Management,core,Asset Management & Custody Banks,金融,0.542,-0.50,9697704,17894106,0.005,0.051,-0.046,122.9,+6.02
-WST,West Pharmaceutical Services,core,Health Care Supplies,ヘルスケア,0.542,-0.71,7924806,14624594,0.004,0.036,-0.032,366.7,-8.61
-PPTA,Perpetua Resources Corp.,hot,,不明,0.541,-0.70,732565,1353784,0.000,0.003,-0.002,17.7,+21.25
-RMD,ResMed,core,Health Care Equipment,ヘルスケア,0.541,-0.69,5666896,10483538,0.003,0.025,-0.022,241.1,+0.82
-AXON,Axon Enterprise,leader,Aerospace & Defense,資本財,0.540,-0.67,14288872,26485061,0.007,0.060,-0.053,369.3,+22.35
-AON,Aon plc,core,Insurance Brokers,金融,0.536,-0.69,8022881,14981687,0.004,0.038,-0.034,337.8,+1.39
-PLTR,Palantir Technologies,leader,Application Software,情報技術,0.534,-0.68,83772400,157019982,0.044,0.411,-0.367,179.4,+12.67
-TROW,T. Rowe Price,core,Asset Management & Custody Banks,金融,0.528,-0.78,4615008,8741342,0.002,0.021,-0.018,105.0,+2.37
-CAH,Cardinal Health,core,Health Care Distributors,ヘルスケア,0.526,-0.72,13624268,25885325,0.007,0.064,-0.057,269.3,-0.35
-HIG,Hartford (The),core,Property & Casualty Insurance,金融,0.524,-0.71,4062933,7753453,0.002,0.018,-0.016,134.1,-2.18
-ALGN,Align Technology,core,Health Care Supplies,ヘルスケア,0.524,-0.68,2837828,5419767,0.001,0.013,-0.012,155.8,-3.48
-ES,Eversource Energy,core,Electric Utilities,公益事業,0.523,-0.75,4156047,7947648,0.002,0.018,-0.016,72.2,+1.48
-PTC,PTC Inc.,core,Application Software,情報技術,0.523,-0.75,6548488,12522753,0.003,0.029,-0.026,196.7,+0.37
-MSCI,MSCI Inc.,core,Financial Exchanges & Data,金融,0.520,-0.72,6710129,12915135,0.003,0.033,-0.029,663.3,+5.86
-CVS,CVS Health,core,Health Care Services,ヘルスケア,0.519,-0.54,22435483,43233052,0.012,0.111,-0.099,86.1,+8.05
-UNH,UnitedHealth Group,core,Managed Health Care,ヘルスケア,0.516,-0.64,58759891,113782412,0.031,0.269,-0.239,365.0,+10.02
-APP,AppLovin,leader,Application Software,コミュニケーション・サービス,0.516,-0.91,58175759,112735378,0.030,0.225,-0.195,383.5,+2.19
-JCI,Johnson Controls,core,Building Products,資本財,0.515,-0.68,14079915,27318407,0.007,0.067,-0.060,143.9,+5.92
-TMUS,T-Mobile US,leader,Wireless Telecommunication Services,コミュニケーション・サービス,0.511,-0.65,13648768,26731321,0.007,0.070,-0.063,169.7,+1.61
-EQT,EQT Corporation,core,Oil & Gas Exploration & Production,エネルギー,0.510,-0.89,10984927,21523596,0.006,0.044,-0.039,51.0,+5.18
-MS,Morgan Stanley,core,Investment Banking & Brokerage,金融,0.510,-0.79,28928508,56755557,0.015,0.120,-0.105,171.0,-0.11
-SPOT,Spotify Technology S.A.,hot,,不明,0.508,-0.61,21180743,41683248,0.011,0.109,-0.098,636.5,+8.70
-NKE,"Nike, Inc.",core,"Apparel, Accessories & Luxury Goods",一般消費財,0.507,-0.74,22217960,43811678,0.012,0.102,-0.090,35.7,+3.91
-APH,Amphenol,core,Electronic Components,情報技術,0.505,-0.66,29494690,58409897,0.015,0.142,-0.127,79.7,+5.29
-DELL,Dell Technologies,core,"Technology Hardware, Storage & Peripherals",情報技術,0.504,-0.72,101239415,200914660,0.053,0.497,-0.444,362.3,+18.63
-LIN,Linde plc,leader,Industrial Gases,素材,0.503,-0.64,19637684,39016216,0.010,0.108,-0.098,530.9,+3.20
-J,Jacobs Solutions,core,Construction & Engineering,資本財,0.503,-0.70,3168098,6297783,0.002,0.016,-0.015,154.7,+2.08
-WSM,"Williams-Sonoma, Inc.",core,Homefurnishing Retail,一般消費財,0.501,-0.57,7594289,15170814,0.004,0.039,-0.035,193.7,-7.95
-HUBB,Hubbell Incorporated,core,Industrial Machinery & Supplies & Components,資本財,0.497,-0.74,5586115,11237625,0.003,0.027,-0.025,448.2,+5.53
-DVA,DaVita,core,Health Care Services,ヘルスケア,0.497,-0.51,2230603,4487887,0.001,0.012,-0.010,166.0,+3.91
-IRM,Iron Mountain,core,Other Specialized REITs,不動産,0.497,-0.74,3398971,6842014,0.002,0.018,-0.016,105.1,-0.43
-NDSN,Nordson Corporation,core,Industrial Machinery & Supplies & Components,資本財,0.496,-0.69,1615683,3257892,0.001,0.009,-0.008,337.3,+5.71
-ATO,Atmos Energy,core,Gas Utilities,公益事業,0.491,-0.77,3971617,8081161,0.002,0.020,-0.018,172.6,+2.63
-GPN,Global Payments,core,Transaction & Payment Processing Services,金融,0.491,-0.50,4789128,9760743,0.002,0.027,-0.025,95.2,+4.25
-GILD,Gilead Sciences,leader,Biotechnology,ヘルスケア,0.490,-0.85,21626493,44102245,0.011,0.106,-0.095,175.6,+2.15
-HUT,Hut 8 Corp.,hot,,不明,0.490,-1.04,9998317,20421093,0.005,0.043,-0.037,60.3,+23.96
-IEX,IDEX Corporation,core,Industrial Machinery & Supplies & Components,資本財,0.490,-0.71,3428119,7003244,0.002,0.019,-0.017,237.2,+5.09
-EQIX,Equinix,core,Data Center REITs,不動産,0.489,-0.45,12806435,26187971,0.007,0.067,-0.060,1006.3,+2.96
-KMI,Kinder Morgan,core,Oil & Gas Storage & Transportation,エネルギー,0.489,-0.89,9115284,18659488,0.005,0.041,-0.036,33.0,+8.53
-TXN,Texas Instruments,leader,Semiconductors,半導体,0.487,-0.69,41334251,84874480,0.022,0.225,-0.203,286.1,+3.22
-VMC,Vulcan Materials Company,core,Construction Materials,素材,0.482,-0.54,6452446,13396402,0.003,0.035,-0.032,293.9,+5.01
-OKTA,"Okta, Inc.",hot,,情報技術,0.481,-0.77,27412401,56977640,0.014,0.121,-0.106,233.3,+13.09
-BKR,Baker Hughes,leader,Oil & Gas Equipment & Services,エネルギー,0.481,-0.86,6181015,12849815,0.003,0.030,-0.027,48.9,+7.43
-SWKS,Skyworks Solutions,core,Semiconductors,半導体,0.477,-0.62,7606637,15939878,0.004,0.039,-0.035,84.3,+11.66
-Q,Qnity Electronics,core,Semiconductor Materials & Equipment,半導体,0.472,-0.61,4999078,10580736,0.003,0.025,-0.023,116.8,+5.91
-SBS,Companhia de saneamento Basico,hot,,不明,0.471,-0.72,1708396,3625451,0.001,0.008,-0.007,5.1,+6.70
-BRO,Brown & Brown,core,Insurance Brokers,金融,0.468,-0.72,4078282,8709948,0.002,0.020,-0.018,76.8,+4.92
-CHRW,C.H. Robinson,core,Air Freight & Logistics,資本財,0.465,-0.75,5378835,11558518,0.003,0.028,-0.026,146.7,+8.32
-MTD,Mettler Toledo,core,Life Sciences Tools & Services,ヘルスケア,0.464,-0.55,5264575,11345764,0.003,0.034,-0.032,1709.2,-1.52
-HUM,Humana,core,Managed Health Care,ヘルスケア,0.464,-0.71,10999253,23707877,0.006,0.063,-0.058,437.7,+14.34
-WAT,Waters Corporation,core,Life Sciences Tools & Services,ヘルスケア,0.462,-0.95,12255225,26525568,0.006,0.056,-0.050,489.9,+6.57
-C,Citigroup,core,Diversified Banks,金融,0.462,-1.05,29088426,63009914,0.015,0.136,-0.121,116.4,+2.73
-TMDX,"TransMedics Group, Inc.",hot,,不明,0.459,-0.83,1500180,3265712,0.001,0.007,-0.006,98.1,+7.10
-DE,Deere & Company,core,Agricultural & Farm Machinery,資本財,0.454,-0.66,23382998,51534013,0.012,0.144,-0.132,670.2,+6.38
-FOUR,"Shift4 Payments, Inc.",hot,,不明,0.449,-0.64,1749285,3899163,0.001,0.010,-0.009,44.2,+6.55
-TEL,TE Connectivity,core,Electronic Manufacturing Services,情報技術,0.448,-0.73,8198984,18317902,0.004,0.048,-0.043,217.5,+4.21
-GLW,Corning Inc.,core,Electronic Components,情報技術,0.442,-0.62,20723653,46843374,0.011,0.113,-0.102,113.3,+10.56
-GRAB,Grab Holdings Limited,hot,,不明,0.442,-0.97,6435325,14568683,0.003,0.026,-0.023,2.8,+1.40
-EBAY,eBay Inc.,core,Broadline Retail,一般消費財,0.441,-0.56,14350076,32548554,0.007,0.079,-0.071,107.3,-8.20
-PGR,Progressive Corporation,core,Property & Casualty Insurance,金融,0.439,-0.76,10472177,23867415,0.005,0.056,-0.050,229.4,-0.20
-TT,Trane Technologies,core,Building Products,資本財,0.433,-0.86,12140452,28017454,0.006,0.067,-0.060,425.0,+4.87
-DLTR,Dollar Tree,core,Consumer Staples Merchandise Retail,生活必需品,0.429,-0.69,7458227,17389694,0.004,0.048,-0.044,151.9,+0.94
-TXR,Torex Resources Inc.,hot,,不明,0.429,-0.20,57832,134846,0.000,0.001,-0.001,49.9,+13.32
-RSG,Republic Services,core,Environmental & Facilities Services,資本財,0.429,-0.71,5754563,13428109,0.003,0.032,-0.029,251.2,+1.66
-EXPD,Expeditors International,core,Air Freight & Logistics,資本財,0.425,-0.82,4436899,10434851,0.002,0.025,-0.022,207.8,+7.04
-CPRI,Capri Holdings Limited,hot,,不明,0.413,-0.83,1201808,2907778,0.001,0.007,-0.007,17.8,-1.09
-UAL,United Airlines Holdings,core,Passenger Airlines,資本財,0.411,-1.03,8988933,21879320,0.005,0.046,-0.042,108.3,+1.26
-ZBH,Zimmer Biomet,core,Health Care Equipment,ヘルスケア,0.406,-0.88,4064985,10010613,0.002,0.025,-0.022,108.5,+3.12
-TSEM,Tower Semiconductor Ltd.,hot,,不明,0.404,-0.83,6315350,15636857,0.003,0.037,-0.034,135.2,+6.45
-KNTK,Kinetik Holdings Inc.,hot,,不明,0.399,-0.48,5038098,12624411,0.003,0.040,-0.037,58.5,+10.90
-UGP,Ultrapar Participacoes S.A. (Ne,hot,,不明,0.389,-0.53,457635,1176332,0.000,0.004,-0.003,5.4,+0.65
-TIMB,TIM S.A.,hot,,不明,0.389,-0.49,218119,561283,0.000,0.003,-0.002,19.0,+0.24
-DASH,DoorDash,leader,Specialized Consumer Services,一般消費財,0.383,-0.86,14948033,39058806,0.008,0.089,-0.082,173.0,+7.37
-UHS,Universal Health Services,core,Health Care Facilities,ヘルスケア,0.375,-0.90,1685367,4496539,0.001,0.012,-0.011,178.1,-1.07
-CLBT,Cellebrite DI Ltd.,hot,,不明,0.371,-0.91,257227,692481,0.000,0.002,-0.001,12.0,+7.17
-DAL,Delta Air Lines,core,Passenger Airlines,資本財,0.371,-0.69,6155534,16607330,0.003,0.049,-0.046,83.7,+0.08
-MMM,3M,core,Industrial Conglomerates,資本財,0.369,-0.90,9346397,25332390,0.005,0.057,-0.053,193.4,+5.07
-ADI,Analog Devices,leader,Semiconductors,半導体,0.363,-0.80,31671708,87337215,0.016,0.221,-0.204,356.2,+7.70
-CRL,Charles River Laboratories,core,Life Sciences Tools & Services,ヘルスケア,0.354,-0.84,4058565,11468299,0.002,0.030,-0.028,364.2,+6.67
-SHG,Shinhan Financial Group Co Ltd,hot,,不明,0.344,-0.99,256488,744578,0.000,0.002,-0.001,66.2,+3.73
-IQV,IQVIA,core,Life Sciences Tools & Services,ヘルスケア,0.325,-0.98,6402215,19678281,0.003,0.047,-0.044,264.5,+4.74
-GAP,"Gap, Inc. (The)",hot,,不明,0.321,-0.67,2598160,8094959,0.001,0.022,-0.020,21.7,-0.90
-ITUB,Itau Unibanco Banco Holding SA,hot,,不明,0.307,-1.02,4598589,14960121,0.002,0.030,-0.028,7.2,+4.05
-SA,"Seabridge Gold, Inc.",hot,,不明,0.304,-0.65,327674,1078654,0.000,0.003,-0.003,23.6,+24.76
-IPAR,"Interparfums, Inc.",hot,,不明,0.303,-1.13,449394,1481095,0.000,0.003,-0.003,142.5,+3.94
-TGLS,Tecnoglass Holdings Inc.,hot,,不明,0.288,-0.74,912083,3169219,0.000,0.008,-0.007,56.2,+6.05
-GLOB,Globant S.A.,hot,,不明,0.279,-0.92,1026658,3678601,0.001,0.009,-0.008,48.4,+3.73
-STN,Stantec Inc,hot,,不明,0.263,-0.85,479928,1821980,0.000,0.004,-0.004,92.4,+6.35
-MNDY,monday.com Ltd.,hot,,不明,0.256,-1.19,542603,2121360,0.000,0.005,-0.005,70.9,-4.24
+NVDA,Nvidia,leader,Semiconductors,半導体,26.856,4.93,127705172627,4755234065,80.879,28.457,+52.422,139.0,-11.73
+AES,AES Corporation,core,Independent Power Producers & Energy Traders,公益事業,20.063,7.74,78372306,3906370,0.050,0.012,+0.038,15.1,+0.13
+BIPC,Brookfield Infrastructure Corpo,hot,,不明,12.274,3.35,187906106,15309700,0.119,0.046,+0.073,43.1,+9.14
+MSFT,Microsoft,leader,Systems Software,情報技術,9.090,3.41,5324637048,585787635,3.372,1.780,+1.592,451.7,-7.87
+INTC,Intel,leader,Semiconductors,半導体,8.930,7.87,3276024704,366859865,2.075,0.788,+1.287,59.9,+5.74
+CCC,CCC Intelligent Solutions Holdi,hot,,不明,7.620,3.95,42633397,5595064,0.027,0.017,+0.010,7.7,+0.00
+IT,Gartner,core,IT Consulting & Other Services,情報技術,7.533,4.58,48280785,6409396,0.031,0.016,+0.014,193.6,+9.33
+MAR,Marriott International,leader,"Hotels, Resorts & Cruise Lines",一般消費財,6.871,3.25,115487750,16808214,0.073,0.047,+0.026,425.4,+2.76
+ADT,ADT Inc.,hot,,不明,6.748,1.90,57526903,8524940,0.036,0.029,+0.007,9.9,+0.56
+PLBL,Polibeli Group Ltd,hot,,不明,6.467,3.21,274257,42412,0.000,0.000,+0.000,7.7,-3.65
+IONQ,"IonQ, Inc.",hot,,不明,6.188,1.98,206117388,33307923,0.131,0.118,+0.012,35.6,+56.96
+AYA,Aya Gold & Silver Inc.,hot,,不明,6.187,4.08,7236066,1169620,0.005,0.003,+0.002,24.0,+31.30
+SKE,Skeena Resources Limited,hot,,不明,4.990,1.15,3989342,799466,0.003,0.003,-0.000,31.9,+25.52
+FFIV,"F5, Inc.",core,Communications Equipment,情報技術,4.987,0.66,43543901,8732228,0.028,0.041,-0.013,387.9,+21.98
+TECH,Bio-Techne,core,Life Sciences Tools & Services,ヘルスケア,4.831,2.21,69261879,14338089,0.044,0.035,+0.009,73.0,+0.37
+HIG,Hartford (The),core,Property & Casualty Insurance,金融,4.501,2.80,34352439,7632039,0.022,0.019,+0.003,134.4,-1.93
+PFE,Pfizer,core,Pharmaceuticals,ヘルスケア,4.277,3.70,136189115,31842630,0.086,0.074,+0.012,28.9,+5.22
+CI,Cigna,core,Health Care Services,ヘルスケア,3.751,2.10,86079334,22950827,0.055,0.053,+0.001,275.5,+2.24
+IBKR,Interactive Brokers,core,Investment Banking & Brokerage,金融,3.431,1.84,55556898,16191168,0.035,0.041,-0.006,76.1,+1.39
+RGTI,"Rigetti Computing, Inc.",hot,,不明,3.294,0.94,32371629,9827567,0.021,0.030,-0.010,12.2,+58.55
+BEN,Franklin Resources,core,Asset Management & Custody Banks,金融,3.233,1.37,11438390,3538282,0.007,0.009,-0.002,34.7,+4.99
+ABBV,AbbVie,core,Biotechnology,ヘルスケア,3.206,1.26,235660838,73509194,0.149,0.182,-0.033,289.9,-0.13
+IBM,IBM,core,IT Consulting & Other Services,情報技術,3.107,0.72,148121941,47667051,0.094,0.153,-0.060,278.1,+19.90
+CECO,CECO Environmental Corp.,hot,,不明,3.096,0.43,7302298,2358493,0.005,0.008,-0.003,55.8,+11.99
+CDE,"Coeur Mining, Inc.",hot,,不明,3.037,1.43,95116214,31317466,0.060,0.068,-0.008,13.5,+21.05
+ALNY,"Alnylam Pharmaceuticals, Inc.",leader,,不明,2.963,1.45,62043359,20942130,0.039,0.053,-0.014,179.8,+13.89
+QBTS,D-Wave Quantum Inc. Common Stock,hot,,不明,2.832,0.82,25854707,9128734,0.016,0.027,-0.010,10.8,+57.60
+CSX,CSX Corporation,leader,Rail Transportation,資本財,2.776,1.23,53773461,19367551,0.034,0.048,-0.014,52.6,+6.88
+EMR,Emerson Electric,core,Electrical Components & Equipment,資本財,2.685,1.34,54454047,20277563,0.034,0.047,-0.013,169.1,+7.96
+INFQ,"Infleqtion, Inc.",hot,,不明,2.654,0.16,10783844,4062722,0.007,0.014,-0.008,10.1,+60.41
+AMGN,Amgen,leader,Biotechnology,ヘルスケア,2.611,1.06,126350859,48394016,0.080,0.118,-0.038,487.5,+7.64
+LFTO,"Liftoff Mobile, Inc.",hot,,不明,2.542,0.35,9000853,3540380,0.006,0.011,-0.005,25.2,+10.35
+CPT,Camden Property Trust,core,Multi-Family Residential REITs,不動産,2.233,0.63,9403841,4211837,0.006,0.011,-0.005,99.5,+4.56
+BF-B,Brown–Forman,core,Distillers & Vintners,生活必需品,2.228,0.52,8437561,3786379,0.005,0.010,-0.005,30.1,+3.73
+NRG,NRG Energy,core,Independent Power Producers & Energy Traders,公益事業,2.206,0.47,28787158,13051992,0.018,0.036,-0.017,99.7,+6.33
+PCG,PG&E Corporation,core,Multi-Utilities,公益事業,2.199,0.64,32946556,14981084,0.021,0.040,-0.019,14.8,+5.98
+MCK,McKesson Corporation,core,Health Care Distributors,ヘルスケア,2.108,0.97,66500068,31553277,0.042,0.070,-0.028,1068.3,+2.03
+SNPS,Synopsys,leader,Application Software,情報技術,2.094,0.94,70374483,33607148,0.045,0.073,-0.029,414.3,-1.03
+CTSH,Cognizant,core,IT Consulting & Other Services,情報技術,2.073,0.57,21370514,10306947,0.014,0.025,-0.012,67.1,+13.69
+MAAS,Maase Inc.,hot,,不明,2.041,0.26,136533,66889,0.000,0.000,-0.000,14.8,+48.95
+UBER,Uber,core,Passenger Ground Transportation,資本財,2.006,0.45,113917539,56799818,0.072,0.135,-0.063,65.4,+2.27
+REGN,Regeneron Pharmaceuticals,leader,Biotechnology,ヘルスケア,1.994,0.61,64064110,32120957,0.041,0.079,-0.038,1019.5,+7.05
+ON,ON Semiconductor,core,Semiconductors,半導体,1.975,0.59,57563798,29142289,0.036,0.068,-0.032,68.9,+8.57
+MMM,3M,core,Industrial Conglomerates,資本財,1.955,0.70,50195357,25674187,0.032,0.058,-0.026,193.8,+5.27
+SMR,NuScale Power Corporation,hot,,不明,1.877,0.58,12861225,6852754,0.008,0.015,-0.007,3.8,+12.62
+LLY,Lilly (Eli),core,Pharmaceuticals,ヘルスケア,1.855,0.72,371994284,200579233,0.236,0.445,-0.210,1433.8,+4.31
+FTNT,Fortinet,leader,Systems Software,情報技術,1.772,0.11,53798624,30356545,0.034,0.087,-0.053,174.2,+31.90
+TSCO,Tractor Supply,core,Other Specialty Retail,一般消費財,1.747,0.35,34037883,19486342,0.022,0.047,-0.025,37.6,-0.13
+DXCM,Dexcom,leader,Health Care Equipment,ヘルスケア,1.706,-0.17,19906256,11670362,0.013,0.048,-0.035,72.2,-11.27
+ORCL,Oracle Corporation,core,Application Software,情報技術,1.695,0.59,271965294,160431022,0.172,0.349,-0.177,98.1,-11.25
+SOFI,"SoFi Technologies, Inc.",hot,,不明,1.682,0.67,68392837,40666541,0.043,0.083,-0.040,13.1,+0.81
+BAC,Bank of America,core,Diversified Banks,金融,1.668,0.48,123525362,74074175,0.078,0.171,-0.092,46.7,-2.50
+COO,Cooper Companies (The),core,Health Care Supplies,ヘルスケア,1.644,0.10,16886329,10269599,0.011,0.027,-0.017,60.3,+1.80
+NEE,NextEra Energy,core,Multi-Utilities,公益事業,1.599,0.38,59293740,37090677,0.038,0.084,-0.046,87.6,+4.93
+CHTR,Charter Communications,core,Cable & Satellite,コミュニケーション・サービス,1.587,0.09,29504124,18587420,0.019,0.049,-0.030,151.2,+17.75
+KHC,Kraft Heinz,core,Packaged Foods & Meats,生活必需品,1.570,0.38,34638918,22070018,0.022,0.048,-0.026,25.6,+2.08
+TRGP,Targa Resources,core,Oil & Gas Storage & Transportation,エネルギー,1.548,0.08,27788073,17956425,0.018,0.047,-0.029,306.6,+11.46
+BIIB,Biogen,core,Biotechnology,ヘルスケア,1.492,-0.23,22345698,14978249,0.014,0.060,-0.046,301.5,+15.13
+WYNN,Wynn Resorts,core,Casinos & Gaming,一般消費財,1.477,0.01,9508892,6437972,0.006,0.017,-0.011,82.3,-0.62
+LASR,"nLIGHT, Inc.",hot,,不明,1.468,0.00,1711128,1165540,0.001,0.003,-0.002,41.0,+17.74
+TKO,TKO Group Holdings,core,Movies & Entertainment,コミュニケーション・サービス,1.463,0.30,14865939,10157839,0.009,0.022,-0.012,206.6,+12.39
+NEM,Newmont,core,Gold,素材,1.457,0.23,48167069,33049156,0.031,0.074,-0.044,115.0,+15.14
+MSTR,Strategy Inc Common Stock Class A,leader,,不明,1.436,0.04,173931568,121153971,0.110,0.301,-0.191,65.9,-19.63
+DUOL,"Duolingo, Inc.",hot,,不明,1.386,-0.00,8496561,6132336,0.005,0.015,-0.010,166.2,+12.86
+NOW,ServiceNow,core,Systems Software,情報技術,1.381,0.02,102569968,74295971,0.065,0.180,-0.115,86.9,-3.65
+FSLR,First Solar,core,Semiconductors,半導体,1.368,0.10,25876493,18918576,0.016,0.043,-0.027,149.6,+4.88
+F,Ford Motor Company,core,Automobile Manufacturers,一般消費財,1.358,0.52,60014034,44208409,0.038,0.089,-0.051,11.8,+2.47
+BMY,Bristol Myers Squibb,core,Pharmaceuticals,ヘルスケア,1.352,-0.05,31290817,23151232,0.020,0.058,-0.038,64.6,+7.25
+CSCO,Cisco,leader,Communications Equipment,情報技術,1.317,-0.11,92970208,70583984,0.059,0.183,-0.124,109.3,+14.88
+NFLX,Netflix,leader,Movies & Entertainment,コミュニケーション・サービス,1.309,-0.04,139840418,106867306,0.089,0.258,-0.169,59.2,+2.45
+WULF,TeraWulf Inc.,hot,,不明,1.296,0.14,41967086,32370850,0.027,0.070,-0.044,11.4,+9.39
+VEEV,Veeva Systems,core,Health Care Technology,ヘルスケア,1.291,-0.13,21975110,17025191,0.014,0.044,-0.030,269.7,+0.39
+UI,Ubiquiti Inc.,hot,,不明,1.280,0.41,4355106,3402933,0.003,0.007,-0.004,756.3,+21.07
+XEL,Xcel Energy,leader,Multi-Utilities,公益事業,1.279,0.00,33632381,26298773,0.021,0.060,-0.038,82.0,+2.55
+FCX,Freeport-McMoRan,core,Copper,素材,1.278,-0.11,49801342,38960584,0.032,0.104,-0.072,54.7,+15.43
+CMCSA,Comcast,leader,Cable & Satellite,コミュニケーション・サービス,1.259,-0.00,37725272,29964310,0.024,0.067,-0.043,24.9,+0.11
+RDDT,"Reddit, Inc.",hot,,コミュニケーション・サービス,1.254,-0.00,21972996,17524026,0.014,0.039,-0.025,98.9,+11.50
+ABEV,Ambev S.A.,hot,,不明,1.250,-0.10,4207561,3367028,0.003,0.009,-0.006,2.8,+3.13
+BDX,Becton Dickinson,core,Health Care Equipment,ヘルスケア,1.247,-0.02,15890923,12746342,0.010,0.029,-0.019,218.4,+2.12
+LVS,Las Vegas Sands,core,Casinos & Gaming,一般消費財,1.240,-0.03,17620022,14206647,0.011,0.032,-0.021,36.4,-7.30
+URI,United Rentals,core,Trading Companies & Distributors,資本財,1.238,-0.15,40086831,32368036,0.025,0.085,-0.060,1140.9,+11.90
+FICO,Fair Isaac,core,Application Software,情報技術,1.236,-0.22,20358624,16468974,0.013,0.052,-0.039,656.1,-8.89
+IP,International Paper,core,Paper & Plastic Packaging Products & Materials,素材,1.234,-0.20,15257851,12364291,0.010,0.032,-0.023,33.3,+16.82
+VST,Vistra Corp.,core,Electric Utilities,公益事業,1.232,-0.05,30729388,24940279,0.019,0.057,-0.038,129.3,+7.35
+CRM,Salesforce,core,Application Software,情報技術,1.232,-0.19,101781458,82645935,0.064,0.228,-0.164,184.2,-0.60
+PRU,Prudential Financial,core,Life & Health Insurance,金融,1.230,-0.18,8457879,6875722,0.005,0.018,-0.013,119.7,+1.61
+NIO,NIO Inc.,hot,,不明,1.228,0.15,11835282,9634633,0.007,0.020,-0.012,2.4,-2.58
+CIFR,Cipher Digital Inc.,hot,,不明,1.226,0.01,23101859,18837384,0.015,0.041,-0.026,7.2,+22.10
+TSN,Tyson Foods,core,Packaged Foods & Meats,生活必需品,1.226,-0.16,8199792,6690198,0.005,0.019,-0.014,63.6,+0.69
+PAYX,Paychex,leader,Human Resource & Employment Services,資本財,1.224,-0.18,9731681,7950111,0.006,0.021,-0.015,117.0,+3.80
+NET,"Cloudflare, Inc.",hot,,不明,1.217,-0.26,76590949,62934376,0.049,0.185,-0.136,368.3,+28.53
+D,Dominion Energy,core,Multi-Utilities,公益事業,1.216,-0.10,14412786,11848554,0.009,0.028,-0.019,69.3,+4.35
+KLAR,Klarna Group plc,hot,,不明,1.212,0.03,6428055,5305601,0.004,0.011,-0.007,14.5,+11.31
+GPC,Genuine Parts Company,core,Distributors,一般消費財,1.209,-0.14,5771743,4774436,0.004,0.012,-0.008,126.4,+5.50
+ALAB,"Astera Labs, Inc. Common Stock",leader,,不明,1.201,-0.14,66911261,55698517,0.042,0.133,-0.091,204.0,-1.32
+JNJ,Johnson & Johnson,core,Pharmaceuticals,ヘルスケア,1.195,-0.07,89417676,74835962,0.057,0.169,-0.112,267.7,-0.31
+SNDK,Sandisk,leader,"Technology Hardware, Storage & Peripherals",情報技術,1.188,-0.17,742158363,624928275,0.470,1.594,-1.124,103.5,+26.76
+AOS,A. O. Smith,core,Building Products,資本財,1.187,-0.25,3782565,3186396,0.002,0.009,-0.007,67.9,+4.58
+BBD,Banco Bradesco Sa,hot,,不明,1.183,-0.11,11033880,9330019,0.007,0.022,-0.015,2.5,+6.11
+QCOM,Qualcomm,leader,Semiconductors,半導体,1.180,-0.14,95848040,81199513,0.061,0.201,-0.140,167.0,+3.91
+DDOG,Datadog,leader,Application Software,情報技術,1.176,-0.16,53039102,45094399,0.034,0.107,-0.073,186.5,+12.08
+GNRC,Generac,core,Heavy Electrical Equipment,資本財,1.174,-0.21,12395217,10557177,0.008,0.027,-0.019,227.5,+14.22
+EQPT,EquipmentShare.com Inc,hot,,不明,1.169,-0.05,2663934,2278204,0.002,0.005,-0.003,18.0,+28.05
+AIG,American International Group,core,Multi-line Insurance,金融,1.168,-0.19,9881517,8458048,0.006,0.022,-0.015,80.1,-0.27
+AME,Ametek,core,Electrical Components & Equipment,資本財,1.165,-0.16,13741034,11791763,0.009,0.028,-0.019,241.5,+5.61
+ETR,Entergy,core,Electric Utilities,公益事業,1.165,-0.19,20387824,17498587,0.013,0.043,-0.030,110.1,+3.77
+CRWD,CrowdStrike,leader,Systems Software,情報技術,1.159,-0.19,174212754,150327500,0.110,0.449,-0.339,265.6,+24.92
+BBY,Best Buy,core,Computer & Electronics Retail,一般消費財,1.157,-0.28,15080819,13037100,0.010,0.037,-0.028,106.1,+7.78
+GUNN,Gunnison Copper Corp.,hot,,不明,1.154,-0.25,18724,16226,0.000,0.000,-0.000,6.6,+16.62
+FIS,Fidelity National Information Services,core,Transaction & Payment Processing Services,金融,1.152,-0.16,10917776,9481168,0.007,0.023,-0.016,26.3,-1.37
+NUE,Nucor,core,Steel,素材,1.150,-0.13,15443771,13435092,0.010,0.030,-0.021,270.9,+11.53
+NU,Nu Holdings Ltd.,hot,,不明,1.144,-0.07,50529922,44176199,0.032,0.095,-0.063,12.1,+1.81
+NSC,Norfolk Southern,core,Rail Transportation,資本財,1.141,-0.17,18612300,16313015,0.012,0.038,-0.026,339.0,+8.00
+EW,Edwards Lifesciences,core,Health Care Equipment,ヘルスケア,1.139,-0.24,16620714,14589636,0.011,0.037,-0.027,108.2,+3.70
+KEY,KeyCorp,core,Regional Banks,金融,1.127,-0.03,18645018,16550545,0.012,0.034,-0.022,19.3,-1.78
+ANT,"Anthropic, PBC",hot,,不明,1.109,-0.31,1405946457,1267592180,0.890,5.046,-4.155,121.8,+48.29
+VRSN,Verisign,core,Internet Services & Infrastructure,情報技術,1.108,-0.26,16904183,15250638,0.011,0.038,-0.027,342.6,+8.98
+MNST,Monster Beverage,leader,Soft Drinks & Non-alcoholic Beverages,生活必需品,1.104,-0.22,19937404,18053417,0.013,0.043,-0.030,45.0,+6.50
+LYB,LyondellBasell,core,Specialty Chemicals,素材,1.100,-0.20,11184133,10171890,0.007,0.024,-0.017,55.2,+0.93
+LEN,Lennar,core,Homebuilding,一般消費財,1.095,-0.13,18048220,16478365,0.011,0.035,-0.024,80.8,-1.44
+DRI,Darden Restaurants,core,Restaurants,一般消費財,1.095,-0.21,10487843,9580610,0.007,0.023,-0.016,243.4,+4.02
+NDAQ,"Nasdaq, Inc.",core,Financial Exchanges & Data,金融,1.094,-0.18,14537594,13286144,0.009,0.030,-0.021,112.4,+6.85
+INCY,Incyte,core,Biotechnology,ヘルスケア,1.092,-0.18,8047412,7372386,0.005,0.017,-0.012,119.7,+1.13
+NTSK,"Netskope, Inc.",hot,,不明,1.090,-0.30,16474038,15116152,0.010,0.047,-0.036,35.6,+37.28
+FOXA,Fox Corporation (Class A),core,Broadcasting,コミュニケーション・サービス,1.088,-0.19,14233713,13078670,0.009,0.030,-0.021,69.4,+8.64
+PODD,Insulet Corporation,core,Health Care Equipment,ヘルスケア,1.088,-0.19,10546254,9691056,0.007,0.021,-0.015,133.8,+2.29
+FDXF,FedEx Freight,core,Cargo Ground Transportation,資本財,1.088,-0.26,7219630,6636055,0.005,0.017,-0.013,130.8,+13.67
+AMT,American Tower,core,Telecom Tower REITs,不動産,1.087,-0.25,14995242,13797964,0.009,0.041,-0.032,186.4,+4.36
+CBRS,Cerebras Systems Inc.,hot,,不明,1.085,-0.26,68119980,62777913,0.043,0.175,-0.132,108.7,+14.05
+MLM,Martin Marietta Materials,core,Construction Materials,素材,1.079,-0.22,23131028,21433583,0.015,0.050,-0.035,562.5,+8.50
+AFL,Aflac,core,Life & Health Insurance,金融,1.076,-0.27,8344666,7758279,0.005,0.020,-0.015,123.2,-1.31
+EVRG,Evergy,core,Electric Utilities,公益事業,1.063,-0.31,6268112,5894611,0.004,0.015,-0.011,88.3,+2.09
+NVR,"NVR, Inc.",core,Homebuilding,一般消費財,1.063,-0.13,15010250,14118687,0.010,0.029,-0.019,5736.2,+2.80
+DG,Dollar General,core,Consumer Staples Merchandise Retail,生活必需品,1.060,-0.30,23246271,21936709,0.015,0.058,-0.043,137.0,-0.39
+EXK,Endeavour Silver Corporation,hot,,不明,1.055,-0.23,3220811,3052332,0.002,0.009,-0.007,7.1,+19.48
+LFST,"LifeStance Health Group, Inc.",hot,,不明,1.050,-0.35,7387550,7033933,0.005,0.026,-0.021,14.3,-0.52
+MAS,Masco,core,Building Products,資本財,1.041,-0.31,6770536,6506213,0.004,0.016,-0.011,88.1,+3.56
+BULL,Webull Corporation,hot,,不明,1.036,-0.30,2880498,2781371,0.002,0.006,-0.004,4.0,-8.41
+BXP,"BXP, Inc.",core,Office REITs,不動産,1.035,-0.29,2791583,2697299,0.002,0.007,-0.005,62.6,+2.47
+MDLZ,Mondelez International,leader,Packaged Foods & Meats,生活必需品,1.035,-0.29,20920786,20223011,0.013,0.050,-0.037,66.7,+1.03
+FITB,Fifth Third Bancorp,core,Regional Banks,金融,1.034,-0.25,16033122,15507712,0.010,0.034,-0.024,50.1,-0.83
+AXTI,AXT Inc,hot,,不明,1.032,-0.26,18239312,17675595,0.012,0.039,-0.028,37.9,+7.42
+AAL,"American Airlines Group, Inc.",hot,,不明,1.028,-0.13,57677853,56128406,0.037,0.107,-0.071,12.4,-1.51
+BTG,B2Gold Corp,hot,,不明,1.025,-0.25,8922678,8702736,0.006,0.019,-0.013,5.1,+16.07
+NTRS,Northern Trust,core,Asset Management & Custody Banks,金融,1.019,-0.34,4841385,4749782,0.003,0.013,-0.010,168.1,+1.85
+PANW,Palo Alto Networks,leader,Systems Software,情報技術,1.016,-0.37,161822275,159293435,0.102,0.463,-0.361,462.0,+30.24
+SBSW,D/B/A Sibanye-Stillwater Limite,hot,,不明,1.011,-0.25,2800683,2769690,0.002,0.006,-0.005,8.8,+16.36
+TDY,Teledyne Technologies,core,Electronic Equipment & Instruments,情報技術,1.010,-0.26,8298079,8217840,0.005,0.018,-0.013,680.7,+8.82
+IREN,IREN LIMITED,hot,,不明,1.008,-0.38,63525243,62999194,0.040,0.149,-0.109,14.7,+8.24
+GM,General Motors,core,Automobile Manufacturers,一般消費財,1.007,-0.20,20518644,20383284,0.013,0.056,-0.043,84.6,+4.30
+ULTA,Ulta Beauty,core,Other Specialty Retail,一般消費財,1.003,-0.31,18888510,18832791,0.012,0.046,-0.034,675.6,+7.61
+RCI,"Rogers Communication, Inc.",hot,,不明,1.001,-0.25,1903493,1900883,0.001,0.005,-0.004,36.2,+1.17
+CNC,Centene Corporation,core,Managed Health Care,ヘルスケア,0.999,-0.36,11259752,11268130,0.007,0.032,-0.025,66.0,+5.19
+CDNS,Cadence Design Systems,leader,Application Software,情報技術,0.999,-0.39,24666631,24699889,0.016,0.064,-0.048,296.8,-0.34
+APTV,Aptiv,core,Automotive Parts & Equipment,一般消費財,0.997,-0.27,7611427,7633549,0.005,0.017,-0.012,38.6,+2.14
+NXPI,NXP Semiconductors,leader,Semiconductors,半導体,0.995,-0.27,48510379,48767179,0.031,0.136,-0.105,277.9,+13.90
+SBAC,SBA Communications,core,Telecom Tower REITs,不動産,0.991,-0.28,6102949,6156265,0.004,0.014,-0.010,178.2,+4.60
+AZO,AutoZone,core,Automotive Retail,一般消費財,0.988,-0.31,26482882,26798798,0.017,0.062,-0.045,3148.0,-3.79
+HSY,Hershey Company (The),core,Packaged Foods & Meats,生活必需品,0.987,-0.42,14477639,14665222,0.009,0.042,-0.033,179.9,+4.35
+HON,Honeywell Technologies,leader,Industrial Conglomerates,資本財,0.987,-0.32,21197509,21483028,0.013,0.054,-0.040,237.5,+7.63
+BA,Boeing,core,Aerospace & Defense,資本財,0.986,-0.30,54856756,55628628,0.035,0.123,-0.088,172.5,+6.62
+GRMN,Garmin,core,Consumer Electronics,一般消費財,0.982,-0.31,6935754,7059761,0.004,0.020,-0.016,297.3,+7.17
+CASY,Casey's,core,Food Retail,生活必需品,0.982,-0.25,13277101,13521137,0.008,0.030,-0.021,723.1,+5.99
+RTX,RTX Corporation,core,Aerospace & Defense,資本財,0.982,-0.36,26588610,27079741,0.017,0.066,-0.049,207.1,+5.68
+PKG,Packaging Corporation of America,core,Paper & Plastic Packaging Products & Materials,素材,0.982,-0.27,7845856,7991798,0.005,0.022,-0.017,247.7,+4.27
+HURN,Huron Consulting Group Inc.,hot,,不明,0.980,-0.37,1848114,1886654,0.001,0.004,-0.003,184.8,+6.78
+DOC,Healthpeak Properties,core,Health Care REITs,不動産,0.979,-0.25,6057405,6184909,0.004,0.015,-0.011,20.8,+4.95
+BGSI,Boyd Group Services Inc.,hot,,不明,0.976,-0.38,308118,315620,0.000,0.001,-0.001,76.1,+4.52
+CALM,"Cal-Maine Foods, Inc.",hot,,不明,0.970,-0.38,2134852,2200741,0.001,0.006,-0.004,67.8,-3.05
+ALLE,Allegion,core,Building Products,資本財,0.969,-0.32,6469449,6675703,0.004,0.014,-0.010,192.7,+1.80
+NI,NiSource,core,Multi-Utilities,公益事業,0.965,-0.26,9094291,9419792,0.006,0.031,-0.025,44.5,-0.31
+WMB,Williams Companies,core,Oil & Gas Storage & Transportation,エネルギー,0.965,-0.37,22880497,23719415,0.014,0.061,-0.047,72.5,+12.17
+AMD,Advanced Micro Devices,leader,Semiconductors,半導体,0.958,-0.27,804546374,839764696,0.510,2.217,-1.707,451.4,+8.03
+RIG,Transocean Ltd (Switzerland),hot,,不明,0.957,-0.30,17527149,18315517,0.011,0.050,-0.038,4.8,+1.90
+FRPT,"Freshpet, Inc.",hot,,不明,0.956,-0.35,2273540,2378637,0.001,0.006,-0.005,66.9,+6.22
+YUM,Yum! Brands,core,Restaurants,一般消費財,0.953,-0.35,9647544,10119593,0.006,0.029,-0.023,168.6,+2.16
+AVGO,Broadcom,leader,Semiconductors,半導体,0.952,-0.38,353078831,370910721,0.224,1.348,-1.124,318.0,+5.98
+COF,Capital One,core,Consumer Finance,金融,0.945,-0.39,26950991,28514225,0.017,0.065,-0.048,178.2,-0.49
+AG,First Majestic Silver Corp.,hot,,不明,0.944,-0.31,8443752,8947130,0.005,0.023,-0.018,12.7,+15.81
+INTU,Intuit,leader,Application Software,情報技術,0.940,-0.48,42160591,44868582,0.027,0.112,-0.085,285.3,+4.86
+ESS,Essex Property Trust,core,Multi-Family Residential REITs,不動産,0.940,-0.37,4722301,5026027,0.003,0.013,-0.010,276.7,+2.36
+NWS,News Corp (Class B),core,Publishing,コミュニケーション・サービス,0.939,-0.35,1410064,1501440,0.001,0.004,-0.003,29.5,+4.94
+ITW,Illinois Tool Works,core,Industrial Machinery & Supplies & Components,資本財,0.939,-0.43,11820912,12591917,0.007,0.033,-0.025,291.2,+3.97
+BKNG,Booking Holdings,leader,"Hotels, Resorts & Cruise Lines",一般消費財,0.937,-0.39,34535375,36870823,0.022,0.092,-0.070,151.6,+5.28
+XYL,Xylem Inc.,core,Industrial Machinery & Supplies & Components,資本財,0.936,-0.35,10005360,10687932,0.006,0.023,-0.017,101.4,+6.41
+ADBE,Adobe Inc.,leader,Application Software,情報技術,0.936,-0.46,33332537,35619337,0.021,0.083,-0.062,221.9,-1.04
+SNA,Snap-on,core,Industrial Machinery & Supplies & Components,資本財,0.934,-0.32,5074508,5435801,0.003,0.013,-0.010,364.3,+1.65
+WFC,Wells Fargo,core,Diversified Banks,金融,0.934,-0.33,36311837,38897852,0.023,0.103,-0.080,81.1,+2.13
+HST,Host Hotels & Resorts,core,Hotel & Resort REITs,不動産,0.932,-0.32,6425451,6897013,0.004,0.017,-0.013,25.9,+5.51
+CB,Chubb Limited,core,Property & Casualty Insurance,金融,0.927,-0.39,21711481,23430848,0.014,0.053,-0.039,376.2,+2.01
+HAS,Hasbro,core,Leisure Products,一般消費財,0.927,-0.36,11301572,12196754,0.007,0.029,-0.022,113.4,+1.06
+KIM,Kimco Realty,core,Retail REITs,不動産,0.926,-0.31,6373736,6880753,0.004,0.018,-0.014,25.4,+0.34
+JBHT,J.B. Hunt,core,Cargo Ground Transportation,資本財,0.923,-0.41,7559796,8186246,0.005,0.019,-0.015,237.5,+8.61
+CF,CF Industries,core,Fertilizers & Agricultural Chemicals,素材,0.923,-0.32,7390036,8005933,0.005,0.020,-0.016,120.2,+3.32
+MU,Micron Technology,leader,Semiconductors,半導体,0.921,-0.31,1443499034,1567086472,0.914,4.002,-3.088,729.1,+10.44
+VERA,"Vera Therapeutics, Inc.",hot,,不明,0.921,-0.38,1976141,2145903,0.001,0.006,-0.005,36.1,+31.84
+TDG,TransDigm Group,core,Aerospace & Defense,資本財,0.919,-0.41,11383323,12385645,0.007,0.030,-0.023,1222.9,+7.79
+ZTS,Zoetis,core,Pharmaceuticals,ヘルスケア,0.917,-0.36,14200632,15478975,0.009,0.037,-0.028,81.6,+1.74
+STUB,"StubHub Holdings, Inc.",hot,,不明,0.916,-0.40,1054399,1151429,0.001,0.003,-0.002,4.9,+3.72
+OUST,"Ouster, Inc.",hot,,不明,0.913,-0.32,3507717,3841402,0.002,0.009,-0.007,32.8,+23.15
+EG,Everest Group,core,Reinsurance,金融,0.910,-0.39,7224022,7939821,0.005,0.020,-0.016,418.2,-0.59
+PNC,PNC Financial Services,core,Diversified Banks,金融,0.907,-0.36,11922003,13142453,0.008,0.036,-0.029,214.2,-0.98
+IONS,"Ionis Pharmaceuticals, Inc.",hot,,不明,0.907,-0.40,3893729,4292520,0.002,0.012,-0.009,30.8,+8.64
+HSIC,Henry Schein,core,Health Care Distributors,ヘルスケア,0.900,-0.39,5284834,5873008,0.003,0.014,-0.011,85.0,-0.13
+ONDS,Ondas Inc,hot,,不明,0.899,-0.51,8478652,9431530,0.005,0.019,-0.013,4.4,+13.40
+PPC,Pilgrim's Pride Corporation,hot,,不明,0.897,-0.39,884589,986315,0.001,0.003,-0.002,30.3,+6.75
+APD,Air Products,core,Industrial Gases,素材,0.896,-0.35,9236925,10304131,0.006,0.029,-0.023,320.6,+5.89
+LRCX,Lam Research,leader,Semiconductor Materials & Equipment,半導体,0.894,-0.40,106950264,119673008,0.068,0.263,-0.195,200.0,+0.96
+FAST,Fastenal,leader,Trading Companies & Distributors,資本財,0.894,-0.44,13433739,15032640,0.009,0.034,-0.025,54.5,+5.21
+SNAP,Snap Inc.,hot,,不明,0.893,-0.28,9389095,10514185,0.006,0.028,-0.022,5.5,+12.68
+ARM,Arm Holdings plc American Depositary Shares,leader,,不明,0.893,-0.39,50462160,56509770,0.032,0.126,-0.094,164.0,-1.60
+LITE,Lumentum,leader,Communications Equipment,情報技術,0.891,-0.50,122569673,137618948,0.078,0.303,-0.226,587.3,+14.13
+DD,DuPont,core,Specialty Chemicals,資本財,0.889,-0.42,6247962,7030484,0.004,0.017,-0.013,162.6,+8.39
+TYL,Tyler Technologies,core,Application Software,情報技術,0.885,-0.32,8963358,10123199,0.006,0.026,-0.020,433.3,+5.64
+ARES,Ares Management,core,Asset Management & Custody Banks,金融,0.885,-0.46,7832401,8852907,0.005,0.022,-0.017,140.4,+8.65
+GOOG,Alphabet Inc. (Class C),leader,Interactive Media & Services,コミュニケーション・サービス,0.883,-0.34,275808225,312290134,0.175,0.830,-0.655,284.0,+2.69
+CL,Colgate-Palmolive,core,Household Products,生活必需品,0.882,-0.34,16669666,18889695,0.011,0.043,-0.033,98.9,+0.68
+FERG,Ferguson Enterprises Inc.,core,,資本財,0.881,-0.45,10221833,11597175,0.006,0.027,-0.021,259.5,+3.04
+LULU,Lululemon Athletica,core,"Apparel, Accessories & Luxury Goods",一般消費財,0.881,-0.44,12964450,14720258,0.008,0.034,-0.026,103.5,-1.56
+COIN,Coinbase,core,Financial Exchanges & Data,金融,0.879,-0.47,45173386,51403533,0.029,0.124,-0.095,93.1,-12.29
+GEHC,GE HealthCare,leader,Health Care Equipment,ヘルスケア,0.875,-0.42,8477625,9684035,0.005,0.023,-0.018,84.3,+4.45
+HLT,Hilton Worldwide,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.874,-0.45,16727263,19129138,0.011,0.047,-0.037,369.6,+1.67
+LDOS,Leidos,core,Diversified Support Services,資本財,0.872,-0.46,3903815,4475448,0.002,0.012,-0.009,141.3,+12.81
+GIS,General Mills,core,Packaged Foods & Meats,生活必需品,0.871,-0.51,13062028,14992544,0.008,0.034,-0.026,33.6,-3.69
+AKAM,Akamai Technologies,core,Internet Services & Infrastructure,情報技術,0.871,-0.38,23463472,26947953,0.015,0.063,-0.048,106.3,+20.54
+PSA,Public Storage,core,Self-Storage REITs,不動産,0.869,-0.47,7160805,8242726,0.005,0.022,-0.017,340.0,+3.49
+KMB,Kimberly-Clark,core,Household Products,生活必需品,0.868,-0.43,18913389,21783545,0.012,0.053,-0.041,110.3,+2.17
+HDB,HDFC Bank Limited,hot,,不明,0.867,-0.47,14215235,16404071,0.009,0.039,-0.030,28.8,+5.75
+LEU,Centrus Energy Corp.,hot,,不明,0.866,-0.45,2632722,3038517,0.002,0.007,-0.006,86.1,+2.52
+NWSA,News Corp (Class A),core,Publishing,コミュニケーション・サービス,0.865,-0.41,2877142,3327367,0.002,0.008,-0.006,26.4,+3.75
+CRH,CRH plc,core,Construction Materials,素材,0.862,-0.43,18221500,21132455,0.012,0.064,-0.052,96.7,+5.85
+EXTR,"Extreme Networks, Inc.",hot,,不明,0.862,-0.44,1052516,1221486,0.001,0.003,-0.002,28.6,+14.28
+GE,GE Aerospace,core,Aerospace & Defense,資本財,0.862,-0.38,40864362,47433027,0.026,0.131,-0.105,336.9,+5.38
+ADM,Archer Daniels Midland,core,Agricultural Products & Services,生活必需品,0.861,-0.41,7005382,8132016,0.004,0.025,-0.021,66.5,-0.86
+META,Meta Platforms,leader,Interactive Media & Services,コミュニケーション・サービス,0.854,-0.41,393640328,460766430,0.249,1.478,-1.228,634.2,+7.57
+APA,APA Corporation,core,Oil & Gas Exploration & Production,エネルギー,0.854,-0.43,10308943,12074953,0.007,0.024,-0.018,44.8,+0.72
+SYY,Sysco,core,Food Distributors,生活必需品,0.852,-0.40,7002915,8215006,0.004,0.021,-0.016,83.6,+4.85
+VLO,Valero Energy,core,Oil & Gas Refining & Marketing,エネルギー,0.852,-0.47,29609548,34750092,0.019,0.082,-0.063,352.3,+8.44
+OMC,Omnicom Group,core,Advertising,コミュニケーション・サービス,0.849,-0.36,6437076,7586365,0.004,0.024,-0.020,94.2,+8.40
+FDX,FedEx,core,Air Freight & Logistics,資本財,0.848,-0.49,10300292,12152141,0.007,0.031,-0.024,324.9,+6.18
+XERS,"Xeris Biopharma Holdings, Inc.",hot,,不明,0.847,-0.50,1870838,2209480,0.001,0.005,-0.004,19.0,+6.27
+EIX,Edison International,core,Electric Utilities,公益事業,0.846,-0.42,5701496,6742479,0.004,0.017,-0.013,64.9,+4.79
+KLAC,KLA Corporation,leader,Semiconductor Materials & Equipment,半導体,0.845,-0.43,60968864,72114170,0.039,0.173,-0.134,147.9,+8.53
+ACN,Accenture,core,IT Consulting & Other Services,情報技術,0.842,-0.57,42205488,50153022,0.027,0.122,-0.095,260.9,+15.95
+PWR,Quanta Services,core,Construction & Engineering,資本財,0.839,-0.44,41789295,49830521,0.026,0.130,-0.103,657.4,+11.94
+NVO,Novo Nordisk A/S,hot,,不明,0.837,-0.33,17483003,20879096,0.011,0.051,-0.040,41.6,+4.72
+FRVO,Fervo Energy Company,hot,,不明,0.837,-0.48,3775066,4508420,0.002,0.010,-0.008,12.2,+19.95
+EXPE,Expedia Group,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.836,-0.44,10406241,12445436,0.007,0.030,-0.023,259.3,+8.24
+FTV,Fortive,core,Industrial Machinery & Supplies & Components,資本財,0.833,-0.52,4449451,5343761,0.003,0.015,-0.012,68.8,+5.40
+CBOE,Cboe Global Markets,core,Financial Exchanges & Data,金融,0.832,-0.32,12885724,15478885,0.008,0.049,-0.041,371.9,+4.98
+T,AT&T,core,Integrated Telecommunication Services,コミュニケーション・サービス,0.832,-0.55,41587512,50007875,0.026,0.101,-0.074,23.0,+2.58
+FLY,Firefly Aerospace Inc.,hot,,不明,0.824,-0.42,2557609,3102573,0.002,0.008,-0.006,21.9,+16.60
+EL,Estée Lauder Companies (The),core,Personal Care Products,生活必需品,0.819,-0.36,15753569,19230304,0.010,0.054,-0.045,116.7,+12.42
+BR,Broadridge Financial Solutions,core,Data Processing & Outsourced Services,資本財,0.819,-0.45,5682456,6940824,0.004,0.019,-0.015,182.4,-0.03
+COR,Cencora,core,Health Care Distributors,ヘルスケア,0.818,-0.40,14851799,18152656,0.009,0.049,-0.039,357.8,+6.15
+COST,Costco,leader,Consumer Staples Merchandise Retail,生活必需品,0.816,-0.56,81242367,99538459,0.051,0.262,-0.210,1111.1,+3.57
+KR,Kroger,core,Food Retail,生活必需品,0.816,-0.43,19513565,23916858,0.012,0.053,-0.041,70.7,+4.79
+SEI,"Solaris Energy Infrastructure,",hot,,不明,0.814,-0.47,6202353,7621127,0.004,0.022,-0.018,73.2,+25.59
+MRVL,Marvell Technology,leader,Semiconductors,半導体,0.814,-0.54,220567663,271045091,0.140,0.593,-0.453,153.8,+11.64
+GEN,Gen Digital,core,Systems Software,情報技術,0.813,-0.39,9489620,11669759,0.006,0.028,-0.022,32.0,+5.86
+ACGL,Arch Capital Group,core,Property & Casualty Insurance,金融,0.813,-0.42,5145900,6332961,0.003,0.016,-0.013,105.0,-2.95
+NTAP,NetApp,core,"Technology Hardware, Storage & Peripherals",情報技術,0.812,-0.44,17343628,21346330,0.011,0.051,-0.040,175.8,+5.80
+BNY,BNY Mellon,core,Asset Management & Custody Banks,金融,0.811,-0.51,12084272,14909349,0.008,0.036,-0.028,146.4,+1.43
+FIX,Comfort Systems USA,core,Construction & Engineering,資本財,0.810,-0.54,22814504,28164073,0.014,0.062,-0.047,1186.9,+6.51
+ASTS,"AST SpaceMobile, Inc.",hot,,不明,0.810,-0.51,22395225,27649973,0.014,0.056,-0.042,28.9,+18.08
+SKYD,Skydance,core,Movies & Entertainment,コミュニケーション・サービス,0.809,-0.43,3600443,4448405,0.002,0.009,-0.007,6.5,+0.39
+GWW,W. W. Grainger,core,Industrial Machinery & Supplies & Components,資本財,0.809,-0.48,12279926,15181332,0.008,0.034,-0.026,1483.6,+7.08
+HII,Huntington Ingalls Industries,core,Aerospace & Defense,資本財,0.809,-0.42,3457707,4275608,0.002,0.012,-0.010,314.6,+9.39
+DVN,Devon Energy,core,Oil & Gas Exploration & Production,エネルギー,0.808,-0.48,21308661,26357371,0.013,0.069,-0.056,43.4,+6.09
+CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,leader,,不明,0.808,-0.44,5568978,6894903,0.004,0.017,-0.014,120.4,+3.65
+PG,Procter & Gamble,core,Personal Care Products,生活必需品,0.806,-0.43,49540638,61464923,0.031,0.166,-0.135,176.3,+3.49
+AEP,American Electric Power,leader,Electric Utilities,公益事業,0.805,-0.46,9239283,11483615,0.006,0.031,-0.025,130.1,+3.06
+SITM,SiTime Corporation,hot,,不明,0.804,-0.44,13861633,17235583,0.009,0.035,-0.026,442.0,+8.32
+JKHY,Jack Henry & Associates,core,Transaction & Payment Processing Services,金融,0.798,-0.51,3625622,4543238,0.002,0.012,-0.010,175.2,+1.66
+RBLX,Roblox Corporation,hot,,不明,0.796,-0.60,18003341,22603665,0.011,0.054,-0.042,58.5,+12.90
+SYK,Stryker Corporation,core,Health Care Equipment,ヘルスケア,0.796,-0.64,29626022,37224732,0.019,0.078,-0.060,317.1,+1.84
+WY,Weyerhaeuser,core,Timber REITs,不動産,0.795,-0.45,6622311,8328445,0.004,0.022,-0.017,20.5,+4.41
+DGX,Quest Diagnostics,core,Health Care Services,ヘルスケア,0.794,-0.53,9586101,12069454,0.006,0.031,-0.025,269.5,+2.60
+HBAN,Huntington Bancshares,core,Regional Banks,金融,0.794,-0.55,9952743,12533870,0.006,0.029,-0.023,14.4,-1.55
+WEC,WEC Energy Group,core,Electric Utilities,公益事業,0.794,-0.43,8017675,10098309,0.005,0.026,-0.021,119.4,+2.38
+STLA,Stellantis N.V.,hot,,不明,0.793,-0.66,9788529,12346109,0.006,0.025,-0.019,3.4,+0.59
+LUV,Southwest Airlines,core,Passenger Airlines,資本財,0.792,-0.42,5886638,7433869,0.004,0.020,-0.016,47.3,+4.84
+PEG,Public Service Enterprise Group,core,Electric Utilities,公益事業,0.785,-0.47,4942420,6295066,0.003,0.017,-0.013,76.5,+3.46
+PTC,PTC Inc.,core,Application Software,情報技術,0.784,-0.49,9770007,12461421,0.006,0.029,-0.023,196.7,+0.39
+PLD,Prologis,core,Industrial REITs,不動産,0.781,-0.54,11415971,14617230,0.007,0.037,-0.030,128.7,+3.94
+AMCR,Amcor,core,Paper & Plastic Packaging Products & Materials,素材,0.778,-0.47,5221065,6709186,0.003,0.015,-0.012,45.7,+5.51
+ARDT,"Ardent Health, Inc.",hot,,不明,0.777,-0.42,498916,641805,0.000,0.002,-0.001,16.6,+7.41
+UDR,"UDR, Inc.",core,Multi-Family Residential REITs,不動産,0.774,-0.54,3829039,4944855,0.002,0.015,-0.012,37.3,+5.45
+XE,"X-Energy, Inc.",hot,,不明,0.770,-0.56,2907704,3774098,0.002,0.008,-0.006,8.7,-6.98
+CLX,Clorox,core,Household Products,生活必需品,0.770,-0.46,7209663,9365266,0.005,0.025,-0.020,113.9,+9.67
+TRV,Travelers Companies (The),core,Property & Casualty Insurance,金融,0.770,-0.39,16115322,20938568,0.010,0.051,-0.040,409.2,+4.00
+ODFL,Old Dominion,leader,Cargo Ground Transportation,資本財,0.769,-0.57,10379459,13490053,0.007,0.033,-0.026,183.7,+8.88
+MCO,Moody's Corporation,core,Financial Exchanges & Data,金融,0.767,-0.57,11260265,14688546,0.007,0.035,-0.027,493.3,+2.43
+USB,U.S. Bancorp,core,Diversified Banks,金融,0.766,-0.42,14414179,18810236,0.009,0.051,-0.042,56.9,-0.32
+PDD,PDD Holdings Inc. American Depositary Shares,leader,,不明,0.765,-0.58,22278496,29133659,0.014,0.074,-0.059,83.9,-1.71
+XYZ,"Block, Inc.",core,Transaction & Payment Processing Services,金融,0.764,-0.47,17449620,22838069,0.011,0.063,-0.052,77.1,+5.53
+PFG,Principal Financial Group,core,Life & Health Insurance,金融,0.764,-0.49,2712002,3550660,0.002,0.010,-0.008,110.6,+3.41
+COHR,Coherent Corp.,core,Electronic Components,情報技術,0.763,-0.33,87725555,114930533,0.056,0.281,-0.225,251.6,+23.18
+BSX,Boston Scientific,core,Health Care Equipment,ヘルスケア,0.762,-0.56,25656706,33652273,0.016,0.074,-0.058,45.2,+8.12
+JPM,JPMorgan Chase,core,Diversified Banks,金融,0.761,-0.60,62182927,81739663,0.039,0.185,-0.146,319.2,+1.40
+FLEX,Flex Ltd.,core,Electronic Manufacturing Services,情報技術,0.757,-0.43,12287807,16234245,0.008,0.042,-0.034,75.2,+8.39
+SO,Southern Company,core,Electric Utilities,公益事業,0.756,-0.52,18229124,24098186,0.012,0.059,-0.047,96.1,+3.73
+HUM,Humana,core,Managed Health Care,ヘルスケア,0.756,-0.52,17504458,23154938,0.011,0.063,-0.052,438.0,+14.43
+NOC,Northrop Grumman,core,Aerospace & Defense,資本財,0.754,-0.58,10976097,14549285,0.007,0.036,-0.029,586.1,+7.10
+RF,Regions Financial Corporation,core,Regional Banks,金融,0.753,-0.72,13580631,18030268,0.009,0.036,-0.027,26.5,-2.23
+UPS,United Parcel Service,core,Air Freight & Logistics,資本財,0.753,-0.52,22197833,29482363,0.014,0.072,-0.058,120.0,+10.83
+RYTM,"Rhythm Pharmaceuticals, Inc.",hot,,不明,0.751,-0.51,4187120,5575682,0.003,0.013,-0.011,120.3,+2.67
+ELPC,Companhia Paranaense de Energia,hot,,不明,0.748,-0.41,149986,200479,0.000,0.001,-0.001,11.0,+4.70
+CIEN,Ciena,core,Communications Equipment,情報技術,0.748,-0.47,30618704,40931379,0.019,0.090,-0.071,280.0,+12.91
+ROST,Ross Stores,leader,Apparel Retail,一般消費財,0.748,-0.61,17083337,22848304,0.011,0.059,-0.048,205.4,-5.02
+PYPL,PayPal,leader,Transaction & Payment Processing Services,金融,0.747,-0.54,17490705,23403686,0.011,0.059,-0.048,57.8,+4.47
+ERIE,Erie Indemnity,core,Insurance Brokers,金融,0.745,-0.47,1199590,1610973,0.001,0.004,-0.003,276.5,+1.23
+MPWR,Monolithic Power Systems,leader,Semiconductors,半導体,0.745,-0.48,31479894,42278658,0.020,0.105,-0.085,1365.9,+7.34
+RMD,ResMed,core,Health Care Equipment,ヘルスケア,0.745,-0.51,7794314,10469091,0.005,0.025,-0.020,241.6,+1.06
+AXP,American Express,core,Consumer Finance,金融,0.743,-0.67,22519997,30306842,0.014,0.065,-0.050,311.4,+1.88
+ABT,Abbott Laboratories,core,Health Care Equipment,ヘルスケア,0.738,-0.60,24410132,33055764,0.015,0.084,-0.068,104.0,+1.74
+WWW,"Wolverine World Wide, Inc.",hot,,不明,0.737,-0.45,759139,1029774,0.000,0.003,-0.002,25.4,-2.19
+RCL,Royal Caribbean Group,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.736,-0.51,14258968,19372360,0.009,0.051,-0.042,332.2,+8.56
+LII,Lennox International,core,Building Products,資本財,0.736,-0.55,10787147,14657306,0.007,0.035,-0.028,367.3,+8.58
+MKC,McCormick & Company,core,Packaged Foods & Meats,生活必需品,0.735,-0.43,7440920,10121133,0.005,0.028,-0.023,49.8,+5.02
+CFG,Citizens Financial Group,core,Regional Banks,金融,0.730,-0.58,8455668,11576249,0.005,0.030,-0.025,59.5,-1.16
+TWLO,Twilio Inc.,core,,情報技術,0.730,-0.45,10184508,13956937,0.006,0.038,-0.032,190.8,+5.13
+IVZ,Invesco,core,Asset Management & Custody Banks,金融,0.730,-0.30,4127552,5656997,0.003,0.017,-0.014,29.5,+6.07
+ALM,Almonty Industries Inc.,hot,,不明,0.729,-0.52,1557492,2136099,0.001,0.005,-0.004,7.7,+11.21
+ETN,Eaton Corporation,core,Electrical Components & Equipment,資本財,0.729,-0.70,33090533,45404507,0.021,0.100,-0.079,345.9,+6.68
+VKTX,"Viking Therapeutics, Inc.",hot,,不明,0.727,-0.30,4694736,6455728,0.003,0.017,-0.014,35.2,+25.42
+EWTX,"Edgewise Therapeutics, Inc.",hot,,不明,0.727,-0.56,2387357,3285041,0.002,0.008,-0.006,48.8,+13.03
+UNP,Union Pacific Corporation,core,Rail Transportation,資本財,0.726,-0.59,29237142,40265433,0.019,0.085,-0.067,303.4,+5.84
+VLTO,Veralto,core,Environmental & Facilities Services,資本財,0.724,-0.53,5763309,7958151,0.004,0.023,-0.019,120.8,+2.63
+SLB,Schlumberger,core,Oil & Gas Equipment & Services,エネルギー,0.723,-0.43,15737174,21777725,0.010,0.054,-0.044,48.6,+6.17
+IDXX,Idexx Laboratories,leader,Health Care Equipment,ヘルスケア,0.722,-0.51,10905266,15111888,0.007,0.038,-0.032,724.7,+6.33
+HOOD,Robinhood Markets,core,Investment Banking & Brokerage,金融,0.721,-0.72,55543080,77039889,0.035,0.167,-0.132,70.6,+7.86
+AAOI,"Applied Optoelectronics, Inc.",hot,,不明,0.720,-0.45,17296004,24015609,0.011,0.062,-0.051,39.9,-0.87
+RKLB,Rocket Lab Corporation Common Stock,leader,,不明,0.719,-0.56,29176667,40553235,0.018,0.102,-0.083,58.3,+21.63
+IRM,Iron Mountain,core,Other Specialized REITs,不動産,0.719,-0.57,4905569,6821017,0.003,0.018,-0.015,105.1,-0.46
+AJG,Arthur J. Gallagher & Co.,core,Insurance Brokers,金融,0.718,-0.41,13932933,19407208,0.009,0.058,-0.049,292.2,+5.43
+DTE,DTE Energy,core,Multi-Utilities,公益事業,0.717,-0.41,4184164,5834178,0.003,0.016,-0.013,138.2,+1.30
+BX,Blackstone Inc.,core,Asset Management & Custody Banks,金融,0.714,-0.65,15872737,22224067,0.010,0.050,-0.040,123.3,+6.97
+KDP,Keurig Dr Pepper,leader,Soft Drinks & Non-alcoholic Beverages,生活必需品,0.714,-0.52,17013441,23838882,0.011,0.057,-0.046,35.4,+0.01
+HTFL,"Heartflow, Inc.",hot,,不明,0.710,-0.50,1529922,2156002,0.001,0.006,-0.005,46.3,-3.04
+HD,Home Depot (The),core,Home Improvement Retail,一般消費財,0.709,-0.61,43096802,60748912,0.027,0.146,-0.119,359.8,+4.52
+HRL,Hormel Foods,core,Packaged Foods & Meats,生活必需品,0.709,-0.59,5404546,7621362,0.003,0.023,-0.019,20.2,-13.00
+IFF,International Flavors & Fragrances,core,Specialty Chemicals,素材,0.708,-0.53,4614172,6517579,0.003,0.017,-0.014,86.3,+5.01
+INFY,Infosys Limited,hot,,不明,0.706,-0.63,7799029,11052496,0.005,0.026,-0.021,13.2,+7.55
+PNR,Pentair,core,Industrial Machinery & Supplies & Components,資本財,0.705,-0.54,4579387,6495043,0.003,0.016,-0.013,72.4,+4.34
+CME,CME Group,core,Financial Exchanges & Data,金融,0.704,-0.46,14932859,21198083,0.009,0.052,-0.043,319.8,+4.92
+ALL,Allstate,core,Property & Casualty Insurance,金融,0.704,-0.51,11776570,16735720,0.007,0.047,-0.040,266.7,+0.44
+REG,Regency Centers,core,Retail REITs,不動産,0.702,-0.28,4914724,7002736,0.003,0.020,-0.017,75.7,+3.34
+CEG,Constellation Energy,leader,Electric Utilities,公益事業,0.701,-0.71,28016843,39988351,0.018,0.087,-0.070,253.4,+4.25
+COLD,"Americold Realty Trust, Inc.",hot,,不明,0.701,-0.52,2313307,3301810,0.001,0.008,-0.007,15.7,-0.35
+SBUX,Starbucks,leader,Restaurants,一般消費財,0.700,-0.58,28711497,41020298,0.018,0.092,-0.074,110.6,+4.32
+EXC,Exelon,leader,Electric Utilities,公益事業,0.700,-0.58,9284349,13267925,0.006,0.034,-0.028,46.1,+0.63
+AXON,Axon Enterprise,leader,Aerospace & Defense,資本財,0.700,-0.52,18530433,26485017,0.012,0.060,-0.048,370.7,+22.82
+TSEM,Tower Semiconductor Ltd.,hot,,不明,0.700,-0.57,10812270,15457103,0.007,0.037,-0.030,134.2,+5.64
+ADSK,Autodesk,leader,Application Software,情報技術,0.699,-0.59,16809229,24032061,0.011,0.061,-0.050,244.4,-4.31
+DE,Deere & Company,core,Agricultural & Farm Machinery,資本財,0.698,-0.51,35520522,50888642,0.022,0.143,-0.121,671.3,+6.56
+MRNA,Moderna,leader,Biotechnology,ヘルスケア,0.698,-0.55,73242551,104963021,0.046,0.271,-0.225,255.6,+18.68
+VMRK,Vivmark Residential,core,Multi-Family Residential REITs,不動産,0.698,-0.57,7546687,10819127,0.005,0.026,-0.022,66.6,+6.26
+PEP,PepsiCo,leader,Soft Drinks & Non-alcoholic Beverages,生活必需品,0.697,-0.61,28221240,40470622,0.018,0.088,-0.070,138.4,-1.47
+HWM,Howmet Aerospace,core,Aerospace & Defense,資本財,0.695,-0.68,14286980,20561152,0.009,0.047,-0.038,229.1,+6.51
+XP,XP Inc.,hot,,不明,0.694,-0.46,4637894,6687508,0.003,0.021,-0.018,16.0,+14.76
+EXE,Expand Energy,core,Oil & Gas Exploration & Production,エネルギー,0.693,-0.52,8459226,12202440,0.005,0.029,-0.024,85.4,+5.73
+SRE,Sempra,core,Multi-Utilities,公益事業,0.693,-0.51,8621672,12437411,0.005,0.035,-0.029,81.9,+5.84
+WAB,Wabtec,core,Construction Machinery & Heavy Transportation Equipment,資本財,0.692,-0.31,8152268,11783834,0.005,0.033,-0.028,299.7,+5.78
+GEV,GE Vernova,core,Heavy Electrical Equipment,資本財,0.692,-0.80,104695100,151363657,0.066,0.318,-0.252,789.0,+7.74
+ICE,Intercontinental Exchange,core,Financial Exchanges & Data,金融,0.691,-0.63,16210028,23475510,0.010,0.051,-0.041,177.2,+3.08
+ORLY,O’Reilly Automotive,leader,Automotive Retail,一般消費財,0.690,-0.73,16411945,23775561,0.010,0.058,-0.048,91.4,-1.95
+SNOW,Snowflake Inc.,hot,,不明,0.689,-0.49,93973420,136371121,0.060,0.291,-0.232,297.3,+9.76
+NOK,Nokia Corporation Sponsored,hot,,不明,0.689,-0.87,20303364,29488215,0.013,0.058,-0.045,8.0,+8.46
+BAX,Baxter International,core,Health Care Equipment,ヘルスケア,0.687,-0.57,5287848,7691654,0.003,0.019,-0.016,26.7,+1.50
+ADP,Automatic Data Processing,leader,Human Resource & Employment Services,資本財,0.686,-0.55,15150066,22087677,0.010,0.057,-0.047,321.8,+5.76
+MPC,Marathon Petroleum,core,Oil & Gas Refining & Marketing,エネルギー,0.686,-0.72,25823071,37661479,0.016,0.082,-0.065,371.3,+5.04
+VTRS,Viatris,core,Pharmaceuticals,ヘルスケア,0.684,-0.60,4983329,7284401,0.003,0.018,-0.014,20.6,+4.51
+AIZ,Assurant,core,Multi-line Insurance,金融,0.682,-0.55,4312389,6319076,0.003,0.015,-0.013,315.8,-0.85
+VZ,Verizon,core,Integrated Telecommunication Services,コミュニケーション・サービス,0.682,-0.72,26369009,38672476,0.017,0.087,-0.070,48.5,+3.94
+TJX,TJX Companies,core,Apparel Retail,一般消費財,0.682,-0.78,32299824,47375778,0.020,0.099,-0.079,139.7,+0.00
+BE,Bloom Energy Corporation,hot,,資本財,0.681,-0.46,117935041,173263253,0.075,0.488,-0.413,218.6,+39.63
+MELI,"Mercado Libre, Inc",leader,,不明,0.678,-0.64,27371462,40351900,0.017,0.093,-0.076,1472.9,+3.96
+CCI,Crown Castle,core,Telecom Tower REITs,不動産,0.676,-0.64,5344452,7904303,0.003,0.021,-0.018,84.7,+4.98
+RVTY,Revvity,core,Health Care Equipment,ヘルスケア,0.675,-0.57,3785585,5605983,0.002,0.014,-0.012,157.1,+2.86
+SJM,J.M. Smucker Company (The),core,Packaged Foods & Meats,生活必需品,0.675,-0.64,7426023,11000670,0.005,0.027,-0.023,136.3,+8.16
+DOW,Dow Inc.,core,Commodity Chemicals,素材,0.671,-0.66,7101971,10586120,0.004,0.024,-0.020,29.4,+3.21
+MO,Altria,core,Tobacco,生活必需品,0.670,-0.60,15022174,22436574,0.010,0.053,-0.044,78.7,+6.50
+TOP,TOP Financial Group Limited,hot,,不明,0.669,-0.54,317672,474758,0.000,0.001,-0.001,16.9,-0.77
+AMAT,Applied Materials,leader,Semiconductor Materials & Equipment,半導体,0.669,-0.62,78649150,117577910,0.050,0.268,-0.219,326.9,-0.60
+LOW,Lowe's,core,Home Improvement Retail,一般消費財,0.668,-0.65,17713597,26514637,0.011,0.061,-0.050,241.2,+7.11
+CTAS,Cintas,leader,Diversified Support Services,資本財,0.668,-0.62,13784510,20638594,0.009,0.052,-0.043,224.1,-0.07
+DHI,D. R. Horton,core,Homebuilding,一般消費財,0.667,-0.63,8565683,12840491,0.005,0.031,-0.026,150.7,+2.52
+AEE,Ameren,core,Multi-Utilities,公益事業,0.667,-0.55,5668066,8502230,0.004,0.024,-0.020,114.0,+1.73
+BALL,Ball Corporation,core,"Metal, Glass & Plastic Containers",素材,0.664,-0.54,2873570,4326475,0.002,0.011,-0.009,67.2,+4.70
+TER,Teradyne,leader,Semiconductor Materials & Equipment,半導体,0.663,-0.63,20699215,31217400,0.013,0.077,-0.064,241.4,+10.45
+CARR,Carrier Global,core,Building Products,資本財,0.663,-0.71,12370108,18659525,0.008,0.043,-0.035,56.4,+9.22
+CRCL,"Circle Internet Group, Inc.",hot,,不明,0.663,-0.59,19533192,29478647,0.012,0.068,-0.056,45.1,-9.67
+STX,Seagate Technology,leader,"Technology Hardware, Storage & Peripherals",情報技術,0.662,-0.52,85944634,129873181,0.054,0.280,-0.226,545.1,+9.90
+RIOT,"Riot Platforms, Inc.",hot,,不明,0.661,-0.32,14718411,22259660,0.009,0.054,-0.045,19.1,+15.35
+SPOT,Spotify Technology S.A.,hot,,不明,0.661,-0.51,27364633,41423158,0.017,0.109,-0.091,635.7,+8.55
+FDS,FactSet,core,Financial Exchanges & Data,金融,0.660,-0.62,2983829,4518309,0.002,0.011,-0.009,333.0,+6.41
+ARE,Alexandria Real Estate Equities,core,Office REITs,不動産,0.658,-0.58,3288186,4993603,0.002,0.014,-0.012,39.3,-5.15
+GS,Goldman Sachs,core,Investment Banking & Brokerage,金融,0.657,-0.84,64318396,97924679,0.041,0.198,-0.158,826.5,+1.79
+GD,General Dynamics,core,Aerospace & Defense,資本財,0.652,-0.48,10363511,15887729,0.007,0.042,-0.036,379.1,+8.78
+ALGN,Align Technology,core,Health Care Supplies,ヘルスケア,0.649,-0.58,3479968,5361650,0.002,0.013,-0.011,156.6,-3.01
+ILMN,"Illumina, Inc.",core,Life Sciences Tools & Services,ヘルスケア,0.648,-0.63,10988960,16963131,0.007,0.036,-0.029,207.4,+1.59
+TSLA,"Tesla, Inc.",leader,Automobile Manufacturers,一般消費財,0.647,-0.55,539808314,833852916,0.342,4.640,-4.299,413.4,+8.21
+MARA,"MARA Holdings, Inc.",hot,,不明,0.646,-1.05,9175786,14203776,0.006,0.029,-0.023,5.4,+1.71
+L,Loews Corporation,core,Multi-line Insurance,金融,0.646,-0.57,2407723,3728328,0.002,0.010,-0.008,108.4,-1.32
+SPG,Simon Property Group,core,Retail REITs,不動産,0.645,-0.62,6981716,10826518,0.004,0.028,-0.024,232.9,+3.26
+VICI,Vici Properties,core,Hotel & Resort REITs,不動産,0.645,-0.68,5642249,8752505,0.004,0.020,-0.017,24.7,+3.11
+MSI,Motorola Solutions,core,Communications Equipment,情報技術,0.643,-0.61,16090194,25005797,0.010,0.066,-0.055,569.7,+8.27
+MTB,M&T Bank,core,Regional Banks,金融,0.643,-0.72,5439444,8466048,0.003,0.019,-0.016,207.6,-1.52
+KKR,KKR & Co.,core,Asset Management & Custody Banks,金融,0.641,-0.62,9233213,14404740,0.006,0.034,-0.028,96.0,+4.79
+SKHY,SK hynix Inc. - American Depos,hot,,不明,0.641,-0.45,78030217,121771994,0.049,0.364,-0.315,132.5,+12.75
+HONA,Honeywell Aerospace,leader,Aerospace & Defense,資本財,0.641,-0.65,13957312,21787221,0.009,0.049,-0.040,168.5,+9.73
+EGO,Eldorado Gold Corporation,hot,,不明,0.640,-0.55,3175702,4960393,0.002,0.016,-0.014,31.7,+20.41
+MCHP,Microchip Technology,leader,Semiconductors,半導体,0.639,-0.63,24695748,38619160,0.016,0.094,-0.078,64.2,+10.33
+CHD,Church & Dwight,core,Household Products,生活必需品,0.639,-0.59,4407990,6898059,0.003,0.019,-0.016,114.2,+3.03
+STE,Steris,core,Health Care Equipment,ヘルスケア,0.637,-0.62,4026348,6317589,0.003,0.018,-0.016,261.5,+2.53
+BIP,Brookfield Infrastructure Partn,hot,,不明,0.635,-0.40,5815643,9157881,0.004,0.026,-0.023,46.4,+1.45
+CNP,CenterPoint Energy,core,Multi-Utilities,公益事業,0.633,-0.61,5420876,8560827,0.003,0.021,-0.018,41.8,+5.99
+CRWV,"CoreWeave, Inc. Class A Common Stock",leader,,不明,0.633,-0.83,99643912,157446020,0.063,0.342,-0.279,48.4,+6.39
+FISV,Fiserv,core,Transaction & Payment Processing Services,金融,0.631,-0.70,9792828,15529380,0.006,0.039,-0.033,54.0,-5.22
+MRK,Merck & Co.,core,Pharmaceuticals,ヘルスケア,0.631,-0.60,42326195,67128145,0.027,0.153,-0.126,146.1,+7.73
+MOS,Mosaic Company (The),core,Fertilizers & Agricultural Chemicals,素材,0.630,-0.61,4024347,6384262,0.003,0.014,-0.012,21.7,+8.06
+RJF,Raymond James Financial,core,Investment Banking & Brokerage,金融,0.630,-0.77,4985654,7914837,0.003,0.018,-0.015,163.5,+3.43
+WAT,Waters Corporation,core,Life Sciences Tools & Services,ヘルスケア,0.629,-0.74,16531699,26275177,0.010,0.056,-0.045,490.2,+6.63
+STN,Stantec Inc,hot,,不明,0.628,-0.55,1135066,1806358,0.001,0.004,-0.003,92.6,+6.56
+CMI,Cummins,core,Construction Machinery & Heavy Transportation Equipment,資本財,0.628,-0.75,18838512,30000914,0.012,0.066,-0.054,446.9,+7.42
+TRMB,Trimble Inc.,core,Application Software,情報技術,0.627,-0.63,3834013,6112408,0.002,0.014,-0.011,54.9,+2.83
+MTD,Mettler Toledo,core,Life Sciences Tools & Services,ヘルスケア,0.627,-0.48,7023566,11198119,0.004,0.034,-0.030,1708.9,-1.54
+BROS,Dutch Bros Inc.,hot,,不明,0.627,-0.49,2427809,3873786,0.002,0.011,-0.010,36.1,+4.41
+ROL,"Rollins, Inc.",core,Environmental & Facilities Services,資本財,0.625,-0.63,4031268,6444903,0.003,0.017,-0.014,37.4,-1.42
+CMG,Chipotle Mexican Grill,core,Restaurants,一般消費財,0.625,-0.57,14352046,22950130,0.009,0.056,-0.047,38.9,+6.79
+GDDY,GoDaddy,core,Internet Services & Infrastructure,情報技術,0.624,-0.64,4729288,7579542,0.003,0.018,-0.015,101.8,+0.32
+WELL,Welltower,core,Health Care REITs,不動産,0.623,-0.63,16407399,26339299,0.010,0.065,-0.055,254.0,+6.33
+JBL,Jabil,core,Electronic Manufacturing Services,情報技術,0.621,-0.57,6516870,10490947,0.004,0.027,-0.023,248.6,+7.11
+MET,MetLife,core,Life & Health Insurance,金融,0.621,-0.62,6846345,11021769,0.004,0.027,-0.022,100.0,+1.38
+SHW,Sherwin-Williams,core,Specialty Chemicals,素材,0.620,-0.61,14216586,22941101,0.009,0.052,-0.043,365.0,+5.03
+AAPL,Apple Inc.,leader,"Technology Hardware, Storage & Peripherals",情報技術,0.619,-0.60,442111871,713864528,0.280,2.749,-2.469,348.4,+0.37
+MAA,Mid-America Apartment Communities,core,Multi-Family Residential REITs,不動産,0.617,-0.46,3948421,6402246,0.003,0.017,-0.015,118.2,+5.36
+MA,Mastercard,core,Transaction & Payment Processing Services,金融,0.616,-0.65,52076385,84487612,0.033,0.206,-0.173,669.1,+5.40
+AON,Aon plc,core,Insurance Brokers,金融,0.615,-0.63,9074967,14765981,0.006,0.038,-0.032,337.3,+1.24
+TFC,Truist Financial,core,Diversified Banks,金融,0.614,-0.70,9274334,15101621,0.006,0.034,-0.028,46.2,-0.85
+DVA,DaVita,core,Health Care Services,ヘルスケア,0.613,-0.45,2722580,4439323,0.002,0.012,-0.010,166.1,+4.00
+CPAY,Corpay,core,Transaction & Payment Processing Services,金融,0.612,-0.35,6696417,10950049,0.004,0.031,-0.027,469.3,+7.87
+EQT,EQT Corporation,core,Oil & Gas Exploration & Production,エネルギー,0.610,-0.75,13052133,21402042,0.008,0.044,-0.036,51.0,+5.26
+XOM,ExxonMobil,core,Integrated Oil & Gas,エネルギー,0.609,-0.63,50001751,82093018,0.032,0.193,-0.161,162.2,+2.92
+ISRG,Intuitive Surgical,leader,Health Care Equipment,ヘルスケア,0.609,-0.63,24074648,39534872,0.015,0.097,-0.082,427.8,+4.10
+NBIS,Nebius Group N.V. Class A Ordinary Shares,leader,,不明,0.607,-0.46,102198984,168363658,0.065,0.422,-0.357,102.7,+10.85
+EXR,Extra Space Storage,core,Self-Storage REITs,不動産,0.607,-0.56,3476400,5729500,0.002,0.018,-0.015,162.3,+3.69
+CPRT,Copart,leader,Diversified Support Services,資本財,0.603,-0.78,12424662,20614167,0.008,0.050,-0.042,28.4,-10.78
+STZ,Constellation Brands,core,Distillers & Vintners,生活必需品,0.602,-0.62,6212019,10313492,0.004,0.026,-0.022,146.0,+5.45
+ANET,Arista Networks,core,Communications Equipment,情報技術,0.602,-0.82,41146250,68341272,0.026,0.147,-0.121,194.7,+15.14
+BKE,"Buckle, Inc. (The)",hot,,不明,0.601,-0.74,448117,745661,0.000,0.002,-0.002,41.0,-9.54
+SPCX,Space Exploration Technologies,hot,,不明,0.601,-0.49,406332123,676414580,0.257,2.394,-2.137,131.8,+0.23
+UGP,Ultrapar Participacoes S.A. (Ne,hot,,不明,0.597,-0.45,702186,1176234,0.000,0.004,-0.003,5.4,+0.56
+FANG,Diamondback Energy,leader,Oil & Gas Exploration & Production,エネルギー,0.597,-0.72,7921293,13269506,0.005,0.033,-0.028,181.3,+4.17
+CGON,"CG Oncology, Inc.",hot,,不明,0.595,-0.62,4293185,7212396,0.003,0.020,-0.018,86.1,+1.22
+SW,Smurfit Westrock,core,Paper & Plastic Packaging Products & Materials,素材,0.595,-0.56,4058791,6826351,0.003,0.018,-0.016,42.6,+8.34
+COP,ConocoPhillips,core,Oil & Gas Exploration & Production,エネルギー,0.593,-0.85,20102298,33876569,0.013,0.075,-0.062,137.0,+2.78
+DUK,Duke Energy,core,Electric Utilities,公益事業,0.591,-0.70,12530468,21209910,0.008,0.048,-0.041,132.1,+2.25
+BRK-B,Berkshire Hathaway,core,Multi-Sector Holdings,金融,0.589,-0.64,60921896,103414939,0.039,0.267,-0.229,580.5,+1.31
+CVNA,Carvana,core,Automotive Retail,一般消費財,0.581,-0.78,13492597,23206718,0.009,0.053,-0.044,71.8,+6.15
+AWK,American Water Works,core,Water Utilities,公益事業,0.581,-0.67,7606182,13089732,0.005,0.032,-0.027,157.0,+6.74
+WRB,W. R. Berkley Corporation,core,Property & Casualty Insurance,金融,0.581,-0.59,2183050,3758818,0.001,0.010,-0.008,77.4,-0.95
+ABNB,Airbnb,leader,"Hotels, Resorts & Cruise Lines",一般消費財,0.580,-0.67,20739448,35729583,0.013,0.081,-0.068,181.8,+4.80
+SOLV,Solventum,core,Health Care Technology,ヘルスケア,0.579,-0.53,1611173,2780551,0.001,0.008,-0.007,88.0,+4.38
+VTR,Ventas,core,Health Care REITs,不動産,0.579,-0.54,6571320,11348449,0.004,0.032,-0.028,90.4,+4.84
+SBS,Companhia de saneamento Basico,hot,,不明,0.577,-0.63,2075023,3593411,0.001,0.008,-0.007,5.1,+6.28
+LYV,Live Nation Entertainment,core,Movies & Entertainment,コミュニケーション・サービス,0.577,-0.63,10200012,17666631,0.006,0.048,-0.041,191.9,+6.35
+SWK,Stanley Black & Decker,core,Industrial Machinery & Supplies & Components,資本財,0.577,-0.48,4075455,7068972,0.003,0.020,-0.018,110.8,+0.45
+WMT,Walmart,leader,Consumer Staples Merchandise Retail,生活必需品,0.575,-0.44,66491794,115618611,0.042,0.444,-0.402,127.3,-2.54
+TXT,Textron,core,Aerospace & Defense,資本財,0.575,-0.58,4478362,7792666,0.003,0.023,-0.020,83.8,+3.46
+ZS,"Zscaler, Inc.",hot,,不明,0.573,-0.74,32801846,57205099,0.021,0.145,-0.125,293.7,+25.46
+PH,Parker Hannifin,core,Industrial Machinery & Supplies & Components,資本財,0.572,-0.71,13457252,23513787,0.009,0.054,-0.046,951.0,+3.94
+DASH,DoorDash,leader,Specialized Consumer Services,一般消費財,0.572,-0.68,22227637,38856341,0.014,0.089,-0.075,171.9,+6.71
+DIS,Walt Disney Company (The),core,Movies & Entertainment,コミュニケーション・サービス,0.567,-0.77,45330737,79878783,0.029,0.185,-0.156,130.7,+8.98
+ELV,Elevance Health,core,Managed Health Care,ヘルスケア,0.567,-0.81,13734521,24209780,0.009,0.055,-0.046,390.7,+3.29
+DOV,Dover Corporation,core,Industrial Machinery & Supplies & Components,資本財,0.566,-0.76,5428822,9593401,0.003,0.022,-0.019,212.8,+5.65
+DHR,Danaher Corporation,core,Life Sciences Tools & Services,ヘルスケア,0.565,-0.51,14512884,25677548,0.009,0.066,-0.056,231.1,+1.54
+VRSK,Verisk Analytics,core,Research & Consulting Services,資本財,0.565,-0.63,4858675,8604561,0.003,0.022,-0.019,202.3,+0.89
+FE,FirstEnergy,core,Electric Utilities,公益事業,0.564,-0.62,4766105,8456005,0.003,0.022,-0.019,47.5,+0.57
+BLK,BlackRock,core,Asset Management & Custody Banks,金融,0.563,-0.74,16680426,29638883,0.011,0.071,-0.061,1151.5,+1.40
+MCD,McDonald's,core,Restaurants,一般消費財,0.563,-0.48,27409894,48717125,0.017,0.138,-0.121,284.2,+2.51
+ECL,Ecolab,core,Specialty Chemicals,素材,0.562,-0.65,9078091,16153551,0.006,0.040,-0.034,315.0,+3.74
+HPE,Hewlett Packard Enterprise,core,"Technology Hardware, Storage & Peripherals",情報技術,0.557,-0.71,26776782,48061908,0.017,0.120,-0.103,46.8,+12.80
+A,Agilent Technologies,core,Life Sciences Tools & Services,ヘルスケア,0.556,-0.57,7605463,13689274,0.005,0.040,-0.035,183.7,+0.66
+RKT,"Rocket Companies, Inc.",hot,,不明,0.556,-0.65,26424854,47567190,0.017,0.114,-0.097,15.1,+8.93
+SPGI,S&P Global,core,Financial Exchanges & Data,金融,0.554,-0.86,16912078,30530198,0.011,0.067,-0.056,472.5,+4.74
+GOOGL,Alphabet Inc. (Class A),leader,Interactive Media & Services,コミュニケーション・サービス,0.553,-0.52,312171903,564390326,0.198,2.168,-1.970,287.9,+3.24
+PLTR,Palantir Technologies,leader,Application Software,情報技術,0.552,-0.66,86625379,156959305,0.055,0.408,-0.354,179.2,+12.57
+ROP,Roper Technologies,leader,Electronic Equipment & Instruments,情報技術,0.551,-0.73,8455608,15343517,0.005,0.035,-0.030,496.7,+8.46
+INVH,Invitation Homes,core,Single-Family Residential REITs,不動産,0.551,-0.68,4256154,7723574,0.003,0.019,-0.016,27.8,+5.14
+STLD,Steel Dynamics,core,Steel,素材,0.551,-0.72,4928541,8944237,0.003,0.021,-0.018,228.8,+7.49
+WSM,"Williams-Sonoma, Inc.",core,Homefurnishing Retail,一般消費財,0.551,-0.54,8290272,15048202,0.005,0.039,-0.033,193.8,-7.88
+PPL,PPL Corporation,core,Electric Utilities,公益事業,0.551,-0.83,4776333,8675426,0.003,0.021,-0.018,35.8,+2.39
+TRI,Thomson Reuters Corporation Common Shares,leader,,不明,0.548,-0.67,3655503,6670622,0.002,0.015,-0.013,111.4,+7.77
+MRSH,Marsh McLennan,core,Insurance Brokers,金融,0.548,-0.76,12155030,22184749,0.008,0.050,-0.042,216.5,+4.32
+PCAR,Paccar,leader,Construction Machinery & Heavy Transportation Equipment,資本財,0.545,-0.74,8353736,15329314,0.005,0.038,-0.032,114.8,+9.36
+V,Visa Inc.,core,Transaction & Payment Processing Services,金融,0.545,-0.99,67386168,123701601,0.043,0.271,-0.228,431.6,+5.55
+NKE,"Nike, Inc.",core,"Apparel, Accessories & Luxury Goods",一般消費財,0.543,-0.70,23699971,43635720,0.015,0.101,-0.086,35.7,+3.85
+TMO,Thermo Fisher Scientific,core,Life Sciences Tools & Services,ヘルスケア,0.541,-0.71,27461485,50765648,0.017,0.123,-0.105,702.5,+1.36
+HUT,Hut 8 Corp.,hot,,不明,0.541,-0.96,10974995,20299441,0.007,0.042,-0.035,60.3,+23.88
+PM,Philip Morris International,core,Tobacco,生活必需品,0.540,-0.58,25860050,47849904,0.016,0.128,-0.112,189.8,+4.41
+WST,West Pharmaceutical Services,core,Health Care Supplies,ヘルスケア,0.540,-0.71,7873187,14586461,0.005,0.036,-0.031,365.1,-9.00
+ALB,Albemarle Corporation,core,Specialty Chemicals,素材,0.539,-0.65,4526957,8394851,0.003,0.022,-0.019,85.7,+5.80
+WDC,Western Digital,leader,"Technology Hardware, Storage & Peripherals",情報技術,0.536,-0.67,51795813,96690010,0.033,0.226,-0.193,318.6,+12.57
+CCL,Carnival Corporation,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.535,-0.58,11102082,20748260,0.007,0.057,-0.050,29.3,+5.78
+DELL,Dell Technologies,core,"Technology Hardware, Storage & Peripherals",情報技術,0.535,-0.69,106902560,199920390,0.068,0.494,-0.426,364.7,+19.39
+TEL,TE Connectivity,core,Electronic Manufacturing Services,情報技術,0.533,-0.66,9751569,18284235,0.006,0.047,-0.041,217.8,+4.38
+KRMN,Karman Holdings Inc.,hot,,不明,0.533,-0.81,2209169,4144544,0.001,0.010,-0.008,32.2,+7.01
+LHX,L3Harris,core,Aerospace & Defense,資本財,0.532,-0.78,5695857,10702399,0.004,0.025,-0.021,270.6,+5.48
+VALE,VALE S.A.,hot,,不明,0.531,-0.72,9475838,17854851,0.006,0.046,-0.040,10.3,+5.71
+CMS,CMS Energy,core,Multi-Utilities,公益事業,0.530,-0.76,4177684,7880922,0.003,0.018,-0.016,71.3,+1.71
+VYLR,Vylor Inc.,core,,生活必需品,0.530,-0.66,4777812,9016531,0.003,0.023,-0.020,71.3,+3.88
+EME,Emcor,core,Construction & Engineering,資本財,0.529,-0.57,5224268,9875374,0.003,0.028,-0.024,673.3,+6.53
+PLUG,"Plug Power, Inc.",hot,,不明,0.528,-0.89,2956970,5597445,0.002,0.011,-0.010,1.2,+28.57
+SMCI,Supermicro,core,"Technology Hardware, Storage & Peripherals",情報技術,0.528,-0.93,23232176,43993365,0.015,0.099,-0.084,24.6,+6.00
+AMZN,Amazon,leader,Broadline Retail,一般消費財,0.528,-0.49,315779293,598074376,0.200,2.269,-2.069,253.7,+0.90
+ES,Eversource Energy,core,Electric Utilities,公益事業,0.527,-0.75,4185680,7935824,0.003,0.018,-0.016,72.4,+1.73
+PSX,Phillips 66,core,Oil & Gas Refining & Marketing,エネルギー,0.527,-0.71,15798789,29975182,0.010,0.071,-0.061,248.1,+5.16
+PPG,PPG Industries,core,Specialty Chemicals,素材,0.527,-0.69,3221577,6116325,0.002,0.016,-0.013,125.9,+5.16
+AMP,Ameriprise Financial,core,Asset Management & Custody Banks,金融,0.527,-0.58,4999123,9494564,0.003,0.025,-0.022,504.2,+3.00
+TROW,T. Rowe Price,core,Asset Management & Custody Banks,金融,0.526,-0.78,4597522,8735472,0.003,0.021,-0.018,105.1,+2.49
+VRT,Vertiv,core,Electrical Components & Equipment,資本財,0.526,-0.85,29914589,56852341,0.019,0.128,-0.109,192.6,+9.28
+DKNG,DraftKings Inc.,hot,,不明,0.525,-0.84,5350142,10182558,0.003,0.026,-0.023,18.0,+16.41
+EXPD,Expeditors International,core,Air Freight & Logistics,資本財,0.525,-0.72,5464829,10407978,0.003,0.024,-0.021,207.7,+7.00
+KO,Coca-Cola Company (The),core,Soft Drinks & Non-alcoholic Beverages,生活必需品,0.517,-0.57,45391766,87717369,0.029,0.236,-0.208,95.3,-0.84
+DECK,Deckers Brands,core,Footwear,一般消費財,0.517,-0.55,6251463,12103035,0.004,0.032,-0.028,81.9,-0.32
+MGM,MGM Resorts,core,Casinos & Gaming,一般消費財,0.516,-0.42,3088389,5980220,0.002,0.015,-0.013,33.2,-1.31
+STT,State Street Corporation,core,Asset Management & Custody Banks,金融,0.516,-0.51,4814979,9327074,0.003,0.029,-0.026,163.3,+2.45
+PPTA,Perpetua Resources Corp.,hot,,不明,0.515,-0.73,693530,1345588,0.000,0.003,-0.002,17.6,+20.42
+LMT,Lockheed Martin,core,Aerospace & Defense,資本財,0.515,-0.83,16437762,31921130,0.010,0.070,-0.060,621.8,+7.77
+CPRI,Capri Holdings Limited,hot,,不明,0.515,-0.74,1494106,2903373,0.001,0.007,-0.006,17.7,-1.64
+KOD,Kodiak Sciences Inc,hot,,不明,0.514,-0.73,2174163,4232421,0.001,0.010,-0.009,120.5,+12.50
+CBRE,CBRE Group,core,Real Estate Services,不動産,0.512,-0.69,6076901,11875803,0.004,0.030,-0.026,136.4,+5.72
+CHRW,C.H. Robinson,core,Air Freight & Logistics,資本財,0.511,-0.70,5898254,11538922,0.004,0.028,-0.024,147.5,+8.90
+BMNR,"BitMine Immersion Technologies,",hot,,不明,0.509,-1.13,13456726,26419818,0.009,0.064,-0.056,12.4,-10.97
+SYF,Synchrony Financial,core,Consumer Finance,金融,0.509,-0.60,4221465,8290721,0.003,0.023,-0.021,65.8,-2.90
+CINF,Cincinnati Financial,core,Property & Casualty Insurance,金融,0.506,-0.64,1480731,2925382,0.001,0.008,-0.007,188.3,+0.41
+OXY,Occidental Petroleum,core,Oil & Gas Exploration & Production,エネルギー,0.506,-0.63,10346396,20453495,0.007,0.050,-0.044,54.1,+2.18
+SHOP,Shopify Inc. Class A subordinate voting shares,leader,,不明,0.505,-0.86,26641095,52727558,0.017,0.123,-0.106,141.6,+4.71
+EFX,Equifax,core,Research & Consulting Services,資本財,0.505,-0.66,3424623,6781576,0.002,0.018,-0.016,180.8,+0.44
+VMC,Vulcan Materials Company,core,Construction Materials,素材,0.504,-0.53,6750217,13381502,0.004,0.035,-0.031,293.0,+4.68
+TMDX,"TransMedics Group, Inc.",hot,,不明,0.504,-0.78,1607286,3190190,0.001,0.007,-0.006,98.3,+7.24
+CVS,CVS Health,core,Health Care Services,ヘルスケア,0.503,-0.54,21647619,43074139,0.014,0.110,-0.097,86.4,+8.33
+KMI,Kinder Morgan,core,Oil & Gas Storage & Transportation,エネルギー,0.503,-0.86,9375931,18658264,0.006,0.041,-0.035,33.0,+8.63
+PNW,Pinnacle West Capital,core,Multi-Utilities,公益事業,0.500,-0.68,2457137,4910053,0.002,0.014,-0.012,104.7,+3.04
+RL,Ralph Lauren Corporation,core,"Apparel, Accessories & Luxury Goods",一般消費財,0.497,-0.71,4847128,9748266,0.003,0.024,-0.021,403.1,+4.12
+SCHW,Charles Schwab Corporation,core,Investment Banking & Brokerage,金融,0.494,-0.63,22798075,46153323,0.014,0.104,-0.089,90.7,-1.54
+FOX,Fox Corporation (Class B),core,Broadcasting,コミュニケーション・サービス,0.493,-0.82,1157913,2347821,0.001,0.005,-0.005,62.0,+8.23
+MDT,Medtronic,core,Health Care Equipment,ヘルスケア,0.493,-0.85,22675637,46028820,0.014,0.111,-0.096,94.9,+0.17
+DLR,Digital Realty,core,Data Center REITs,不動産,0.492,-0.38,7549510,15333516,0.005,0.046,-0.041,169.2,+2.83
+GPN,Global Payments,core,Transaction & Payment Processing Services,金融,0.492,-0.50,4721585,9595863,0.003,0.027,-0.024,95.0,+4.05
+DAL,Delta Air Lines,core,Passenger Airlines,資本財,0.490,-0.62,8127167,16572915,0.005,0.049,-0.044,83.8,+0.26
+ECHO,EchoStar,core,Wireless Telecommunication Services,コミュニケーション・サービス,0.488,-0.86,6912216,14150755,0.004,0.034,-0.030,90.2,+3.51
+SA,"Seabridge Gold, Inc.",hot,,不明,0.487,-0.56,515616,1058636,0.000,0.003,-0.003,23.7,+25.05
+OKLO,Oklo Inc.,hot,,不明,0.486,-0.76,4621872,9506217,0.003,0.021,-0.018,21.4,+6.77
+CAT,Caterpillar Inc.,core,Construction Machinery & Heavy Transportation Equipment,資本財,0.486,-0.62,47013434,96724830,0.030,0.216,-0.186,590.8,+9.28
+TPL,Texas Pacific Land Corporation,core,Oil & Gas Exploration & Production,エネルギー,0.484,-0.88,3976284,8215832,0.003,0.020,-0.018,280.1,+9.57
+PBR,Petroleo Brasileiro S.A. Petrob,hot,,不明,0.484,-0.69,8160397,16864595,0.005,0.046,-0.041,16.4,+0.68
+OKE,Oneok,core,Oil & Gas Storage & Transportation,エネルギー,0.483,-0.70,5338483,11043109,0.003,0.026,-0.022,90.9,+9.19
+MH,"McGraw Hill, Inc.",hot,,不明,0.483,-0.65,126932,262725,0.000,0.001,-0.001,13.3,+4.61
+CAH,Cardinal Health,core,Health Care Distributors,ヘルスケア,0.483,-0.75,12431549,25736234,0.008,0.063,-0.055,269.9,-0.14
+CVX,Chevron Corporation,core,Integrated Oil & Gas,エネルギー,0.481,-0.90,30047209,62436728,0.019,0.141,-0.122,211.5,+1.94
+TIMB,TIM S.A.,hot,,不明,0.480,-0.47,269509,561283,0.000,0.003,-0.002,19.1,+0.34
+ZBRA,Zebra Technologies,core,Electronic Equipment & Instruments,情報技術,0.480,-0.71,2914378,6073210,0.002,0.015,-0.013,331.2,+4.85
+GLW,Corning Inc.,core,Electronic Components,情報技術,0.478,-0.60,22145101,46349789,0.014,0.112,-0.098,113.4,+10.60
+DPZ,Domino's,core,Restaurants,一般消費財,0.476,-0.88,4680759,9827399,0.003,0.023,-0.020,358.3,+1.74
+UNH,UnitedHealth Group,core,Managed Health Care,ヘルスケア,0.473,-0.67,53591158,113238201,0.034,0.267,-0.233,365.7,+10.24
+ASML,ASML Holding NV,leader,,不明,0.473,-0.87,59251584,125307910,0.038,0.294,-0.256,1342.3,-0.46
+WDAY,"Workday, Inc.",leader,Application Software,情報技術,0.470,-0.92,10619830,22601897,0.007,0.055,-0.049,175.8,-0.40
+AVY,Avery Dennison,core,Paper & Plastic Packaging Products & Materials,素材,0.470,-0.65,1702072,3622518,0.001,0.009,-0.008,187.7,+1.65
+PGR,Progressive Corporation,core,Property & Casualty Insurance,金融,0.468,-0.73,11136756,23802240,0.007,0.055,-0.048,229.3,-0.25
+MMED,"MiniMed Group, Inc.",hot,,不明,0.467,-0.83,2287812,4894733,0.001,0.013,-0.012,18.8,+9.74
+CSGP,CoStar Group,core,Real Estate Services,不動産,0.467,-0.89,4294175,9191940,0.003,0.022,-0.019,33.7,+11.23
+WM,Waste Management,core,Environmental & Facilities Services,資本財,0.466,-0.72,9869444,21196094,0.006,0.050,-0.044,244.0,+1.51
+GL,Globe Life,core,Life & Health Insurance,金融,0.465,-0.51,1521627,3269856,0.001,0.010,-0.009,154.4,+0.04
+CDW,CDW Corporation,core,Technology Distributors,情報技術,0.464,-0.86,5332181,11481351,0.003,0.025,-0.022,186.4,+9.76
+KTB,"Kontoor Brands, Inc.",hot,,不明,0.463,-0.60,1010139,2183505,0.001,0.006,-0.005,83.7,+2.85
+Q,Qnity Electronics,core,Semiconductor Materials & Equipment,半導体,0.462,-0.62,4748890,10284434,0.003,0.025,-0.022,116.8,+5.90
+SWKS,Skyworks Solutions,core,Semiconductors,半導体,0.461,-0.62,7336978,15899710,0.005,0.038,-0.034,84.1,+11.37
+GILD,Gilead Sciences,leader,Biotechnology,ヘルスケア,0.460,-0.87,20163554,43817058,0.013,0.105,-0.093,175.6,+2.18
+KVYO,"Klaviyo, Inc. Series A",hot,,不明,0.458,-0.56,2617979,5717495,0.002,0.015,-0.014,24.0,+5.33
+EOG,EOG Resources,core,Oil & Gas Exploration & Production,エネルギー,0.457,-1.03,11049562,24155308,0.007,0.058,-0.051,149.6,+2.56
+CDNA,"CareDx, Inc.",hot,,不明,0.456,-0.84,1849217,4054336,0.001,0.010,-0.009,82.8,+10.46
+APO,Apollo Global Management,core,Asset Management & Custody Banks,金融,0.454,-0.54,7956885,17507973,0.005,0.050,-0.045,123.4,+6.41
+IR,Ingersoll Rand,core,Industrial Machinery & Supplies & Components,資本財,0.453,-0.53,7353828,16220689,0.005,0.047,-0.042,88.8,+8.00
+TMUS,T-Mobile US,leader,Wireless Telecommunication Services,コミュニケーション・サービス,0.453,-0.69,12037250,26560386,0.008,0.070,-0.062,169.9,+1.71
+FRT,Federal Realty Investment Trust,core,Retail REITs,不動産,0.453,-0.69,1722240,3805822,0.001,0.010,-0.009,113.1,+2.94
+IEX,IDEX Corporation,core,Industrial Machinery & Supplies & Components,資本財,0.451,-0.74,3111301,6895762,0.002,0.019,-0.017,237.6,+5.27
+P,"Everpure, Inc.",core,,情報技術,0.451,-0.62,7365294,16326961,0.005,0.040,-0.035,115.6,+18.84
+HAL,Halliburton,core,Oil & Gas Equipment & Services,エネルギー,0.451,-0.72,5758468,12766505,0.004,0.030,-0.026,31.6,+3.93
+MS,Morgan Stanley,core,Investment Banking & Brokerage,金融,0.451,-0.86,25421718,56417856,0.016,0.119,-0.103,171.4,+0.07
+APH,Amphenol,core,Electronic Components,情報技術,0.450,-0.70,26143227,58038287,0.017,0.141,-0.125,79.8,+5.40
+DLTR,Dollar Tree,core,Consumer Staples Merchandise Retail,生活必需品,0.450,-0.67,7788612,17317616,0.005,0.047,-0.042,152.2,+1.13
+FER,Ferrovial N.V. Ordinary Shares,leader,,不明,0.449,-0.96,4773156,10622746,0.003,0.025,-0.022,61.6,+4.04
+OKTA,"Okta, Inc.",hot,,情報技術,0.448,-0.80,25471404,56839108,0.016,0.120,-0.104,231.1,+12.00
+TXN,Texas Instruments,leader,Semiconductors,半導体,0.448,-0.72,37553951,83809696,0.024,0.223,-0.199,287.3,+3.65
+TGT,Target Corporation,core,Consumer Staples Merchandise Retail,生活必需品,0.447,-0.64,14809502,33127619,0.009,0.096,-0.087,178.4,+2.99
+GRAB,Grab Holdings Limited,hot,,不明,0.446,-0.96,6473595,14507692,0.004,0.026,-0.022,2.8,+1.66
+NDSN,Nordson Corporation,core,Industrial Machinery & Supplies & Components,資本財,0.445,-0.72,1449590,3257791,0.001,0.009,-0.008,338.7,+6.16
+BKR,Baker Hughes,leader,Oil & Gas Equipment & Services,エネルギー,0.443,-0.89,5695151,12844902,0.004,0.030,-0.026,49.0,+7.58
+U,Unity Software Inc.,hot,,不明,0.441,-0.64,11282261,25606348,0.007,0.063,-0.056,50.4,+5.46
+HCA,HCA Healthcare,core,Health Care Facilities,ヘルスケア,0.440,-0.93,14332746,32607175,0.009,0.069,-0.060,471.6,-1.36
+BG,Bunge Global,core,Agricultural Products & Services,生活必需品,0.436,-0.60,2049699,4696371,0.001,0.016,-0.015,92.1,+0.72
+NCLH,Norwegian Cruise Line Holdings,core,"Hotels, Resorts & Cruise Lines",一般消費財,0.433,-0.84,6018082,13889499,0.004,0.035,-0.031,18.9,+12.66
+O,Realty Income,core,Retail REITs,不動産,0.432,-0.90,7063727,16345157,0.004,0.040,-0.035,60.3,+3.26
+SHG,Shinhan Financial Group Co Ltd,hot,,不明,0.429,-0.90,307637,716336,0.000,0.002,-0.001,66.4,+4.01
+FROG,JFrog Ltd.,hot,,不明,0.428,-0.96,5371007,12540244,0.003,0.027,-0.024,119.3,+12.87
+KNTK,Kinetik Holdings Inc.,hot,,不明,0.428,-0.47,5259630,12291746,0.003,0.039,-0.036,58.4,+10.74
+SIMO,Silicon Motion Technology Corpo,hot,,不明,0.427,-0.82,3202508,7499789,0.002,0.019,-0.017,159.5,+11.56
+LNT,Alliant Energy,core,Electric Utilities,公益事業,0.418,-0.75,2453477,5864986,0.002,0.014,-0.013,73.9,+2.50
+J,Jacobs Solutions,core,Construction & Engineering,資本財,0.416,-0.76,2609385,6269764,0.002,0.016,-0.015,154.8,+2.12
+MSCI,MSCI Inc.,core,Financial Exchanges & Data,金融,0.407,-0.81,5248339,12884348,0.003,0.032,-0.029,663.8,+5.95
+C,Citigroup,core,Diversified Banks,金融,0.406,-1.12,25508785,62842451,0.016,0.135,-0.119,116.8,+3.04
+TPR,"Tapestry, Inc.",core,"Apparel, Accessories & Luxury Goods",一般消費財,0.404,-0.80,5636564,13954883,0.004,0.034,-0.030,130.1,+2.32
+HPQ,HP Inc.,core,"Technology Hardware, Storage & Peripherals",情報技術,0.404,-0.82,10917836,27044986,0.007,0.074,-0.067,32.6,+15.32
+LH,Labcorp,core,Health Care Services,ヘルスケア,0.401,-0.77,3580382,8937372,0.002,0.026,-0.024,382.9,+3.30
+WTW,Willis Towers Watson,core,Insurance Brokers,金融,0.399,-0.66,3440694,8617751,0.002,0.025,-0.023,356.5,+5.68
+OTIS,Otis Worldwide,core,Industrial Machinery & Supplies & Components,資本財,0.399,-0.60,3848224,9653190,0.002,0.026,-0.024,79.5,+2.82
+ADI,Analog Devices,leader,Semiconductors,半導体,0.399,-0.76,34462496,86472359,0.022,0.219,-0.197,357.8,+8.17
+UAL,United Airlines Holdings,core,Passenger Airlines,資本財,0.393,-1.06,8413453,21390271,0.005,0.046,-0.041,108.6,+1.47
+TT,Trane Technologies,core,Building Products,資本財,0.391,-0.89,10895667,27869791,0.007,0.066,-0.059,424.7,+4.78
+ZBH,Zimmer Biomet,core,Health Care Equipment,ヘルスケア,0.387,-0.90,3800366,9829542,0.002,0.024,-0.022,108.6,+3.17
+APP,AppLovin,leader,Application Software,コミュニケーション・サービス,0.386,-1.11,43010971,111532661,0.027,0.224,-0.197,382.9,+2.04
+ATO,Atmos Energy,core,Gas Utilities,公益事業,0.380,-0.86,3061945,8055736,0.002,0.020,-0.018,172.6,+2.66
+CLBT,Cellebrite DI Ltd.,hot,,不明,0.374,-0.90,255681,682975,0.000,0.002,-0.001,11.9,+6.81
+LIN,Linde plc,leader,Industrial Gases,素材,0.374,-0.72,14547216,38915901,0.009,0.107,-0.098,530.6,+3.14
+VRTX,Vertex Pharmaceuticals,leader,Biotechnology,ヘルスケア,0.370,-0.78,13677032,36966696,0.009,0.093,-0.085,543.7,+0.09
+EBAY,eBay Inc.,core,Broadline Retail,一般消費財,0.368,-0.60,11873676,32268383,0.008,0.078,-0.071,107.4,-8.14
+ED,Consolidated Edison,core,Multi-Utilities,公益事業,0.365,-0.84,3937623,10799023,0.002,0.026,-0.024,121.6,+2.96
+PHM,PulteGroup,core,Homebuilding,一般消費財,0.360,-0.65,3840297,10656377,0.002,0.026,-0.023,129.7,+2.88
+CRL,Charles River Laboratories,core,Life Sciences Tools & Services,ヘルスケア,0.359,-0.83,4119884,11464523,0.003,0.030,-0.027,364.2,+6.67
+GAP,"Gap, Inc. (The)",hot,,不明,0.359,-0.64,2897937,8071091,0.002,0.022,-0.020,21.7,-1.05
+EQIX,Equinix,core,Data Center REITs,不動産,0.355,-0.52,9291689,26166672,0.006,0.066,-0.060,1009.3,+3.27
+RSG,Republic Services,core,Environmental & Facilities Services,資本財,0.353,-0.77,4708823,13334432,0.003,0.032,-0.029,251.1,+1.62
+IPAR,"Interparfums, Inc.",hot,,不明,0.353,-1.06,519571,1471348,0.000,0.003,-0.003,142.9,+4.26
+BRO,Brown & Brown,core,Insurance Brokers,金融,0.347,-0.82,3000556,8639295,0.002,0.020,-0.018,76.6,+4.69
+STVN,Stevanato Group S.p.A.,hot,,不明,0.341,-0.64,107090,313978,0.000,0.001,-0.001,14.4,-7.94
+JCI,Johnson Controls,core,Building Products,資本財,0.340,-0.81,9263590,27263363,0.006,0.066,-0.061,144.2,+6.14
+FOUR,"Shift4 Payments, Inc.",hot,,不明,0.339,-0.71,1299616,3837391,0.001,0.010,-0.009,44.1,+6.27
+SMMT,Summit Therapeutics Inc.,hot,,不明,0.333,-0.32,7351089,22074500,0.005,0.087,-0.082,27.8,+171.05
+ROK,Rockwell Automation,core,Electrical Components & Equipment,資本財,0.332,-0.59,5120697,15428451,0.003,0.042,-0.039,404.5,+6.19
+UHS,Universal Health Services,core,Health Care Facilities,ヘルスケア,0.329,-0.93,1466156,4454501,0.001,0.012,-0.011,178.5,-0.86
+MNDY,monday.com Ltd.,hot,,不明,0.327,-1.09,693009,2120785,0.000,0.005,-0.005,70.5,-4.75
+KEYS,Keysight Technologies,core,Electronic Equipment & Instruments,情報技術,0.323,-0.85,5860998,18163323,0.004,0.043,-0.039,293.9,+5.50
+MOD,Modine Manufacturing Company,hot,,不明,0.314,-0.43,3556056,11311048,0.002,0.031,-0.029,139.6,+4.91
+CHA,Chagee Holdings Limited,hot,,不明,0.311,-0.95,300800,968312,0.000,0.003,-0.002,13.6,+21.59
+HUBB,Hubbell Incorporated,core,Industrial Machinery & Supplies & Components,資本財,0.304,-0.90,3389497,11161179,0.002,0.027,-0.025,448.6,+5.62
+SAP,SAP  SE,hot,,不明,0.303,-0.73,6504311,21473349,0.004,0.052,-0.047,206.4,+1.07
+PLMR,"Palomar Holdings, Inc.",hot,,不明,0.296,-0.94,621163,2096858,0.000,0.005,-0.005,170.3,+3.59
+GLOB,Globant S.A.,hot,,不明,0.271,-0.92,995686,3672068,0.001,0.009,-0.008,48.3,+3.38
+ITUB,Itau Unibanco Banco Holding SA,hot,,不明,0.265,-1.06,3907247,14729941,0.002,0.030,-0.027,7.2,+3.97
+TTWO,Take-Two Interactive,leader,Interactive Home Entertainment,コミュニケーション・サービス,0.258,-0.82,14430864,55842413,0.009,0.128,-0.119,229.0,+10.30
 VEON,VEON Ltd.,hot,,不明,0.252,-1.01,177086,702185,0.000,0.002,-0.001,78.6,-4.91
-ADT,ADT Inc.,hot,,不明,0.252,-0.63,2163672,8597944,0.001,0.029,-0.027,9.9,+0.51
-TTWO,Take-Two Interactive,leader,Interactive Home Entertainment,コミュニケーション・サービス,0.250,-0.84,14183666,56645233,0.007,0.129,-0.122,229.4,+10.51
-BIP,Brookfield Infrastructure Partn,hot,,不明,0.242,-0.56,2232798,9216700,0.001,0.027,-0.025,46.4,+1.51
-KTB,"Kontoor Brands, Inc.",hot,,不明,0.222,-0.75,486402,2192912,0.000,0.006,-0.005,83.7,+2.84
-NTRA,"Natera, Inc.",hot,,不明,0.213,-0.66,7241715,33989964,0.004,0.079,-0.075,302.5,+2.79
-STVN,Stevanato Group S.p.A.,hot,,不明,0.200,-0.72,63586,318570,0.000,0.001,-0.001,14.5,-7.46
+IQV,IQVIA,core,Life Sciences Tools & Services,ヘルスケア,0.198,-1.09,3872629,19529226,0.002,0.047,-0.044,264.3,+4.64
+NTRA,"Natera, Inc.",hot,,不明,0.171,-0.68,5799981,33841600,0.004,0.078,-0.075,301.7,+2.51
+TGLS,Tecnoglass Holdings Inc.,hot,,不明,0.087,-0.87,268255,3096845,0.000,0.008,-0.007,56.4,+6.43
+TXR,Torex Resources Inc.,hot,,不明,0.071,-0.23,9500,133782,0.000,0.001,-0.001,50.0,+13.64
