@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:19:52+00:00",
+ "generated_at": "2026-12-11T22:18:53+00:00",
  "flag_surge": 2.0,
  "near_surge": 1.5,
  "prereg": {
@@ -18,87 +18,87 @@
  "groups": {
   "candidate": {
    "h1": {
-    "n": 1282,
-    "n_days": 30,
-    "mean_ret": 0.00428,
-    "mean_ex": 0.00346,
-    "n_ex": 1282,
-    "win_rate_ex": 0.536
+    "n": 1308,
+    "n_days": 31,
+    "mean_ret": 0.00396,
+    "mean_ex": 0.00352,
+    "n_ex": 1308,
+    "win_rate_ex": 0.537
    },
    "h5": {
-    "n": 1198,
-    "n_days": 26,
-    "mean_ret": 0.00695,
-    "mean_ex": 0.00479,
-    "n_ex": 1198,
-    "win_rate_ex": 0.539
+    "n": 1214,
+    "n_days": 27,
+    "mean_ret": 0.00655,
+    "mean_ex": 0.00495,
+    "n_ex": 1214,
+    "win_rate_ex": 0.54
    },
    "h20": {
-    "n": 890,
-    "n_days": 12,
-    "mean_ret": 0.00016,
-    "mean_ex": 0.00781,
-    "n_ex": 890,
+    "n": 916,
+    "n_days": 13,
+    "mean_ret": -0.00051,
+    "mean_ex": 0.0083,
+    "n_ex": 916,
     "win_rate_ex": 0.563
    }
   },
   "near": {
    "h1": {
-    "n": 2095,
-    "n_days": 30,
-    "mean_ret": 0.00175,
-    "mean_ex": 0.00048,
-    "n_ex": 2095,
-    "win_rate_ex": 0.511
+    "n": 2127,
+    "n_days": 31,
+    "mean_ret": 0.00132,
+    "mean_ex": 0.00035,
+    "n_ex": 2127,
+    "win_rate_ex": 0.509
    },
    "h5": {
-    "n": 1969,
-    "n_days": 26,
-    "mean_ret": 0.00047,
-    "mean_ex": -0.00224,
-    "n_ex": 1969,
-    "win_rate_ex": 0.506
+    "n": 1999,
+    "n_days": 27,
+    "mean_ret": -0.00014,
+    "mean_ex": -0.00219,
+    "n_ex": 1999,
+    "win_rate_ex": 0.507
    },
    "h20": {
-    "n": 1281,
-    "n_days": 12,
-    "mean_ret": -0.01458,
-    "mean_ex": -0.00587,
-    "n_ex": 1281,
-    "win_rate_ex": 0.528
+    "n": 1327,
+    "n_days": 13,
+    "mean_ret": -0.0149,
+    "mean_ex": -0.00481,
+    "n_ex": 1327,
+    "win_rate_ex": 0.531
    }
   },
   "other": {
    "h1": {
-    "n": 17998,
-    "n_days": 30,
-    "mean_ret": -0.00249,
-    "mean_ex": -0.00052,
-    "n_ex": 17998,
-    "win_rate_ex": 0.495
-   },
-   "h5": {
-    "n": 15605,
-    "n_days": 26,
-    "mean_ret": -0.00696,
-    "mean_ex": -0.00359,
-    "n_ex": 15605,
+    "n": 18592,
+    "n_days": 31,
+    "mean_ret": -0.00304,
+    "mean_ex": -0.00055,
+    "n_ex": 18592,
     "win_rate_ex": 0.496
    },
+   "h5": {
+    "n": 16213,
+    "n_days": 27,
+    "mean_ret": -0.00821,
+    "mean_ex": -0.00342,
+    "n_ex": 16213,
+    "win_rate_ex": 0.495
+   },
    "h20": {
-    "n": 7129,
-    "n_days": 12,
-    "mean_ret": -0.03253,
-    "mean_ex": -0.01632,
-    "n_ex": 7129,
+    "n": 7770,
+    "n_days": 13,
+    "mean_ret": -0.03461,
+    "mean_ex": -0.01573,
+    "n_ex": 7770,
     "win_rate_ex": 0.487
    }
   }
  },
  "note": "入口=記録時刻より後の最初の寄り (判定日から日本1・米国2営業日より前にはしない)。ex=同日の記録銘柄の中央値との差。判定日の当日以降に話題枠へ追加された銘柄と、一部の銘柄だけで記録された日 (partial_dates) は除外。評価日前の数字は参考 (判断に使わない)",
  "first_date": "2026-09-29",
- "last_date": "2026-12-09",
- "n_days": 51,
+ "last_date": "2026-12-10",
+ "n_days": 52,
  "partial_dates": [
   "2026-10-06"
  ],
