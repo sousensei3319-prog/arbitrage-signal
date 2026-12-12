@@ -9,7 +9,7 @@ name: Smart Money Tracker
 on:
   schedule:
     # 1時間ごと。:00 はGitHub負荷ピークでドロップされやすいため17分オフセット
-    # (scheduleはmainマージ後に有効)
+    # (scheduleはmainマージ後に有効。止めている間にこのファイルを変えると予定が登録されないので、有効に戻した後にもう一度mainへ入れる — 2026-12-12)
     - cron: '17 * * * *'
   workflow_dispatch:
   # フィーチャーブランチ上での動作検証用 (本体/workflow変更時に1回走る。
