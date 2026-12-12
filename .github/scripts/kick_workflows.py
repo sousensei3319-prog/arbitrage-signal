@@ -22,6 +22,8 @@
   jp-hot:     月曜 (JST) 7:15〜8:45 に、その日 7:00 JST 以降に作られた hot-refresh.yml の run が無ければ起動
   us-hot:     月曜 (ET) 7:15〜9:15 に、その日 6:00 ET 以降に作られた us-hot-refresh.yml の run が無ければ起動
               (話題枠の入れ替えは「今週済みなら何もしない」ので、重なっても1回分しか動かない)
+  sm-tracker: 毎日24時間、直近 55 分以内に作られた smart-money-tracker.yml の run が無ければ起動 (約1時間ごと)。
+              予定実行 (毎時17分) が来ず・来ても十数時間遅れ (2026-12-12)、3時間あくと基準を取り直して記録が途切れるため
   祝日は見ない (休場日に動いても新しい足・新しい判定日が無いだけで害は無い。予定実行も同じ)
 
 使い方: GITHUB_TOKEN / GITHUB_REPOSITORY を渡して
@@ -55,6 +57,8 @@ RULES = [
     {"name": "us-collect", "wf": "us-stock.yml", "tz": ET, "start": (9, 40), "end": (16, 45), "recent_min": 14},
     {"name": "jp-hot", "wf": "hot-refresh.yml", "tz": JST, "days": (0,), "start": (7, 15), "end": (8, 45), "since": (7, 0)},
     {"name": "us-hot", "wf": "us-hot-refresh.yml", "tz": ET, "days": (0,), "start": (7, 15), "end": (9, 15), "since": (6, 0)},
+    {"name": "sm-tracker", "wf": "smart-money-tracker.yml", "tz": JST, "days": tuple(range(7)), "start": (0, 0), "end": (23, 59),
+     "recent_min": 55},
 ]
 
 
