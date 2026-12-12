@@ -1,34 +1,42 @@
 """
-Smart Money Tracker v1 (④スマートマネー追跡 — 点灯型シグナルBot)
+Smart Money Tracker v3 (④スマートマネー追跡 — 前向き記録用)
 
-「一番儲かってる人をパクる」の通知部分。
-data/smart_money/leaderboard_top2000.csv (smart-money.yml が生成) の
-上位 TRACK_N アドレスの現在perpポジションを毎回取得し、前回との差分から
-「勝ち組が新しく入った銘柄」を検知する。
+「一番儲かってる人をパクる」の記録部分。
+data/smart_money/tracked_addresses.csv (smart-money.yml が生成) の非Bot上位 TRACK_N 人の
+現在perpポジションを毎回取得し、前回との差分から「勝ち組が建て増した銘柄」を検知する。
 
-シグナル (点灯型・条件を満たした時だけDiscord通知):
-  ★コンセンサス新規参入:
-    前回スキャン以降に MIN_WALLETS 人以上が「同一銘柄・同方向」へ
-    新規ポジションを建てた (新規 = 前回その銘柄のポジションが無い or 逆方向)。
-    → 勝ち組が同時に群がる銘柄は情報優位/イベント起点の可能性。監視リスト入り候補。
-    30日イベントスタディ: +24hで平均+1.4%・勝率60% (ベースライン±0.2%を明確に超過)
+シグナル:
+  ★コンセンサス新規参入 (定義 v3, 2026-12-12〜):
+    JSTの6時間枠 (0/6/12/18時始まり) の中で、MIN_WALLETS 人以上が「同一銘柄・同方向」に
+    MIN_POS_USD 以上を建て増した (新規・逆方向への転換・同方向の増し玉のどれでも。
+    増し玉の額 = 前回からのサイズ増 × 現在の価格)。同じ枠・同じ銘柄・同じ向きは、
+    人数が前に記録した人数より増えた時だけ、もう1行記録する (3人→3人は書かない・3人→5人は書く)。
+    MIN_WALLETS は「記録の下限」で、評価に使う人数の閾値ではない。評価の閾値は記録の後で
+    成績を見ずに事前登録して決める (記録には人数と時刻があるので、どの閾値でも
+    「その枠で初めてk人に達した行」を選び直せる。閾値を変えるたびに記録を取り直さなくてよい)。
+    2026-12-12 の収集 (30日) で頻度だけを見ると、3人以上は1日10.8回・7人以上は1.7回で、
+    7人以上の8割は BTC (BTCの売りは6時間枠の83%で3人以上が建て増す = 普段から混む銘柄)。
+    → ノート §5 の検証 (約定の「Open」を6時間枠で数える) と同じ数え方にそろえた。
+       v1 は「1時間の差分の中で3人」「新規と転換だけ」で、2026-07-03〜07-14 の約11日間に
+       一度も鳴らなかった (検証では1日1.5回)。
+    旧版の「+24hで平均+1.4%・勝率60%」は、同じ30日で稼いだ人を選んで同じ30日で
+    答え合わせした値 (後知恵込み) なので、v3 の成績としては使わない。成績は前向きの記録で見る。
 
   ★VIPウォレット単独ムーブ:
-    vip_addresses.csv (30日実現PnL上位の人間8人) は1人でも
-    VIP_MIN_POS_USD 以上の新規/転換/クローズで即通知 (コンセンサス不要)。
-
-  参考表示 (通知の下部に常設):
-    スマートマネー合算ネットエクスポージャー上位 (いま何にどれだけ張っているか)
+    vip_addresses.csv (30日実現PnL上位の人間8人) が VIP_MIN_POS_USD 以上の新規/転換/クローズ。
 
 設計メモ:
-  - clearinghouseState は weight 2 → TRACK_N=100 で 200/1200 per min。余裕。
-  - 初回実行 (前回状態なし) は通知せず状態保存のみ (誤発火防止)。
-  - クールダウン: 同一銘柄・同方向は COOLDOWN_H 時間再通知しない。
-  - 発火履歴は smart_money_signals_log.csv に追記 (後でエッジ検証する素材)。
+  - clearinghouseState は weight 2。TRACK_N=1000 でも人間は数百人なので 1200/min に収まる。
+  - 前回状態が無い・STALE_H 時間より古い時は、基準の保存だけして検知しない
+    (長く止まった後の再開で、その間の変化を全部「新規」と数える誤発火を防ぐ)。
+  - 前回の状態に無いウォレット (追跡リストの入れ替えで新しく入った人・前回取得に失敗した人) は
+    比べない (持っている建玉を全部「新規」と数える誤発火を防ぐ)。
+  - LOG_ONLY=1 なら Discord に送らず記録だけ (前向き記録の期間はこれ)。
+  - 発火履歴は smart_money_signals_log.csv に追記 (検知時の価格つき。後で答え合わせする素材)。
   - 状態は smart_money_state.json (GH Actionsがコミットバック)。
 
 注意:
-  - これは「候補の点灯」であって自動エントリーはしない。
+  - これは「候補の記録」であって自動エントリーはしない。
 
 依存なし (Python標準ライブラリのみ)。
 実行: python smart_money_tracker.py  (DISCORD_WEBHOOK_URL未設定ならDRY-RUN)
@@ -62,11 +70,14 @@ JST = timezone(timedelta(hours=9))
 DISCORD_WEBHOOK_URL = (os.environ.get("SMART_MONEY_WEBHOOK_URL")
                        or os.environ.get("DISCORD_WEBHOOK_URL", ""))
 MENTION_EVERYONE    = os.environ.get("MENTION_EVERYONE", "0") == "1"
+LOG_ONLY            = os.environ.get("LOG_ONLY", "0") == "1"   # 1なら通知せず記録だけ
 
-TRACK_N      = int(os.environ.get("TRACK_N") or "100")       # 追跡アドレス数
-MIN_WALLETS  = int(os.environ.get("MIN_WALLETS") or "3")     # コンセンサス閾値(人)。500人収集・人間系163人で検証: 3人=1.5回/日が実用域
-MIN_POS_USD  = float(os.environ.get("MIN_POS_USD") or "10000")  # ノイズ除外: この額未満の新規ポジは無視($)
-COOLDOWN_H   = float(os.environ.get("COOLDOWN_H") or "12")   # 同一銘柄・同方向の再通知間隔(h)
+TRACK_N      = int(os.environ.get("TRACK_N") or "100")       # 追跡アドレス数 (非Botの上位から)
+MIN_WALLETS  = int(os.environ.get("MIN_WALLETS") or "3")     # コンセンサス閾値(人)。追跡人数で適正値が変わる (ノート§5)
+MIN_POS_USD  = float(os.environ.get("MIN_POS_USD") or "10000")  # ノイズ除外: この額未満の建て増しは無視($)
+WINDOW_H     = int(os.environ.get("WINDOW_H") or "6")        # コンセンサスを数える枠(時間, JSTの0時起点)
+STALE_H      = float(os.environ.get("STALE_H") or "3")       # 前回状態がこれより古ければ基準の取り直しだけ
+DEFINITION   = "v3"                                          # 記録に残す定義の版
 ADDR_FILE    = os.environ.get("ADDR_FILE") or "data/smart_money/leaderboard_top2000.csv"
 TRACKED_FILE = os.environ.get("TRACKED_FILE") or "data/smart_money/tracked_addresses.csv"
 EXCLUDE_BOTS = os.environ.get("EXCLUDE_BOTS", "1") == "1"  # MM/HFT Botを追跡から除外
@@ -145,7 +156,7 @@ def load_addresses():
 
 
 def fetch_positions(addrs):
-    """各アドレスの現在perpポジション {addr: {coin: {側/サイズ$/entry}}}"""
+    """各アドレスの現在perpポジション {addr: {coin: {側/サイズ$/entry/枚数/現在価格}}}"""
     out, fail = {}, 0
     for i, a in enumerate(addrs, 1):
         try:
@@ -156,10 +167,13 @@ def fetch_positions(addrs):
                 szi = float(p.get("szi") or 0)
                 if szi == 0:
                     continue
+                usd = abs(float(p.get("positionValue") or 0))
                 pos[p["coin"]] = {
                     "side": "L" if szi > 0 else "S",
-                    "usd": abs(float(p.get("positionValue") or 0)),
+                    "usd": usd,
                     "entry": float(p.get("entryPx") or 0),
+                    "sz": abs(szi),                # 増し玉の判定に使う (v3〜)
+                    "px": usd / abs(szi),          # 取得時点の価格 = 建玉の評価額 ÷ 枚数
                 }
             out[a] = pos
         except Exception as e:
@@ -185,20 +199,58 @@ def save_state(state):
         json.dump(state, f, ensure_ascii=False)
 
 
-def detect_consensus(prev_pos, cur_pos):
-    """前回→今回の差分から「新規参入」を銘柄×方向で集計"""
-    entries = {}  # (coin, side) -> [(addr, usd, entry_px)]
+def window_start(now):
+    """now (JST) が属する WINDOW_H 時間枠の開始時刻 (JSTの0時起点)。ノート§5の floor("6h") と同じ"""
+    return now.replace(hour=now.hour // WINDOW_H * WINDOW_H,
+                       minute=0, second=0, microsecond=0)
+
+
+def detect_openings(prev_pos, cur_pos):
+    """前回→今回の差分から「建て増し」を拾う。返り値: [(addr, coin, side, 建て増し額$, entry_px)]
+    - 新規・逆方向への転換: 今の建玉の評価額をそのまま建て増し額とする
+    - 同方向の増し玉: (今の枚数 - 前回の枚数) × 今の価格
+    - 前回の状態に無いウォレットは比べない (追跡リストの入れ替え・前回の取得失敗で誤発火しないため)
+    - 前回の枚数が記録されていない旧形式の状態では、増し玉は判定しない"""
+    out = []
     for a, coins in cur_pos.items():
-        prev = prev_pos.get(a, {})
+        if a not in prev_pos:
+            continue
+        prev = prev_pos[a]
         for coin, p in coins.items():
-            if p["usd"] < MIN_POS_USD:
-                continue
             was = prev.get(coin)
-            is_new = was is None or was.get("side") != p["side"]
-            if is_new:
-                entries.setdefault((coin, p["side"]), []).append(
-                    (a, p["usd"], p["entry"]))
-    return {k: v for k, v in entries.items() if len(v) >= MIN_WALLETS}
+            if was is None or was.get("side") != p["side"]:
+                add_usd = p["usd"]
+            elif "sz" in was and "sz" in p:
+                add_usd = max(0.0, p["sz"] - was["sz"]) * p.get("px", 0.0)
+            else:
+                add_usd = 0.0
+            if add_usd >= MIN_POS_USD:
+                out.append((a, coin, p["side"], add_usd, p["entry"]))
+    return out
+
+
+def update_window(state, openings, now):
+    """今の枠の建て増しを状態に貯め、MIN_WALLETS 人以上で、前に記録した人数より
+    増えた (銘柄, 方向) を返す。返り値: {(coin, side): [(addr, 建て増し額$, entry_px)]}"""
+    ws = window_start(now).isoformat()
+    win = state.get("window") or {}
+    if win.get("start") != ws:                 # 枠が変わったら貯めた分を捨てる
+        win = {"start": ws, "openings": {}, "fired": {}}
+    if isinstance(win.get("fired"), list):     # 記録した人数を持たない形 (念のため): 下限で記録済みとみなす
+        win["fired"] = {k: MIN_WALLETS for k in win["fired"]}
+    acc = win["openings"]
+    for a, coin, side, usd, entry in openings:
+        per = acc.setdefault(f"{coin}|{side}", {})
+        old = per.get(a)
+        per[a] = [usd + (old[0] if old else 0.0), entry]   # 同じ人の同じ枠内の建て増しは合算
+    fire = {}
+    for key, per in acc.items():
+        if len(per) >= MIN_WALLETS and len(per) > win["fired"].get(key, 0):
+            coin, side = key.split("|")
+            fire[(coin, side)] = [(a, v[0], v[1]) for a, v in per.items()]
+            win["fired"][key] = len(per)
+    state["window"] = win
+    return fire
 
 
 def net_exposure(cur_pos, top=8):
@@ -211,18 +263,32 @@ def net_exposure(cur_pos, top=8):
     return ranked[:top]
 
 
-def log_signals(now, signals):
+def mark_prices(cur_pos):
+    """銘柄ごとの取得時点の価格 (誰かの建玉から。後で答え合わせの起点にする)"""
+    out = {}
+    for coins in cur_pos.values():
+        for coin, p in coins.items():
+            if p.get("px"):
+                out.setdefault(coin, p["px"])
+    return out
+
+
+def log_signals(now, signals, marks, n_tracked):
+    """total_usd は枠の中での建て増し額の合計。mark_px は記録した時点の価格。"""
     new_file = not os.path.exists(LOG_FILE)
     with open(LOG_FILE, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new_file:
-            w.writerow(["time_jst", "coin", "side", "wallets", "total_usd",
-                        "avg_entry", "addresses"])
+            w.writerow(["time_jst", "window_jst", "coin", "side", "wallets",
+                        "total_usd", "avg_entry", "mark_px", "n_tracked",
+                        "definition", "addresses"])
         for (coin, side), rows in signals.items():
             total = sum(r[1] for r in rows)
             avg_e = sum(r[2] for r in rows) / len(rows)
-            w.writerow([now.strftime("%Y-%m-%d %H:%M"), coin, side, len(rows),
-                        round(total), round(avg_e, 6),
+            w.writerow([now.strftime("%Y-%m-%d %H:%M"),
+                        window_start(now).strftime("%Y-%m-%d %H:%M"),
+                        coin, side, len(rows), round(total), round(avg_e, 6),
+                        marks.get(coin, ""), n_tracked, DEFINITION,
                         ";".join(r[0] for r in rows)])
 
 
@@ -234,7 +300,9 @@ def detect_vip_moves(prev_pos, cur_pos, vips):
         cur = cur_pos.get(a)
         if cur is None:          # 取得失敗したVIPは判定しない (誤CLOSE防止)
             continue
-        prev = prev_pos.get(a, {})
+        if a not in prev_pos:    # 前回の状態に無い (新しく入った/前回取得失敗) は比べない (誤OPEN防止)
+            continue
+        prev = prev_pos[a]
         for coin, p in cur.items():
             was = prev.get(coin)
             if p["usd"] >= VIP_MIN_POS_USD and (
@@ -386,20 +454,22 @@ def main():
 
     state = load_state()
     prev_pos = state.get("positions", {})
-    first_run = not prev_pos
+    try:
+        age_h = (now - datetime.fromisoformat(state.get("updated", ""))).total_seconds() / 3600
+    except (TypeError, ValueError):
+        age_h = None
+    stale = age_h is None or age_h > STALE_H
+    first_run = not prev_pos or stale
+    if prev_pos and stale:
+        print(f"前回の状態が古い ({state.get('updated') or '時刻不明'}) — 基準の取り直しだけ行う")
+        state["window"] = None                   # 古い枠に貯めた建て増しも捨てる
 
-    signals = detect_consensus(prev_pos, cur_pos)
+    # コンセンサス: 枠の中で MIN_WALLETS 人以上になり、前に記録した人数より増えた (銘柄, 方向) を記録
+    fire = {} if first_run else update_window(state, detect_openings(prev_pos, cur_pos), now)
     vip_moves = [] if first_run else detect_vip_moves(prev_pos, cur_pos, vips)
 
-    # クールダウン適用
     now_ts = time.time()
     alerts = state.setdefault("last_alerts", {})
-    fire = {}
-    for key, rows in signals.items():
-        k = f"{key[0]}|{key[1]}"
-        if now_ts - alerts.get(k, 0) >= COOLDOWN_H * 3600:
-            fire[key] = rows
-            alerts[k] = now_ts
     vip_fire = []
     for m in vip_moves:
         a, kind, coin, side, usd, entry = m
@@ -408,23 +478,31 @@ def main():
             vip_fire.append(m)
             alerts[k] = now_ts
 
+    # 記録を先に書く (状態だけ「記録済み」になって記録が抜けるのを防ぐ)
+    if fire:
+        log_signals(now, fire, mark_prices(cur_pos), len(cur_pos))
+    if vip_fire:
+        log_vip(now, vip_fire)
+
     # 状態更新は必ず行う (次回の差分基準)
     state["positions"] = cur_pos
     state["updated"] = now.isoformat()
     save_state(state)
 
     if first_run:
-        print(f"初回実行: 基準状態を保存 ({len(cur_pos)}ウォレット)。通知なし。")
+        print(f"基準状態を保存 ({len(cur_pos)}ウォレット)。検知・通知なし。")
         return
     if not fire and not vip_fire:
-        print(f"シグナルなし (コンセンサス検知{len(signals)}件/VIP検知{len(vip_moves)}件は"
-              "クールダウン中または閾値未満)。")
+        win = state.get("window") or {}
+        n_open = sum(len(v) for v in (win.get("openings") or {}).values())
+        print(f"シグナルなし (今の枠の建て増し: {len(win.get('openings') or {})}銘柄・方向 / "
+              f"延べ{n_open}人, VIP検知{len(vip_moves)}件はクールダウン中)。")
         return
-
-    if fire:
-        log_signals(now, fire)
-    if vip_fire:
-        log_vip(now, vip_fire)
+    if LOG_ONLY:
+        print(f"記録のみ (LOG_ONLY): コンセンサス{len(fire)}件 / VIP{len(vip_fire)}件を記録。通知なし。")
+        for (coin, side), rows in fire.items():
+            print(f"  {coin} {side} {len(rows)}人 合計${sum(r[1] for r in rows):,.0f}")
+        return
 
     # ---- Discord通知の組み立て ----
     lines = []
@@ -476,7 +554,7 @@ def main():
              "value": "\n".join(exp_lines)[:1000] or "-", "inline": False},
             {"name": "ℹ️ 補足",
              "value": ("銘柄の監視リスト入り候補の通知(自動エントリーはしない)。\n"
-                       "検証: コンセンサスは+24hで平均+1.4%/勝率60% (30日, n=51)"),
+                       "コンセンサスは定義v3で前向きの記録中 (成績はまだ検証していない)"),
              "inline": False},
             {"name": "🔎 ソース元",
              "value": (f"データ: [Hyperliquid 公式リーダーボード]({HL_LEADERBOARD_URL}) の"
@@ -486,7 +564,7 @@ def main():
                        "`smart_money_tracker.py` (GitHub Actions)"),
              "inline": False},
         ],
-        "footer": {"text": f"Smart Money Tracker v2 | 追跡{len(cur_pos)}ウォレット "
+        "footer": {"text": f"Smart Money Tracker v3 | 追跡{len(cur_pos)}ウォレット "
                            f"(VIP{len(vips)}) | {now.strftime('%Y-%m-%d %H:%M JST')}"},
     }
 

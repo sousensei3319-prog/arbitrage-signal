@@ -1,7 +1,7 @@
 name: Smart Money Tracker
 
-# ④スマートマネー追跡 点灯型シグナルBot
-# 上位ウォレットのポジション差分から「コンセンサス新規参入」を検知しDiscord通知。
+# ④スマートマネー追跡 (定義v3・前向き記録のみ、Discord通知なし)
+# 上位ウォレットのポジション差分から「コンセンサス新規参入」を検知し、履歴CSVに記録する。
 # 注意: schedule はデフォルトブランチ(main)にマージされてから有効になる。
 #       追跡アドレス (data/smart_money/leaderboard_top2000.csv) は
 #       smart-money.yml を月1回程度手動実行して更新すること。
@@ -30,7 +30,7 @@ concurrency:
 jobs:
   track:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
 
@@ -40,34 +40,30 @@ jobs:
 
       # チャート添付用 (無くてもテキスト通知は動く)
       - name: Install matplotlib
-        run: pip install --quiet matplotlib matplotlib-fontja
+        run: pip install --quiet matplotlib matplotlib-fontja || echo "matplotlib なし (記録のみなので不要)"
 
       - name: Run smart money tracker
         env:
-          # スマートマネー専用Webhook (未設定なら共通DISCORD_WEBHOOK_URLに送る)
-          SMART_MONEY_WEBHOOK_URL: ${{ secrets.SMART_MONEY_WEBHOOK_URL }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          MENTION_EVERYONE: '1'
-          TRACK_N: '100'
-          MIN_WALLETS: '3'
+          # 前向き記録の期間 (定義v3, 2026-12〜) は Discord に送らない。
+          # Webhook の secrets をそもそも渡さないので、LOG_ONLY が外れても送れない。
+          # 通知を戻すときは、ここに SMART_MONEY_WEBHOOK_URL / DISCORD_WEBHOOK_URL と
+          # MENTION_EVERYONE: '1' を戻し、LOG_ONLY を消す。
+          LOG_ONLY: '1'
+          TRACK_N: '1000'          # 非Botは全員 (ノート§5の検証は収集した人間全員で数えている)
+          MIN_WALLETS: '3'         # 記録の下限 (評価の閾値ではない。人数ごとに行が残るので、評価の閾値は後から成績を見ずに事前登録で選ぶ)
           MIN_POS_USD: '10000'
-          COOLDOWN_H: '12'
-          VIP_MIN_POS_USD: '100000'  # 「大きな動きのみ通知」方針 ($100k+)
+          WINDOW_H: '6'            # ノート§5 と同じ6時間枠 (JST 0/6/12/18時始まり)
+          STALE_H: '3'             # 前回状態が3時間より古ければ基準の取り直しだけ
+          VIP_MIN_POS_USD: '100000'
           VIP_COOLDOWN_H: '6'
         run: python smart_money_tracker.py
 
-      # ポジション状態 + 発火履歴をコミットバック (fr-extreme.yml と同方式)
+      # ポジション状態 + 発火履歴をコミットバック。
+      # 前向きの記録は後から作り直せないので、共通処理 (1ファイルずつadd・push競合は5回まで
+      # 再試行・失敗は赤) を使う。旧方式の「push failed (race) - next run」は緑のまま記録が消える。
       - name: Persist state and signal log
+        env:
+          COMMIT_BOT_NAME: smart-money-bot
         run: |
-          git config user.name "smart-money-bot"
-          git config user.email "actions@users.noreply.github.com"
-          # 注意: 2ファイルまとめてaddすると片方が未存在の時に全体が失敗する
-          # (pathspec不一致でgit addがabort) ため、必ず個別にaddする
-          git add -- smart_money_state.json 2>/dev/null || true
-          git add -- smart_money_signals_log.csv 2>/dev/null || true
-          git add -- smart_money_vip_log.csv 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: smart money state $(date -u +'%Y-%m-%d %H:%M')"
-            git pull --rebase origin "${GITHUB_REF_NAME}" || true
-            git push origin "HEAD:${GITHUB_REF_NAME}" || echo "push failed (race) - next run"
-          fi
+          bash .github/scripts/commit_back.sh "chore: smart money state $(date -u +'%Y-%m-%d %H:%M')" \
+            smart_money_state.json smart_money_signals_log.csv smart_money_vip_log.csv
