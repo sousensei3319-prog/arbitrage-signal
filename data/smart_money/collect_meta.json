@@ -1,26 +1,26 @@
 {
- "collected_at_utc": "2026-07-03T23:01:06.389763+00:00",
- "collected_at_jst": "2026-07-04T08:01:06.389776+09:00",
+ "collected_at_utc": "2026-12-12T04:23:43.227485+00:00",
+ "collected_at_jst": "2026-12-12T13:23:43.227501+09:00",
  "params": {
   "TOP_N_ADDRESSES": 2000,
-  "FILLS_N": 500,
+  "FILLS_N": 1000,
   "FILLS_DAYS": 30,
   "RANK_WINDOW": "month",
   "MIN_ACCT_VALUE": 10000.0
  },
  "counts": {
-  "protocols": 7775,
-  "chains": 455,
-  "dexs": 1193,
-  "fees": 2365,
-  "perp_coins": 231,
-  "spot_pairs": 308,
-  "leaderboard_total": 40191,
+  "protocols": 9237,
+  "chains": 426,
+  "dexs": 1754,
+  "fees": 3458,
+  "perp_coins": 235,
+  "spot_pairs": 361,
+  "leaderboard_total": 47804,
   "leaderboard_saved": 2000,
-  "fills_addresses_ok": 500,
+  "fills_addresses_ok": 1000,
   "fills_addresses_fail": 0,
-  "fills": 323724,
-  "positions": 1461
+  "fills": 816900,
+  "positions": 4696
  },
- "elapsed_sec": 1010.7
+ "elapsed_sec": 1937.6
 }
